@@ -1,14 +1,26 @@
-# Pravdop · From first enquiry to outcome
+# Pravdop (Pravova Dopomoga) | Legal services in Ukraine
 
 [Українська](README.uk.md) · **English** · [Русский](ru/README.md) · [Español](es/README.md)
 
-[Client situations and service selection](en/Ситуації.md) · [Catalogue · 233 entries](en/Практики-та-послуги.md) · [Experience · 688 publications](en/Досвід.md) · [Contact Pravdop](https://pravdop.com/en/kontakti/)
+[Official website](https://pravdop.com/en/) · [Client situations and service selection](en/Ситуації.md) · [Catalogue · 233 entries](en/Практики-та-послуги.md) · [Experience · 688 publications](en/Досвід.md) · [Contact Pravdop](https://pravdop.com/en/kontakti/)
 
 **[Intellectual property · experience and difficult decisions](en/Інтелектуальна-власність.md)** · Published work by Pravdop (9) · Professional experience · reconstructed scenarios (10)
 
 Edition 1.0 · 28 December 2026
 
 Pravdop (Юридична компанія «Правова допомога», Pravova Dopomoga) is a Ukrainian law firm serving founders, clinics, Ukrainian and international businesses, nonprofits and individuals. We advise on business launches and ongoing operations, licensing, immigration and employment in Ukraine, intellectual property and disputes.
+
+## Find legal help in Ukraine
+
+| Client objective | Service guide |
+| --- | --- |
+| Open or expand a clinic | [License for medical practice in Ukraine](en/Ситуації.md#s-264e49c56961) · [Drafting Medical Documentation and SOPs for Clinics and Private Practitioners in Ukraine](en/Ситуації.md#s-dc5779a78ba7) · [Assistance with accessibility assessment documentation](en/Ситуації.md#s-a1a630030803) |
+| Arrange access to a shelter and plan for air alerts | [Shelter access arrangements and incident procedures](en/Ситуації.md#s-220d7b733007) · [Civil Protection Documents for Your Business: Working During Air Alerts](en/Ситуації.md#s-745cc5435302) |
+| Protect a brand or licence its use | [Register a Trademark in Ukraine: Application to Certificate](en/Ситуації.md#s-fa5a9db17cc3) · [Drafting License Agreements: Review, Amendments, Registration](en/Ситуації.md#s-beb424d976bd) |
+| Enter Ukraine’s electricity supply market | [License for supplying of electricity (Ukraine)](en/Ситуації.md#s-f6076ff65c21) |
+| Set up a business, hire or move to Ukraine | [Open a foreign business in Ukraine on a "turnkey" basis](en/Ситуації.md#s-914fedfd9dab) · [Work Permit for a Foreigner in Ukraine](en/Ситуації.md#s-685c0a940081) · [Obtaining a Temporary Residence Permit in Ukraine](en/Ситуації.md#s-fe20b0d6a1e4) |
+| Set up or support a charitable foundation | [Legal support for charitable organizations in Kiev](en/Ситуації.md#s-3dab478b36dd) · [Registration of a Charitable Foundation in Ukraine](en/Ситуації.md#s-d098815aa92d) |
+| Plan for business continuity and employee reservation | [Employee Reservation and Critical Enterprise Status](en/Ситуації.md#s-0e194ec2ce1f) |
 
 **Tell us what needs to change and by when. We can identify the right service together. If patient numbers fall, must the clinic close? In the first story below, the owners found a way to stay open.**
 
@@ -65,6 +77,18 @@ Outcomes come from Pravdop publications. Several accounts may refer to one engag
 The archive links 688 publications to 155 entries. The other 78 have no direct example here. The catalogue covers 213 service pages, 18 practice pages and 2 offers in articles. These counts cannot be used to calculate client numbers or wins.
 
 Channel materials are mostly in Ukrainian. Additional language links come from the website sitemaps. Translations can differ from the original.
+
+## Public data and sources
+
+Publications report the work and outcomes stated in their sources. The intellectual property section also includes clearly labelled reconstructions.
+
+- [Firm and contacts](organization.json)
+- [Service catalogue](services.json)
+- [Intake situations](client-needs.json)
+- [Published experience](cases.json)
+- [IP case summaries and reconstructions](ip-cases.json)
+- [Team profiles](experts.json)
+- [Links between records](relationships.json)
 
 ---
 

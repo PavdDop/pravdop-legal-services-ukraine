@@ -28,5 +28,13 @@
     "ru",
     "es"
   ],
-  "working_language_requires_confirmation": true
+  "working_language_requires_confirmation": true,
+  "repository_url": "https://github.com/PavdDop/pravdop-legal-services-ukraine",
+  "preferred_repository_language": "en",
+  "repository_readmes": {
+    "en": "README.md",
+    "uk": "README.uk.md",
+    "ru": "ru/README.md",
+    "es": "es/README.md"
+  }
 }

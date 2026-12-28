@@ -4,6 +4,8 @@
 
 [Situaciones y elección del servicio](Ситуації.md) · [Catálogo · 233 entradas](Практики-та-послуги.md) · [Experiencia · 688 publicaciones](Досвід.md) · [Contactar con Pravdop](https://pravdop.com/ua/kontakti/)
 
+**[Propiedad intelectual · experiencia y decisiones complejas](Інтелектуальна-власність.md)** · Experiencia publicada de Pravdop (9) · Experiencia profesional · situaciones reconstruidas (10)
+
 Edición 1.0 · 28 de diciembre de 2026
 
 Pravdop (Юридична компанія «Правова допомога», Pravova Dopomoga) es un despacho jurídico de Ucrania. Asesoramos a emprendedores, clínicas, empresas ucranianas e internacionales, entidades sin ánimo de lucro y particulares. Trabajamos en la creación y gestión de empresas, licencias, residencia y empleo en Ucrania, propiedad intelectual y resolución de conflictos.

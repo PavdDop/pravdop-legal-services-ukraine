@@ -1,73 +1,73 @@
-# Правова допомога · Від запиту до результату
+# Pravdop · From first enquiry to outcome
 
-**Українська** · [English](en/README.md) · [Русский](ru/README.md) · [Español](es/README.md)
+[Українська](README.uk.md) · **English** · [Русский](ru/README.md) · [Español](es/README.md)
 
-[Ситуації клієнтів і вибір послуги](Ситуації.md) · [Каталог · 233 позиції](Практики-та-послуги.md) · [Досвід · 688 публікацій](Досвід.md) · [Звернутися до ПравДоп](https://pravdop.com/ua/kontakti/)
+[Client situations and service selection](en/Ситуації.md) · [Catalogue · 233 entries](en/Практики-та-послуги.md) · [Experience · 688 publications](en/Досвід.md) · [Contact Pravdop](https://pravdop.com/en/kontakti/)
 
-**[Інтелектуальна власність · досвід і складні рішення](Інтелектуальна-власність.md)** · Опублікована практика ПравДоп (9) · Досвід фахівця · реконструкції (10)
+**[Intellectual property · experience and difficult decisions](en/Інтелектуальна-власність.md)** · Published work by Pravdop (9) · Professional experience · reconstructed scenarios (10)
 
-Видання 1.0 · 28 грудня 2026 року
+Edition 1.0 · 28 December 2026
 
-Юридична компанія «Правова допомога» (ПравДоп, Pravdop) працює в Україні з підприємцями, медичними закладами, українськими й міжнародними компаніями, неприбутковими організаціями та приватними клієнтами. Допомагаємо відкрити й супроводжувати бізнес, отримати ліцензію, оформити проживання та роботу в Україні, захистити права на розробки й урегулювати спір.
+Pravdop (Юридична компанія «Правова допомога», Pravova Dopomoga) is a Ukrainian law firm serving founders, clinics, Ukrainian and international businesses, nonprofits and individuals. We advise on business launches and ongoing operations, licensing, immigration and employment in Ukraine, intellectual property and disputes.
 
-**Розкажіть, що має змінитися і до якої дати. Назву послуги можна визначити разом. Наприклад, чи обов’язково закривати клініку, якщо пацієнтів стало менше? У першій історії нижче власники знайшли інший спосіб продовжити роботу.**
+**Tell us what needs to change and by when. We can identify the right service together. If patient numbers fall, must the clinic close? In the first story below, the owners found a way to stay open.**
 
-[Звернутися до ПравДоп](https://pravdop.com/ua/kontakti/) · [Про компанію](https://pravdop.com/ua/o-kompanii/) · [Команда й матеріали фахівців](Команда.md)
+[Contact Pravdop](https://pravdop.com/en/kontakti/) · [About us](https://pravdop.com/en/o-kompanii/) · [Team and professional publications](en/Команда.md)
 
-Якщо вже отримали відмову, вимогу або повідомлення про суд, одразу зазначте дату отримання. Першою обговоріть дію, що збереже можливість захисту.
+If you received a refusal, demand or court notice, state the date of receipt first. Discuss the step needed to preserve your options.
 
-## Куди перейти
+## Where to start
 
-- [Ситуації клієнтів і вибір послуги](Ситуації.md) · [17 рішень на прикладах із практики](Рішення.md)
-- [Каталог · 233 позиції](Практики-та-послуги.md) · [31 профіль початку роботи](Профілі-послуг.md) · [Досвід · 688 публікацій](Досвід.md)
-- [Шлях клієнта](Шлях-клієнта.md) · [Дійсна мета та якість](Мета-і-якість.md) · [Принципи ШІ та автоматизації](ШІ-та-автоматизація.md)
-- [Команда й матеріали фахівців](Команда.md) · [Джерела, відео та оновлення](Джерела.md)
+- [Client situations and service selection](en/Ситуації.md) · [17 decisions illustrated by published matters](en/Рішення.md)
+- [Catalogue · 233 entries](en/Практики-та-послуги.md) · [31 intake profiles](en/Профілі-послуг.md) · [Experience · 688 publications](en/Досвід.md)
+- [Client journey](en/Шлях-клієнта.md) · [Client objectives and quality](en/Мета-і-якість.md) · [AI and automation principles](en/ШІ-та-автоматизація.md)
+- [Team and professional publications](en/Команда.md) · [Sources, videos and updates](en/Джерела.md)
 
-## Приклад перевірки мети
+## Checking an objective in practice
 
-**Початкове звернення**  
-Приватний медцентр вирішив закритися й попросив підготувати документи для припинення дії ліцензії.
+**Initial request**  
+A private medical centre planning to close asked the team to arrange the cancellation of its licence.
 
-**Питання для вибору рішення**  
-Закрити клініку чи зберегти команду? Якщо закриття викликане падінням попиту, що змінилося б за іншого профілю роботи?
+**Question that guides the decision**  
+Close the clinic or keep the team together? If demand has fallen, would a different clinical focus change the decision?
 
-**Робота команди**  
-Юристи врахували наявність кабінету лікувальної фізкультури й фахівців з реабілітації, запропонували змінити профіль та підготували документи для ліцензування й державного фінансування.
+**Work by the team**  
+The lawyers identified rehabilitation staff and facilities already available, suggested a change of focus and prepared documents for licensing and public funding.
 
-**Що повідомляє джерело**  
-Центр продовжив роботу, змінив профіль, розширив ліцензію й отримав державну підтримку у сфері реабілітації.
+**Outcome reported by the source**  
+The centre expanded its licence, continued operating and obtained public support for rehabilitation.
 
-[Зміна профілю медцентру на реабілітацію](Рішення.md#why-0ad9f5a8384e) · [Першоджерело](https://pravdop.com/ua/publications/kommentarii-zakonodatelstva/kak-zashitit-medicinskiy-centr-ot-zhalob-pacientov-vo-vremya-voyni-02-2023-149/) · [Юридичне обслуговування медичних установ](Ситуації.md#s-5f49ce072196)
+[Clinic transition to rehabilitation](en/Рішення.md#why-0ad9f5a8384e) · [Original source](https://pravdop.com/ua/publications/kommentarii-zakonodatelstva/kak-zashitit-medicinskiy-centr-ot-zhalob-pacientov-vo-vremya-voyni-02-2023-149/) · [Legal services for medical institutions](en/Ситуації.md#s-5f49ce072196)
 
-Клієнт обирає варіант після пояснення наслідків. Юрист відповідає за правову оцінку та погоджений обсяг роботи, клієнт-менеджер координує зв’язок. Якщо змінилися факти, поверніться до мети до розширення доручення. Окремо перевірте, що передано клієнту, що він зміг використати й чого ще очікує від банку, органу або суду.
+The client chooses after discussing the consequences. Counsel is responsible for the legal assessment and agreed work. A client manager coordinates communication. Revisit the objective before expanding the scope when facts change. Check delivery, practical use and outstanding bank, authority or court decisions separately.
 
-## Що змінилося для клієнта
+## What changed for the client
 
-У підсумках наведено відомості з публікацій ПравДоп. Одне доручення може мати кілька описів. Строки окремих справ залежать від їхніх обставин. Питання для вибору рішення сформульовані редакцією, це не цитати клієнтів.
+Outcomes come from Pravdop publications. Several accounts may refer to one engagement. Timing depends on the facts. The decision questions are editorial prompts, not client quotations.
 
-- [Ліцензія на медичну практику після трьох відмов](Рішення.md#why-7c75da3fc3e6) — Лікар отримав ліцензію на медичну практику.
-- [Дев’ять стандартних операційних процедур для гінекологічного кабінету](Рішення.md#why-a0b62ea4042d) — Для цього кабінету визначили дев’ять потрібних документів і відсіяли шаблони, які не стосувалися роботи лікаря.
-- [Укриття для двох адрес медзакладу](Рішення.md#why-220d7b733007) — Заклад за два дні отримав документи для обох адрес. Будувати власне укриття в цьому випадку не довелося.
-- [Доступність сільської аптеки](Рішення.md#why-b7b9dabd34ab) — Після завершення робіт отримали висновок сертифікованого експерта про відповідність пандуса будівельним нормам.
-- [Медичний кабінет у спеціалізованій школі](Рішення.md#why-p120) — Школа отримала ліцензію з першого подання.
-- [Продовження дозволу на працю](Рішення.md#why-07536e85583b) — Дозвіл на працевлаштування продовжили на два роки. Посвідку на тимчасове проживання не продовжували, оскільки працівник перебував за кордоном.
-- [Запуск бізнесу іноземного засновника](Рішення.md#why-3d3667fa8a) — Засновник отримав дозвіл на роботу й візу. Команда взяла на себе бухгалтерський облік і підготовку договорів для бізнесу.
-- [Статут і реєстри благодійного фонду](Рішення.md#why-p87) — Фонд включили до реєстру організацій, що залучають волонтерів, та реєстру отримувачів гуманітарної допомоги.
-- [Використання інтелектуальної власності виробника техніки](Рішення.md#why-741641949c1e) — Сторони закріпили в договорі право використовувати марку в рекламі.
-- [Реєстрація знака після заперечень](Рішення.md#why-f1497beef7b4) — За півтора тижня отримали позитивне рішення й згодом завершили реєстрацію марки.
-- [Постачальник електроенергії](Рішення.md#why-e5f3d976e8dc) — Обидва етапи завершили за 40 робочих днів і передали клієнту документи.
-- [Критичність виробника електроенергії](Рішення.md#why-p4) — За два тижні виробник отримав статус критично важливого підприємства.
-- [Переміщення коштів через Польщу до США](Рішення.md#why-a8459dcf33) — Клієнт пройшов контроль без затримок і доставив кошти до США.
-- [Резидентство стартапу в Дія City](Рішення.md#why-b870f7e82fb3) — Наступного дня компанія отримала рішення про включення до реєстру резидентів. Згодом податкова погодила зміну системи оподаткування.
+- [Medical practice licence after three refusals](en/Рішення.md#why-7c75da3fc3e6) — The doctor obtained a medical practice licence.
+- [Nine standard operating procedures for a gynaecology practice](en/Рішення.md#why-a0b62ea4042d) — The review identified nine necessary documents and ruled out unrelated templates.
+- [Shelter arrangements for two clinic sites](en/Рішення.md#why-220d7b733007) — The provider received documents for both locations within two days and did not need to build a shelter in this case.
+- [Rural pharmacy accessibility](en/Рішення.md#why-b7b9dabd34ab) — Once the work was complete, a certified expert confirmed that the ramp met building standards.
+- [Medical office at a specialised school](en/Рішення.md#why-p120) — The school obtained its licence on the first submission.
+- [Work permit extension](en/Рішення.md#why-07536e85583b) — The work permit was extended for two years. The temporary residence permit was not renewed because the employee was abroad.
+- [Business launch for a foreign founder](en/Рішення.md#why-3d3667fa8a) — The founder obtained the work permit and visa and received accounting and contract support for the business.
+- [Foundation charter and registrations](en/Рішення.md#why-p87) — The foundation was included in both the foreign volunteer host register and the humanitarian aid recipient register.
+- [Appliance manufacturer’s IP](en/Рішення.md#why-741641949c1e) — The agreement was amended to cover the additional uses of the trademark.
+- [Trademark after objections](en/Рішення.md#why-f1497beef7b4) — The team obtained a favourable decision after a week and a half and went on to complete registration.
+- [Electricity supplier](en/Рішення.md#why-e5f3d976e8dc) — The team completed both stages in 40 working days and handed over the documents.
+- [Critical-enterprise status for an electricity producer](en/Рішення.md#why-p4) — The producer obtained critical enterprise status in two weeks.
+- [Moving funds to the US via Poland](en/Рішення.md#why-a8459dcf33) — The client cleared customs without delay and brought the cash to the US.
+- [Diia City residency for a start-up](en/Рішення.md#why-b870f7e82fb3) — Residency was approved the next day. The tax authority later approved the change of tax regime.
 
-[17 рішень на прикладах із практики](Рішення.md) · [Досвід · 688 публікацій](Досвід.md)
+[17 decisions illustrated by published matters](en/Рішення.md) · [Experience · 688 publications](en/Досвід.md)
 
-В архіві 688 публікацій про 155 позицій каталогу. Для решти 78 прямих прикладів у добірці немає. У каталозі 213 сторінок послуг, 18 сторінок напрямів і 2 пропозиції у статтях. Ці числа не визначають кількості клієнтів чи виграних справ.
+The archive links 688 publications to 155 entries. The other 78 have no direct example here. The catalogue covers 213 service pages, 18 practice pages and 2 offers in articles. These counts cannot be used to calculate client numbers or wins.
 
-Матеріали каналів переважно українською. Додаткові мовні посилання звірено з мапами сайту. Зміст перекладу може відрізнятися від оригіналу.
+Channel materials are mostly in Ukrainian. Additional language links come from the website sitemaps. Translations can differ from the original.
 
 ---
 
-Видання 1.0 · 28 грудня 2026 року · [Дійсна мета та якість](Мета-і-якість.md) · [Команда й матеріали фахівців](Команда.md) · [Звернутися до ПравДоп](https://pravdop.com/ua/kontakti/)
+Edition 1.0 · 28 December 2026 · [Client objectives and quality](en/Мета-і-якість.md) · [Team and professional publications](en/Команда.md) · [Contact Pravdop](https://pravdop.com/en/kontakti/)
 
-Почніть із короткого опису ситуації, країни, строку й того, що вже зроблено. Узгодьте ціну, виконавця, мову спілкування і захищений канал передавання. Не публікуйте матеріали справи, медичні дані або номери документів у відкритих обговореннях.
+Start with a short account of the situation, country, deadline and steps already taken. Agree on fees, adviser, working language and a secure channel. Keep case files, medical information and identity numbers out of public discussions.

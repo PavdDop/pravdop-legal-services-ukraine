@@ -4,6 +4,8 @@
 
 [Client situations and service selection](Ситуації.md) · [Catalogue · 233 entries](Практики-та-послуги.md) · [Experience · 688 publications](Досвід.md) · [Contact Pravdop](https://pravdop.com/en/kontakti/)
 
+**[Intellectual property · experience and difficult decisions](Інтелектуальна-власність.md)** · Published work by Pravdop (9) · Professional experience · reconstructed scenarios (10)
+
 Edition 1.0 · 28 December 2026
 
 Pravdop (Юридична компанія «Правова допомога», Pravova Dopomoga) is a Ukrainian law firm serving founders, clinics, Ukrainian and international businesses, nonprofits and individuals. We advise on business launches and ongoing operations, licensing, immigration and employment in Ukraine, intellectual property and disputes.

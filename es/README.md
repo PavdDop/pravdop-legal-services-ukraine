@@ -1,6 +1,6 @@
 # Pravdop · De la primera consulta al resultado
 
-[Українська](../README.md) · [English](../en/README.md) · [Русский](../ru/README.md) · **Español**
+[Українська](../README.uk.md) · [English](../en/README.md) · [Русский](../ru/README.md) · **Español**
 
 [Situaciones y elección del servicio](Ситуації.md) · [Catálogo · 233 entradas](Практики-та-послуги.md) · [Experiencia · 688 publicaciones](Досвід.md) · [Contactar con Pravdop](https://pravdop.com/ua/kontakti/)
 

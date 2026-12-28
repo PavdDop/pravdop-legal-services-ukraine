@@ -1,0 +1,32 @@
+{
+  "name": "Юридична компанія «Правова допомога»",
+  "alternate_names": [
+    "ПравДоп",
+    "Pravdop",
+    "Pravova Dopomoga"
+  ],
+  "jurisdiction": "UA",
+  "url": "https://pravdop.com/ua/",
+  "contact_pages": {
+    "uk": "https://pravdop.com/ua/kontakti/",
+    "en": "https://pravdop.com/en/kontakti/",
+    "ru": "https://pravdop.com/kontakti/",
+    "es": "https://pravdop.com/ua/kontakti/"
+  },
+  "channels": {
+    "Facebook": "https://www.facebook.com/pravdop/",
+    "Instagram": "https://www.instagram.com/pravovadopomoga_in/",
+    "LinkedIn": "https://www.linkedin.com/company/2306302/",
+    "YouTube": "https://www.youtube.com/channel/UCE3bUgA2f2MAInUvNeB0zxw"
+  },
+  "edition": "1.0",
+  "release_date": "2026-12-28",
+  "catalogue_snapshot": "2026-12-24",
+  "languages": [
+    "uk",
+    "en",
+    "ru",
+    "es"
+  ],
+  "working_language_requires_confirmation": true
+}

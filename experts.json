@@ -1,0 +1,215 @@
+[
+  {
+    "id": "vladimir-gurlov",
+    "name": "Володимир Гурлов",
+    "description": {
+      "uk": "Володимир Гурлов · стратегічний радник і засновник, корпоративні та податкові питання.",
+      "en": "Volodymyr Hurlov · founder and strategic adviser, corporate and tax matters.",
+      "ru": "Владимир Гурлов · основатель и стратегический советник, корпоративные и налоговые вопросы.",
+      "es": "Volodymyr Hurlov · fundador y asesor estratégico, asuntos societarios y fiscales."
+    },
+    "profile": "https://pravdop.com/ua/o-kompanii/komanda/vladimir-gurlov/",
+    "languages": [
+      "uk",
+      "en",
+      "ru"
+    ],
+    "listed_publications": [
+      "case-3f66ce4bd1e8",
+      "case-8bb377b7dfaa",
+      "case-9c0d3330fc1e",
+      "case-efd586ecfc56",
+      "case-613ae9328683",
+      "case-024fd6d78ecb",
+      "case-476be5dff9c8",
+      "case-a9ffdaeb395f",
+      "case-4a5f3a097f4c",
+      "case-5b506d8fdadc",
+      "case-8b313e202ee7",
+      "case-cbb3114b3fb7",
+      "case-132d3fbbee31",
+      "case-ab0ee9a05ecd",
+      "case-7dea3b55b078",
+      "case-73a5f3e031f9",
+      "case-16aea8a8579e",
+      "case-4802658e8716",
+      "case-acfda1aa6464",
+      "case-3ea53015b8ce",
+      "case-9d50297c59",
+      "case-ad79082d5b74",
+      "case-58b5a0385c45",
+      "case-3550ae14410a",
+      "case-781a77e14fd0"
+    ],
+    "media": [
+      "media-8"
+    ],
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "marina-losenko",
+    "name": "Марина Лосенко",
+    "description": {
+      "uk": "Марина Лосенко · юристка, корпоративне право, створення й припинення організацій, інтелектуальна власність.",
+      "en": "Maryna Losenko · lawyer, corporate law, formation and dissolution of organisations, intellectual property.",
+      "ru": "Марина Лосенко · юрист, корпоративное право, создание и ликвидация организаций, интеллектуальная собственность.",
+      "es": "Maryna Losenko · jurista, derecho societario, constitución y disolución de entidades, propiedad intelectual."
+    },
+    "profile": "https://pravdop.com/ua/o-kompanii/komanda/marina-losenko/",
+    "languages": [
+      "uk",
+      "ru"
+    ],
+    "listed_publications": [
+      "case-9b27058352a4",
+      "case-cfc02922364b",
+      "case-a5061a6aca23",
+      "case-1a363d0d2112",
+      "case-ae9fbcf6cfa2",
+      "case-5502ac071cd4",
+      "case-d25807ef8237",
+      "case-61821a9bf01a",
+      "case-acd87fdf223f",
+      "case-8b17f3c9832c"
+    ],
+    "media": [],
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "ulyanec-karina",
+    "name": "Каріна Улянець",
+    "description": {
+      "uk": "Каріна Улянець · молодша юристка, корпоративні питання. Пояснює підготовку документів лікарів і підтвердження руху коштів.",
+      "en": "Karina Ulianets · junior lawyer, corporate matters. Explains medical credentials and evidence of fund movements.",
+      "ru": "Карина Улянец · младший юрист, корпоративные вопросы. Объясняет подготовку документов врачей и подтверждение движения средств.",
+      "es": "Karina Ulianets · jurista júnior, asuntos societarios. Explica las credenciales médicas y cómo documentar el movimiento de fondos."
+    },
+    "profile": "https://pravdop.com/ua/o-kompanii/komanda/ulyanec-karina/",
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "listed_publications": [],
+    "media": [
+      "media-5",
+      "media-7",
+      "media-9",
+      "media-10",
+      "media-11"
+    ],
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "glinchak-tatyana",
+    "name": "Тетяна Глинчак",
+    "description": {
+      "uk": "Тетяна Глинчак · клієнт-менеджерка, координація й контроль відповідності результату потребі клієнта.",
+      "en": "Tetiana Hlynchak · client manager, coordination and follow-up on client objectives.",
+      "ru": "Татьяна Глинчак · клиент-менеджер, координация и проверка соответствия результата потребности клиента.",
+      "es": "Tetiana Hlynchak · gestora de clientes, coordinación y seguimiento de objetivos."
+    },
+    "profile": "https://pravdop.com/ua/o-kompanii/komanda/glinchak-tatyana/",
+    "languages": [
+      "uk",
+      "ru",
+      "en"
+    ],
+    "listed_publications": [],
+    "media": [],
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "fug-karina",
+    "name": "Каріна Фуг",
+    "description": {
+      "uk": "Каріна Фуг · менеджерка з продажу.",
+      "en": "Karina Fuh · sales manager.",
+      "ru": "Карина Фуг · менеджер по продажам.",
+      "es": "Karina Fuh · responsable de ventas."
+    },
+    "profile": "https://pravdop.com/ua/o-kompanii/komanda/fug-karina/",
+    "languages": [
+      "uk",
+      "ru",
+      "en"
+    ],
+    "listed_publications": [],
+    "media": [],
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "anastasiya-ruban",
+    "name": "Анастасія Рубан",
+    "description": {
+      "uk": "Анастасія Рубан · молодша клієнт-менеджерка.",
+      "en": "Anastasiia Ruban · junior client manager.",
+      "ru": "Анастасия Рубан · младший клиент-менеджер.",
+      "es": "Anastasiia Ruban · gestora júnior de clientes."
+    },
+    "profile": "https://pravdop.com/ua/o-kompanii/komanda/anastasiya-ruban/",
+    "languages": [
+      "uk",
+      "ru",
+      "en"
+    ],
+    "listed_publications": [],
+    "media": [],
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "edgar",
+    "name": "Едгар Сімонян",
+    "description": {
+      "uk": "Едгар Сімонян · старший юрист із розвитку практики, автор матеріалів про якість правничої допомоги.",
+      "en": "Edhar Simonian · senior practice development lawyer and author on quality in legal services.",
+      "ru": "Эдгар Симонян · старший юрист по развитию практики, автор публикаций о качестве юридической помощи.",
+      "es": "Edhar Simonian · jurista sénior de desarrollo de la práctica y autor sobre la calidad de los servicios jurídicos."
+    },
+    "profile": "https://pravdop.com/ua/o-kompanii/komanda/edgar/",
+    "languages": [
+      "uk",
+      "ru",
+      "hy",
+      "en",
+      "es"
+    ],
+    "listed_publications": [
+      "case-a36adfb92492",
+      "case-a6618aa45d29",
+      "case-740e9de30f29",
+      "case-fffe9afbc805",
+      "case-220d7b733007",
+      "case-645e298a8eaf",
+      "case-c7b87ff942ab",
+      "case-2ea6dbe2a9f8",
+      "case-ce74630ffdab",
+      "case-6913dcb53030",
+      "case-3f5a7a976984",
+      "case-ee83baa5a0f3",
+      "case-fa3b144a84e8",
+      "case-2e6fe9035834"
+    ],
+    "media": [
+      "media-23"
+    ],
+    "checked_on": "2026-12-28"
+  },
+  {
+    "id": "maryana-rozhak",
+    "name": "Мар’яна Рожак",
+    "description": {
+      "uk": "Мар’яна Рожак · адвокатка, розвиток практики інтелектуальної власності та корпоративні питання.",
+      "en": "Mariana Rozhak · advocate, intellectual property practice development and corporate matters.",
+      "ru": "Марьяна Рожак · адвокат, развитие практики интеллектуальной собственности и корпоративные вопросы.",
+      "es": "Mariana Rozhak · abogada, desarrollo del área de propiedad intelectual y asuntos societarios."
+    },
+    "profile": "https://pravdop.com/ua/o-kompanii/komanda/maryana-rozhak/",
+    "languages": [
+      "uk",
+      "en"
+    ],
+    "listed_publications": [],
+    "media": [],
+    "checked_on": "2026-12-28"
+  }
+]

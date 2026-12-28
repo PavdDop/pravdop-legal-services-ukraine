@@ -1,0 +1,4702 @@
+{
+  "links": [
+    {
+      "service_id": "s-dc5779a78ba7",
+      "group": "medical-docs",
+      "publication_ids": [
+        "case-a0b62ea4042d",
+        "case-p11",
+        "case-ef8d92b9b287",
+        "case-00d14c74843b",
+        "case-efdc0faddd",
+        "case-6f55e261055b",
+        "case-2869c593a18b",
+        "case-3eaa1c93b7",
+        "case-4839f9df9a70",
+        "case-85ef2b5af2b6",
+        "case-41a2134735"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [
+        "media-15",
+        "media-18"
+      ],
+      "group_examples_of_needs": [
+        "need-s-dc5779a78ba7"
+      ]
+    },
+    {
+      "service_id": "s-264e49c56961",
+      "group": "medical-license",
+      "publication_ids": [
+        "case-fffe9afbc805",
+        "case-49dcd4f3c09c",
+        "case-7c1200fad63b",
+        "case-fa8a4518f076",
+        "case-e2ae181e6388",
+        "case-6f9d8260d77b",
+        "case-3d377380d0da",
+        "case-defd69b19168",
+        "case-b4b1466084f4",
+        "case-85f776aa95",
+        "case-ce74630ffdab",
+        "case-7c75da3fc3e6",
+        "case-58d0ffc25ee7",
+        "case-efdc0faddd",
+        "case-p120",
+        "case-342b5c3b14",
+        "case-ee932179e5ad",
+        "case-e9208667ef1c",
+        "case-42bf7dc52e1f",
+        "case-f5a8cf832832",
+        "case-e640387006",
+        "case-8dcc887fa7a7",
+        "case-6ba542799308",
+        "case-d29375365858",
+        "case-efb711e3aadb",
+        "case-7a27f9929b",
+        "case-587ef4c96d62",
+        "case-4802658e8716",
+        "case-bc19079a2914",
+        "case-8b313e202ee7",
+        "case-b6d538212946",
+        "case-0bd21b75f350",
+        "case-f53de615617e",
+        "case-acfda1aa6464",
+        "case-9d89f7b50278",
+        "case-ebacb39c6033",
+        "case-41a2134735",
+        "case-050986ef6d9b",
+        "case-024fd6d78ecb",
+        "case-ad0a24d355",
+        "case-44f337da707c",
+        "case-5ff79d464c",
+        "case-d92fe32c208e",
+        "case-94555a813a",
+        "case-253b84385879",
+        "case-ee3cf8a3a8d4",
+        "case-adc0e3605d67",
+        "case-373cbc856165",
+        "case-0dc2ddf1c2b9",
+        "case-eae7b86626c2",
+        "case-532e62bb6ef6",
+        "case-618ca12f2d82",
+        "case-cd7dd1caf1ce",
+        "case-e7889421790a",
+        "case-d10d5a18dd22",
+        "case-56fc2ed007fa",
+        "case-b4fd09a0035c",
+        "case-242891008c43",
+        "case-4007ac3a7d",
+        "case-c6b5b4acc3aa",
+        "case-af7777506ed0",
+        "case-599e8946df5f",
+        "case-9d1269f56eef",
+        "case-9c9b53b456e4",
+        "case-5f112a1fb90d",
+        "case-42b900e0e078",
+        "case-2b58712ede78",
+        "case-015d11f53024",
+        "case-6a8c3f3a9b06",
+        "case-538f6de985a3",
+        "case-8cf6d1984124",
+        "case-9d7b654e9f84",
+        "case-49113f7d9baf",
+        "case-6b1d7818857f",
+        "case-cd6f734eca3a",
+        "case-b97ebdf7b618"
+      ],
+      "profiles_via_publications_or_media": [
+        "vladimir-gurlov",
+        "edgar"
+      ],
+      "media_ids": [
+        "media-16",
+        "media-17"
+      ],
+      "group_examples_of_needs": [
+        "need-s-264e49c56961",
+        "need-s-97cd5ad9d7b9",
+        "need-s-64bc8742199a"
+      ]
+    },
+    {
+      "service_id": "s-97cd5ad9d7b9",
+      "group": "medical-license",
+      "publication_ids": [
+        "case-p120",
+        "case-0dc2ddf1c2b9"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-264e49c56961",
+        "need-s-97cd5ad9d7b9",
+        "need-s-64bc8742199a"
+      ]
+    },
+    {
+      "service_id": "s-64bc8742199a",
+      "group": "medical-license",
+      "publication_ids": [
+        "case-7e3edabb2ece",
+        "case-4310b6b763de",
+        "case-453d918362cb",
+        "case-f356c82461b9",
+        "case-4bdd6aa9f130",
+        "case-0ad9f5a8384e",
+        "case-4210fab210",
+        "case-467b8156d2bb",
+        "case-5b9fce9ab308"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-264e49c56961",
+        "need-s-97cd5ad9d7b9",
+        "need-s-64bc8742199a"
+      ]
+    },
+    {
+      "service_id": "s-8eec9ed5e078",
+      "group": "medical-license",
+      "publication_ids": [
+        "case-ee932179e5ad",
+        "case-4802658e8716",
+        "case-050986ef6d9b",
+        "case-024fd6d78ecb",
+        "case-adc0e3605d67",
+        "case-373cbc856165",
+        "case-b4fd09a0035c",
+        "case-9d1269f56eef",
+        "case-6a8c3f3a9b06",
+        "case-538f6de985a3"
+      ],
+      "profiles_via_publications_or_media": [
+        "vladimir-gurlov"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-264e49c56961",
+        "need-s-97cd5ad9d7b9",
+        "need-s-64bc8742199a"
+      ]
+    },
+    {
+      "service_id": "s-a1a630030803",
+      "group": "medical-access",
+      "publication_ids": [
+        "case-p120",
+        "case-b7b9dabd34ab",
+        "case-f14b9d08f65e"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [
+        "media-16"
+      ],
+      "group_examples_of_needs": [
+        "need-s-a1a630030803"
+      ]
+    },
+    {
+      "service_id": "s-5f49ce072196",
+      "group": "healthcare",
+      "publication_ids": [
+        "case-626981cf64c6",
+        "case-220d7b733007",
+        "case-a0b62ea4042d",
+        "case-49dcd4f3c09c",
+        "case-p11",
+        "case-7c1200fad63b",
+        "case-fa8a4518f076",
+        "case-e2ae181e6388",
+        "case-6f9d8260d77b",
+        "case-3d377380d0da",
+        "case-d405192ffd29",
+        "case-b4b1466084f4",
+        "case-ef8d92b9b287",
+        "case-4310b6b763de",
+        "case-85f776aa95",
+        "case-645e298a8eaf",
+        "case-00d14c74843b",
+        "case-58d0ffc25ee7",
+        "case-efdc0faddd",
+        "case-2ea11afc8682",
+        "case-342b5c3b14",
+        "case-f356c82461b9",
+        "case-e9208667ef1c",
+        "case-41c29a60c169",
+        "case-3b618e9edc",
+        "case-24eab17fa775",
+        "case-4bdd6aa9f130",
+        "case-e640387006",
+        "case-8dcc887fa7a7",
+        "case-6ba542799308",
+        "case-b097294ccee5",
+        "case-d29375365858",
+        "case-bc9a21329a6e",
+        "case-7a27f9929b",
+        "case-587ef4c96d62",
+        "case-0ad9f5a8384e",
+        "case-46000aa1bf3e",
+        "case-2869c593a18b",
+        "case-3eaa1c93b7",
+        "case-05443f32807a",
+        "case-8d58140be651",
+        "case-d90bf35664dc",
+        "case-3ea53015b8ce",
+        "case-85ef2b5af2b6",
+        "case-4210fab210",
+        "case-f54831776236",
+        "case-acfda1aa6464",
+        "case-ebacb39c6033",
+        "case-41a2134735",
+        "case-ad0a24d355",
+        "case-acd895a5f833",
+        "case-66a1c8717135",
+        "case-09229cc199ff",
+        "case-7ac399065ffc",
+        "case-5ff79d464c",
+        "case-253b84385879",
+        "case-ef582522b5",
+        "case-79da86339e00",
+        "case-0a10af46de56",
+        "case-532e62bb6ef6",
+        "case-f5a0e3195d8c",
+        "case-56fc2ed007fa",
+        "case-c6b5b4acc3aa"
+      ],
+      "profiles_via_publications_or_media": [
+        "vladimir-gurlov",
+        "ulyanec-karina",
+        "edgar"
+      ],
+      "media_ids": [
+        "media-10",
+        "media-15"
+      ],
+      "group_examples_of_needs": [
+        "need-s-5f49ce072196"
+      ]
+    },
+    {
+      "service_id": "s-0868c7d48f17",
+      "group": "healthcare",
+      "publication_ids": [
+        "case-626981cf64c6",
+        "case-b2f3fe83fd9a",
+        "case-b097294ccee5",
+        "case-7a27f9929b",
+        "case-9c86fc15c8be",
+        "case-05443f32807a",
+        "case-fb20356422f2"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-5f49ce072196"
+      ]
+    },
+    {
+      "service_id": "s-b9104cd766d2",
+      "group": "healthcare",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-5f49ce072196"
+      ]
+    },
+    {
+      "service_id": "s-2f0b0f42e946",
+      "group": "healthcare",
+      "publication_ids": [
+        "case-365e3f6c42"
+      ],
+      "profiles_via_publications_or_media": [
+        "ulyanec-karina"
+      ],
+      "media_ids": [
+        "media-9"
+      ],
+      "group_examples_of_needs": [
+        "need-s-5f49ce072196"
+      ]
+    },
+    {
+      "service_id": "s-98839abbd027",
+      "group": "healthcare",
+      "publication_ids": [
+        "case-acd895a5f833",
+        "case-eae7b86626c2"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [
+        "media-4"
+      ],
+      "group_examples_of_needs": [
+        "need-s-5f49ce072196"
+      ]
+    },
+    {
+      "service_id": "s-3b2072b62dea",
+      "group": "medical-supply",
+      "publication_ids": [
+        "case-e5c27e40b602",
+        "case-p55",
+        "case-98ba3186f0",
+        "case-b7b9dabd34ab",
+        "case-389182043dd9",
+        "case-77b96f7b5b31",
+        "case-4a80dea960",
+        "case-025ff8895ae9",
+        "case-f14b9d08f65e",
+        "case-212b5a0abfc9",
+        "case-28953a331ae6",
+        "case-65b504634dba",
+        "case-950ddd97a103",
+        "case-84906282da8c",
+        "case-842c2617b39d",
+        "case-cd8931bece65",
+        "case-af446c84c757"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-3b2072b62dea",
+        "need-s-628c003fb97b"
+      ]
+    },
+    {
+      "service_id": "s-628c003fb97b",
+      "group": "medical-supply",
+      "publication_ids": [
+        "case-ea604e2f02e7",
+        "case-dcf2c3344a07",
+        "case-f1625ba0ccc1",
+        "case-5a91f95134fe"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-3b2072b62dea",
+        "need-s-628c003fb97b"
+      ]
+    },
+    {
+      "service_id": "s-36afc54afc54",
+      "group": "medical-supply",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-3b2072b62dea",
+        "need-s-628c003fb97b"
+      ]
+    },
+    {
+      "service_id": "s-05f22346c5bc",
+      "group": "medical-supply",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-3b2072b62dea",
+        "need-s-628c003fb97b"
+      ]
+    },
+    {
+      "service_id": "s-98b9e6383512",
+      "group": "medical-supply",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-3b2072b62dea",
+        "need-s-628c003fb97b"
+      ]
+    },
+    {
+      "service_id": "s-dd2d9a74132f",
+      "group": "medical-supply",
+      "publication_ids": [
+        "case-16b950a543bf"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-3b2072b62dea",
+        "need-s-628c003fb97b"
+      ]
+    },
+    {
+      "service_id": "s-170b5e054c43",
+      "group": "medical-supply",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-3b2072b62dea",
+        "need-s-628c003fb97b"
+      ]
+    },
+    {
+      "service_id": "s-b9ef565515b5",
+      "group": "medical-supply",
+      "publication_ids": [
+        "case-0180e7cd5236",
+        "case-12d990ca3553"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-3b2072b62dea",
+        "need-s-628c003fb97b"
+      ]
+    },
+    {
+      "service_id": "s-f835df20af5c",
+      "group": "medical-supply",
+      "publication_ids": [
+        "case-cc2c5b38843a",
+        "case-24a7e1a11a",
+        "case-acd87fdf223f"
+      ],
+      "profiles_via_publications_or_media": [
+        "marina-losenko"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-3b2072b62dea",
+        "need-s-628c003fb97b"
+      ]
+    },
+    {
+      "service_id": "s-6722674f7f4c",
+      "group": "medical-supply",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-3b2072b62dea",
+        "need-s-628c003fb97b"
+      ]
+    },
+    {
+      "service_id": "s-b005f51ce396",
+      "group": "medical-supply",
+      "publication_ids": [
+        "case-c70c40aed2e5",
+        "case-4747c26d98ad",
+        "case-5b5559187c5e"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-3b2072b62dea",
+        "need-s-628c003fb97b"
+      ]
+    },
+    {
+      "service_id": "s-220d7b733007",
+      "group": "shelter",
+      "publication_ids": [
+        "case-220d7b733007",
+        "case-p113"
+      ],
+      "profiles_via_publications_or_media": [
+        "edgar"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-220d7b733007"
+      ]
+    },
+    {
+      "service_id": "s-5c58631ac88f",
+      "group": "civil-protection",
+      "publication_ids": [
+        "case-efdc0faddd"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-745cc5435302",
+        "need-s-4eed14090aec"
+      ]
+    },
+    {
+      "service_id": "s-745cc5435302",
+      "group": "civil-protection",
+      "publication_ids": [
+        "case-220d7b733007"
+      ],
+      "profiles_via_publications_or_media": [
+        "edgar"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-745cc5435302",
+        "need-s-4eed14090aec"
+      ]
+    },
+    {
+      "service_id": "s-e771978d44d2",
+      "group": "civil-protection",
+      "publication_ids": [
+        "case-707d1c102ca4",
+        "case-9795643643bb",
+        "case-79371d4b38d4"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-745cc5435302",
+        "need-s-4eed14090aec"
+      ]
+    },
+    {
+      "service_id": "s-6e03c74d5940",
+      "group": "civil-protection",
+      "publication_ids": [
+        "case-6864dd3bc249",
+        "case-7a77c9597d"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-745cc5435302",
+        "need-s-4eed14090aec"
+      ]
+    },
+    {
+      "service_id": "s-4eed14090aec",
+      "group": "civil-protection",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-745cc5435302",
+        "need-s-4eed14090aec"
+      ]
+    },
+    {
+      "service_id": "s-fa5a9db17cc3",
+      "group": "trademark",
+      "publication_ids": [
+        "case-d8d44f78b122",
+        "case-f1497beef7b4",
+        "case-b64488895f02"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-fa5a9db17cc3",
+        "need-s-b9be28b11356",
+        "need-s-cc76761d896c",
+        "need-s-b9a949b61fcd"
+      ]
+    },
+    {
+      "service_id": "s-51e751a62dfc",
+      "group": "trademark",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-fa5a9db17cc3",
+        "need-s-b9be28b11356",
+        "need-s-cc76761d896c",
+        "need-s-b9a949b61fcd"
+      ]
+    },
+    {
+      "service_id": "s-b9be28b11356",
+      "group": "trademark",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-fa5a9db17cc3",
+        "need-s-b9be28b11356",
+        "need-s-cc76761d896c",
+        "need-s-b9a949b61fcd"
+      ]
+    },
+    {
+      "service_id": "s-cc76761d896c",
+      "group": "trademark",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-fa5a9db17cc3",
+        "need-s-b9be28b11356",
+        "need-s-cc76761d896c",
+        "need-s-b9a949b61fcd"
+      ]
+    },
+    {
+      "service_id": "s-7c633d60218a",
+      "group": "trademark",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-fa5a9db17cc3",
+        "need-s-b9be28b11356",
+        "need-s-cc76761d896c",
+        "need-s-b9a949b61fcd"
+      ]
+    },
+    {
+      "service_id": "s-cd041de4725d",
+      "group": "trademark",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-fa5a9db17cc3",
+        "need-s-b9be28b11356",
+        "need-s-cc76761d896c",
+        "need-s-b9a949b61fcd"
+      ]
+    },
+    {
+      "service_id": "s-807a3aeb75bd",
+      "group": "trademark",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-fa5a9db17cc3",
+        "need-s-b9be28b11356",
+        "need-s-cc76761d896c",
+        "need-s-b9a949b61fcd"
+      ]
+    },
+    {
+      "service_id": "s-b9a949b61fcd",
+      "group": "trademark",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [
+        "media-3"
+      ],
+      "group_examples_of_needs": [
+        "need-s-fa5a9db17cc3",
+        "need-s-b9be28b11356",
+        "need-s-cc76761d896c",
+        "need-s-b9a949b61fcd"
+      ]
+    },
+    {
+      "service_id": "s-fd59326195d3",
+      "group": "trademark",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-fa5a9db17cc3",
+        "need-s-b9be28b11356",
+        "need-s-cc76761d896c",
+        "need-s-b9a949b61fcd"
+      ]
+    },
+    {
+      "service_id": "s-beb424d976bd",
+      "group": "ip-rights",
+      "publication_ids": [
+        "case-d49b1542445c",
+        "case-p255",
+        "case-cddfc57a82ff",
+        "case-0597aa5f778b",
+        "case-741641949c1e"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-beb424d976bd",
+        "need-s-5e4350e5a568"
+      ]
+    },
+    {
+      "service_id": "s-3201ceb8c31f",
+      "group": "ip-rights",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-beb424d976bd",
+        "need-s-5e4350e5a568"
+      ]
+    },
+    {
+      "service_id": "s-ea8bd63a6c8a",
+      "group": "ip-rights",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [
+        "media-3"
+      ],
+      "group_examples_of_needs": [
+        "need-s-beb424d976bd",
+        "need-s-5e4350e5a568"
+      ]
+    },
+    {
+      "service_id": "s-118169067729",
+      "group": "ip-rights",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-beb424d976bd",
+        "need-s-5e4350e5a568"
+      ]
+    },
+    {
+      "service_id": "s-65aa9f81cedb",
+      "group": "ip-rights",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-beb424d976bd",
+        "need-s-5e4350e5a568"
+      ]
+    },
+    {
+      "service_id": "s-fb0bedaa35d8",
+      "group": "ip-rights",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-beb424d976bd",
+        "need-s-5e4350e5a568"
+      ]
+    },
+    {
+      "service_id": "s-17970cf41a25",
+      "group": "ip-rights",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-beb424d976bd",
+        "need-s-5e4350e5a568"
+      ]
+    },
+    {
+      "service_id": "s-29faf725f549",
+      "group": "ip-rights",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-beb424d976bd",
+        "need-s-5e4350e5a568"
+      ]
+    },
+    {
+      "service_id": "s-33570e3fde92",
+      "group": "ip-rights",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-beb424d976bd",
+        "need-s-5e4350e5a568"
+      ]
+    },
+    {
+      "service_id": "s-5e4350e5a568",
+      "group": "ip-rights",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-beb424d976bd",
+        "need-s-5e4350e5a568"
+      ]
+    },
+    {
+      "service_id": "s-81340b1b716a",
+      "group": "ip-rights",
+      "publication_ids": [
+        "case-d49b1542445c",
+        "case-f7fe76aac0aa",
+        "case-p255",
+        "case-cddfc57a82ff",
+        "case-0597aa5f778b",
+        "case-741641949c1e",
+        "case-227b3a91a150",
+        "case-13e179cc93ea",
+        "case-f1497beef7b4"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-beb424d976bd",
+        "need-s-5e4350e5a568"
+      ]
+    },
+    {
+      "service_id": "s-8f3aa9d9c19e",
+      "group": "ip-disputes",
+      "publication_ids": [
+        "case-p255"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-d8cc950a6cec"
+      ]
+    },
+    {
+      "service_id": "s-8e9a05a8087d",
+      "group": "ip-disputes",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-d8cc950a6cec"
+      ]
+    },
+    {
+      "service_id": "s-ec4edd7d71e1",
+      "group": "ip-disputes",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-d8cc950a6cec"
+      ]
+    },
+    {
+      "service_id": "s-d8cc950a6cec",
+      "group": "ip-disputes",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-d8cc950a6cec"
+      ]
+    },
+    {
+      "service_id": "s-920e0b3dada8",
+      "group": "energy",
+      "publication_ids": [
+        "case-91e0b57f2e25",
+        "case-p13",
+        "case-92e72ca8128c",
+        "case-00bf08982e3d",
+        "case-33116e3350f9",
+        "case-a670c22063a9",
+        "case-71efad69bb65",
+        "case-bdd3f6b161db",
+        "case-abe01d7ffbbf",
+        "case-04ceb11c1778",
+        "case-dd36c3ea1743",
+        "case-cf33e7101aa4"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-f6076ff65c21",
+        "need-s-9a23be790fce",
+        "need-s-5d315bfb761f",
+        "need-s-72ae08296b0a"
+      ]
+    },
+    {
+      "service_id": "s-05ef12b0f570",
+      "group": "energy",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-f6076ff65c21",
+        "need-s-9a23be790fce",
+        "need-s-5d315bfb761f",
+        "need-s-72ae08296b0a"
+      ]
+    },
+    {
+      "service_id": "s-f6076ff65c21",
+      "group": "energy",
+      "publication_ids": [
+        "case-p13",
+        "case-bff9824aa130",
+        "case-71efad69bb65",
+        "case-a66be5e7bd41",
+        "case-e5f3d976e8dc"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [
+        "media-14"
+      ],
+      "group_examples_of_needs": [
+        "need-s-f6076ff65c21",
+        "need-s-9a23be790fce",
+        "need-s-5d315bfb761f",
+        "need-s-72ae08296b0a"
+      ]
+    },
+    {
+      "service_id": "s-72ae08296b0a",
+      "group": "energy",
+      "publication_ids": [
+        "case-p13"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-f6076ff65c21",
+        "need-s-9a23be790fce",
+        "need-s-5d315bfb761f",
+        "need-s-72ae08296b0a"
+      ]
+    },
+    {
+      "service_id": "s-1bca96617257",
+      "group": "energy",
+      "publication_ids": [
+        "case-bff9824aa130"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [
+        "media-14"
+      ],
+      "group_examples_of_needs": [
+        "need-s-f6076ff65c21",
+        "need-s-9a23be790fce",
+        "need-s-5d315bfb761f",
+        "need-s-72ae08296b0a"
+      ]
+    },
+    {
+      "service_id": "s-5d315bfb761f",
+      "group": "energy",
+      "publication_ids": [
+        "case-p13",
+        "case-00bf08982e3d",
+        "case-cadaf3dc4723",
+        "case-a670c22063a9",
+        "case-5924014b4758"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-f6076ff65c21",
+        "need-s-9a23be790fce",
+        "need-s-5d315bfb761f",
+        "need-s-72ae08296b0a"
+      ]
+    },
+    {
+      "service_id": "s-8cd81ec92662",
+      "group": "energy",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-f6076ff65c21",
+        "need-s-9a23be790fce",
+        "need-s-5d315bfb761f",
+        "need-s-72ae08296b0a"
+      ]
+    },
+    {
+      "service_id": "s-9a23be790fce",
+      "group": "energy",
+      "publication_ids": [
+        "case-5924014b4758",
+        "case-p465"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-f6076ff65c21",
+        "need-s-9a23be790fce",
+        "need-s-5d315bfb761f",
+        "need-s-72ae08296b0a"
+      ]
+    },
+    {
+      "service_id": "s-35110a2a0858",
+      "group": "energy",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-f6076ff65c21",
+        "need-s-9a23be790fce",
+        "need-s-5d315bfb761f",
+        "need-s-72ae08296b0a"
+      ]
+    },
+    {
+      "service_id": "s-65ad545405fc",
+      "group": "company",
+      "publication_ids": [
+        "case-be0a4a9be92d",
+        "case-698aa4b4e455",
+        "case-1b7d525f08df"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-914fedfd9dab",
+        "need-s-20aca50f4bff",
+        "need-s-6c1bcc7baa76",
+        "need-s-aaee8dc75827",
+        "need-s-000a3367563c",
+        "need-s-725fe32d35ef",
+        "need-s-b8db32ead125",
+        "need-s-796dcbc8c14e"
+      ]
+    },
+    {
+      "service_id": "s-914fedfd9dab",
+      "group": "company",
+      "publication_ids": [
+        "case-b4b1466084f4",
+        "case-69db16f82615",
+        "case-a6231e1735",
+        "case-3d3667fa8a",
+        "case-e8b3633699",
+        "case-30a3356aa2",
+        "case-1685da92d9c7",
+        "case-1b7d525f08df",
+        "case-f0ca54bc8f",
+        "case-c95adc15dbb8",
+        "case-8182ae5c44",
+        "case-201613b552",
+        "case-813fc68e14",
+        "case-b6ccd7020d6d",
+        "case-cb37ab45258b",
+        "case-d800574edae8"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-914fedfd9dab",
+        "need-s-20aca50f4bff",
+        "need-s-6c1bcc7baa76",
+        "need-s-aaee8dc75827",
+        "need-s-000a3367563c",
+        "need-s-725fe32d35ef",
+        "need-s-b8db32ead125",
+        "need-s-796dcbc8c14e"
+      ]
+    },
+    {
+      "service_id": "s-20aca50f4bff",
+      "group": "company",
+      "publication_ids": [
+        "case-a4fc5b0b99"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-914fedfd9dab",
+        "need-s-20aca50f4bff",
+        "need-s-6c1bcc7baa76",
+        "need-s-aaee8dc75827",
+        "need-s-000a3367563c",
+        "need-s-725fe32d35ef",
+        "need-s-b8db32ead125",
+        "need-s-796dcbc8c14e"
+      ]
+    },
+    {
+      "service_id": "s-a2de85bc3bc8",
+      "group": "company",
+      "publication_ids": [
+        "case-255527a765"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-914fedfd9dab",
+        "need-s-20aca50f4bff",
+        "need-s-6c1bcc7baa76",
+        "need-s-aaee8dc75827",
+        "need-s-000a3367563c",
+        "need-s-725fe32d35ef",
+        "need-s-b8db32ead125",
+        "need-s-796dcbc8c14e"
+      ]
+    },
+    {
+      "service_id": "s-6c1bcc7baa76",
+      "group": "company",
+      "publication_ids": [
+        "case-a4a98a341a75"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-914fedfd9dab",
+        "need-s-20aca50f4bff",
+        "need-s-6c1bcc7baa76",
+        "need-s-aaee8dc75827",
+        "need-s-000a3367563c",
+        "need-s-725fe32d35ef",
+        "need-s-b8db32ead125",
+        "need-s-796dcbc8c14e"
+      ]
+    },
+    {
+      "service_id": "s-1c5f843624f9",
+      "group": "company",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-914fedfd9dab",
+        "need-s-20aca50f4bff",
+        "need-s-6c1bcc7baa76",
+        "need-s-aaee8dc75827",
+        "need-s-000a3367563c",
+        "need-s-725fe32d35ef",
+        "need-s-b8db32ead125",
+        "need-s-796dcbc8c14e"
+      ]
+    },
+    {
+      "service_id": "s-7c6051875442",
+      "group": "company",
+      "publication_ids": [
+        "case-e87fa1ac94a4"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-914fedfd9dab",
+        "need-s-20aca50f4bff",
+        "need-s-6c1bcc7baa76",
+        "need-s-aaee8dc75827",
+        "need-s-000a3367563c",
+        "need-s-725fe32d35ef",
+        "need-s-b8db32ead125",
+        "need-s-796dcbc8c14e"
+      ]
+    },
+    {
+      "service_id": "s-aaee8dc75827",
+      "group": "company",
+      "publication_ids": [
+        "case-6b526dee62b9",
+        "case-p25",
+        "case-27571b3e0f",
+        "case-22353d455366",
+        "case-3ce6800ea979",
+        "case-9afab780ab9f",
+        "case-5958fcd20695",
+        "case-24d3c05bfd64",
+        "case-201613b552",
+        "case-f5b52fd221a7",
+        "case-37b6846cc470"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-914fedfd9dab",
+        "need-s-20aca50f4bff",
+        "need-s-6c1bcc7baa76",
+        "need-s-aaee8dc75827",
+        "need-s-000a3367563c",
+        "need-s-725fe32d35ef",
+        "need-s-b8db32ead125",
+        "need-s-796dcbc8c14e"
+      ]
+    },
+    {
+      "service_id": "s-000a3367563c",
+      "group": "company",
+      "publication_ids": [
+        "case-f21a1739b009",
+        "case-5b7b99916cd3",
+        "case-efdc0faddd",
+        "case-3d3667fa8a",
+        "case-043eddaf5c",
+        "case-30a3356aa2",
+        "case-478eb389cbde",
+        "case-698aa4b4e455",
+        "case-8182ae5c44",
+        "case-201613b552",
+        "case-813fc68e14",
+        "case-5ff79d464c",
+        "case-1a363d0d2112",
+        "case-eca150a34581",
+        "case-d800574edae8",
+        "case-5502ac071cd4"
+      ],
+      "profiles_via_publications_or_media": [
+        "marina-losenko"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-914fedfd9dab",
+        "need-s-20aca50f4bff",
+        "need-s-6c1bcc7baa76",
+        "need-s-aaee8dc75827",
+        "need-s-000a3367563c",
+        "need-s-725fe32d35ef",
+        "need-s-b8db32ead125",
+        "need-s-796dcbc8c14e"
+      ]
+    },
+    {
+      "service_id": "s-4b3c7c3321c4",
+      "group": "company",
+      "publication_ids": [
+        "case-eec16bb2293f",
+        "case-9d50297c59",
+        "case-73a5f3e031f9",
+        "case-f12b9c630f4a",
+        "case-7563a9da080e"
+      ],
+      "profiles_via_publications_or_media": [
+        "vladimir-gurlov"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-914fedfd9dab",
+        "need-s-20aca50f4bff",
+        "need-s-6c1bcc7baa76",
+        "need-s-aaee8dc75827",
+        "need-s-000a3367563c",
+        "need-s-725fe32d35ef",
+        "need-s-b8db32ead125",
+        "need-s-796dcbc8c14e"
+      ]
+    },
+    {
+      "service_id": "s-4713a8063105",
+      "group": "company",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-914fedfd9dab",
+        "need-s-20aca50f4bff",
+        "need-s-6c1bcc7baa76",
+        "need-s-aaee8dc75827",
+        "need-s-000a3367563c",
+        "need-s-725fe32d35ef",
+        "need-s-b8db32ead125",
+        "need-s-796dcbc8c14e"
+      ]
+    },
+    {
+      "service_id": "s-a05b559949d1",
+      "group": "company",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-914fedfd9dab",
+        "need-s-20aca50f4bff",
+        "need-s-6c1bcc7baa76",
+        "need-s-aaee8dc75827",
+        "need-s-000a3367563c",
+        "need-s-725fe32d35ef",
+        "need-s-b8db32ead125",
+        "need-s-796dcbc8c14e"
+      ]
+    },
+    {
+      "service_id": "s-e4af0ae02ab7",
+      "group": "company",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-914fedfd9dab",
+        "need-s-20aca50f4bff",
+        "need-s-6c1bcc7baa76",
+        "need-s-aaee8dc75827",
+        "need-s-000a3367563c",
+        "need-s-725fe32d35ef",
+        "need-s-b8db32ead125",
+        "need-s-796dcbc8c14e"
+      ]
+    },
+    {
+      "service_id": "s-710844ca7cea",
+      "group": "company",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-914fedfd9dab",
+        "need-s-20aca50f4bff",
+        "need-s-6c1bcc7baa76",
+        "need-s-aaee8dc75827",
+        "need-s-000a3367563c",
+        "need-s-725fe32d35ef",
+        "need-s-b8db32ead125",
+        "need-s-796dcbc8c14e"
+      ]
+    },
+    {
+      "service_id": "s-16abedafc49e",
+      "group": "company",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-914fedfd9dab",
+        "need-s-20aca50f4bff",
+        "need-s-6c1bcc7baa76",
+        "need-s-aaee8dc75827",
+        "need-s-000a3367563c",
+        "need-s-725fe32d35ef",
+        "need-s-b8db32ead125",
+        "need-s-796dcbc8c14e"
+      ]
+    },
+    {
+      "service_id": "s-8969e9309dfd",
+      "group": "company",
+      "publication_ids": [
+        "case-f67ac71c2d52",
+        "case-4cd4409f19ef"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-914fedfd9dab",
+        "need-s-20aca50f4bff",
+        "need-s-6c1bcc7baa76",
+        "need-s-aaee8dc75827",
+        "need-s-000a3367563c",
+        "need-s-725fe32d35ef",
+        "need-s-b8db32ead125",
+        "need-s-796dcbc8c14e"
+      ]
+    },
+    {
+      "service_id": "s-c3adf7b0c993",
+      "group": "company",
+      "publication_ids": [
+        "case-3253a3bbae2f",
+        "case-eb6665bf6925"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-914fedfd9dab",
+        "need-s-20aca50f4bff",
+        "need-s-6c1bcc7baa76",
+        "need-s-aaee8dc75827",
+        "need-s-000a3367563c",
+        "need-s-725fe32d35ef",
+        "need-s-b8db32ead125",
+        "need-s-796dcbc8c14e"
+      ]
+    },
+    {
+      "service_id": "s-725fe32d35ef",
+      "group": "company",
+      "publication_ids": [
+        "case-8dc1ee9f0f68"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-914fedfd9dab",
+        "need-s-20aca50f4bff",
+        "need-s-6c1bcc7baa76",
+        "need-s-aaee8dc75827",
+        "need-s-000a3367563c",
+        "need-s-725fe32d35ef",
+        "need-s-b8db32ead125",
+        "need-s-796dcbc8c14e"
+      ]
+    },
+    {
+      "service_id": "s-e6a4edf9b097",
+      "group": "company",
+      "publication_ids": [
+        "case-7d47bbd7d191"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-914fedfd9dab",
+        "need-s-20aca50f4bff",
+        "need-s-6c1bcc7baa76",
+        "need-s-aaee8dc75827",
+        "need-s-000a3367563c",
+        "need-s-725fe32d35ef",
+        "need-s-b8db32ead125",
+        "need-s-796dcbc8c14e"
+      ]
+    },
+    {
+      "service_id": "s-10f1e271f99c",
+      "group": "company",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-914fedfd9dab",
+        "need-s-20aca50f4bff",
+        "need-s-6c1bcc7baa76",
+        "need-s-aaee8dc75827",
+        "need-s-000a3367563c",
+        "need-s-725fe32d35ef",
+        "need-s-b8db32ead125",
+        "need-s-796dcbc8c14e"
+      ]
+    },
+    {
+      "service_id": "s-8f339043065b",
+      "group": "company",
+      "publication_ids": [
+        "case-b574d4ffa537"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-914fedfd9dab",
+        "need-s-20aca50f4bff",
+        "need-s-6c1bcc7baa76",
+        "need-s-aaee8dc75827",
+        "need-s-000a3367563c",
+        "need-s-725fe32d35ef",
+        "need-s-b8db32ead125",
+        "need-s-796dcbc8c14e"
+      ]
+    },
+    {
+      "service_id": "s-b8db32ead125",
+      "group": "company",
+      "publication_ids": [
+        "case-p25",
+        "case-c7b87ff942ab",
+        "case-740e9de30f29",
+        "case-972e4f968690",
+        "case-32a411d76029",
+        "case-a84e5f16a6f8",
+        "case-c2b493308b",
+        "case-fde06331e75d",
+        "case-d8d44f78b122",
+        "case-a67452adc1c3",
+        "case-7ad594a59bef",
+        "case-e41827359464",
+        "case-d4b548822f3d",
+        "case-781a77e14fd0",
+        "case-8e8441616eec",
+        "case-afeed3bca659",
+        "case-91c81b45bfb4",
+        "case-e702a2e509f8",
+        "case-3f6ee0491c"
+      ],
+      "profiles_via_publications_or_media": [
+        "vladimir-gurlov",
+        "edgar"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-914fedfd9dab",
+        "need-s-20aca50f4bff",
+        "need-s-6c1bcc7baa76",
+        "need-s-aaee8dc75827",
+        "need-s-000a3367563c",
+        "need-s-725fe32d35ef",
+        "need-s-b8db32ead125",
+        "need-s-796dcbc8c14e"
+      ]
+    },
+    {
+      "service_id": "s-796dcbc8c14e",
+      "group": "company",
+      "publication_ids": [
+        "case-d405192ffd29",
+        "case-27571b3e0f",
+        "case-683f4830ea15",
+        "case-b64488895f02",
+        "case-9184676d6a28"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-914fedfd9dab",
+        "need-s-20aca50f4bff",
+        "need-s-6c1bcc7baa76",
+        "need-s-aaee8dc75827",
+        "need-s-000a3367563c",
+        "need-s-725fe32d35ef",
+        "need-s-b8db32ead125",
+        "need-s-796dcbc8c14e"
+      ]
+    },
+    {
+      "service_id": "s-9cab106117e7",
+      "group": "company",
+      "publication_ids": [
+        "case-p25",
+        "case-d16f61edb3",
+        "case-27571b3e0f",
+        "case-22353d455366",
+        "case-972e4f968690",
+        "case-a84e5f16a6f8",
+        "case-c2b493308b",
+        "case-c096659a2a01",
+        "case-9afab780ab9f",
+        "case-fde06331e75d",
+        "case-5958fcd20695",
+        "case-cddfc57a82ff",
+        "case-6510481dc3e0",
+        "case-336039e8c934",
+        "case-d96f9bdccb91",
+        "case-593033ac94a8",
+        "case-d90bf35664dc",
+        "case-df4c3feffb85",
+        "case-a5061a6aca23",
+        "case-7a8579707510",
+        "case-a4a98a341a75",
+        "case-67a9bc8447bf",
+        "case-9cd57c97fe16",
+        "case-5502ac071cd4"
+      ],
+      "profiles_via_publications_or_media": [
+        "marina-losenko"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-914fedfd9dab",
+        "need-s-20aca50f4bff",
+        "need-s-6c1bcc7baa76",
+        "need-s-aaee8dc75827",
+        "need-s-000a3367563c",
+        "need-s-725fe32d35ef",
+        "need-s-b8db32ead125",
+        "need-s-796dcbc8c14e"
+      ]
+    },
+    {
+      "service_id": "s-3dab478b36dd",
+      "group": "nonprofit",
+      "publication_ids": [
+        "case-24142539901c",
+        "case-p87",
+        "case-2b881965d827",
+        "case-o938",
+        "case-288000a8a616",
+        "case-16452cfa58",
+        "case-e73d1a0f0d5c",
+        "case-5247bd0b01c8",
+        "case-1062a747a010",
+        "case-22dd73a19078",
+        "case-fe1b5d66d3b1",
+        "case-3dea0fa20790",
+        "case-121e58677d",
+        "case-491cfcea9d",
+        "case-10f5645a0791",
+        "case-f555af31eb92",
+        "case-f71ef037f769"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [
+        "media-19"
+      ],
+      "group_examples_of_needs": [
+        "need-s-3dab478b36dd",
+        "need-s-e57fa0b4c893",
+        "need-s-f48dcf5f91b2",
+        "need-s-d098815aa92d",
+        "need-s-6db3ee5f89d2",
+        "need-s-2edd0513264c",
+        "need-s-213cadbfb8f8",
+        "need-s-5ce98d2bbed4"
+      ]
+    },
+    {
+      "service_id": "s-81eb211a56c3",
+      "group": "nonprofit",
+      "publication_ids": [
+        "case-23860a0a9ec9",
+        "case-255527a765",
+        "case-58bf71fc6318",
+        "case-6f01a4f10706",
+        "case-42bf7dc52e1f",
+        "case-94ec2768558b",
+        "case-f7fe76aac0aa",
+        "case-149430fc8085",
+        "case-d8d44f78b122",
+        "case-58aadb8b11be",
+        "case-4e840cf0ec71",
+        "case-17bd85a31c40",
+        "case-e06fde1e4e42",
+        "case-22dd73a19078",
+        "case-41c91b4d1d81",
+        "case-62f28ecfbdec",
+        "case-a6a38c41f146",
+        "case-8721c00e464a",
+        "case-8db699bdda5f",
+        "case-4a5f3a097f4c",
+        "case-1e53b61007"
+      ],
+      "profiles_via_publications_or_media": [
+        "vladimir-gurlov"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-3dab478b36dd",
+        "need-s-e57fa0b4c893",
+        "need-s-f48dcf5f91b2",
+        "need-s-d098815aa92d",
+        "need-s-6db3ee5f89d2",
+        "need-s-2edd0513264c",
+        "need-s-213cadbfb8f8",
+        "need-s-5ce98d2bbed4"
+      ]
+    },
+    {
+      "service_id": "s-e57fa0b4c893",
+      "group": "nonprofit",
+      "publication_ids": [
+        "case-23860a0a9ec9",
+        "case-255527a765",
+        "case-58bf71fc6318"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-3dab478b36dd",
+        "need-s-e57fa0b4c893",
+        "need-s-f48dcf5f91b2",
+        "need-s-d098815aa92d",
+        "need-s-6db3ee5f89d2",
+        "need-s-2edd0513264c",
+        "need-s-213cadbfb8f8",
+        "need-s-5ce98d2bbed4"
+      ]
+    },
+    {
+      "service_id": "s-f48dcf5f91b2",
+      "group": "nonprofit",
+      "publication_ids": [
+        "case-183a0fd467f1",
+        "case-58aadb8b11be",
+        "case-6497457acf89",
+        "case-8f17bcf48ae3",
+        "case-698aa4b4e455",
+        "case-a6a38c41f146",
+        "case-8db699bdda5f",
+        "case-bdb8042cc6fb",
+        "case-534435bbcae7",
+        "case-1e53b61007",
+        "case-45220d2ceccf"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-3dab478b36dd",
+        "need-s-e57fa0b4c893",
+        "need-s-f48dcf5f91b2",
+        "need-s-d098815aa92d",
+        "need-s-6db3ee5f89d2",
+        "need-s-2edd0513264c",
+        "need-s-213cadbfb8f8",
+        "need-s-5ce98d2bbed4"
+      ]
+    },
+    {
+      "service_id": "s-dfbf3251e062",
+      "group": "nonprofit",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-3dab478b36dd",
+        "need-s-e57fa0b4c893",
+        "need-s-f48dcf5f91b2",
+        "need-s-d098815aa92d",
+        "need-s-6db3ee5f89d2",
+        "need-s-2edd0513264c",
+        "need-s-213cadbfb8f8",
+        "need-s-5ce98d2bbed4"
+      ]
+    },
+    {
+      "service_id": "s-d098815aa92d",
+      "group": "nonprofit",
+      "publication_ids": [
+        "case-p87",
+        "case-61821a9bf01a",
+        "case-eafcb554da40",
+        "case-804115ac8a7e",
+        "case-e9c29475d76c"
+      ],
+      "profiles_via_publications_or_media": [
+        "marina-losenko"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-3dab478b36dd",
+        "need-s-e57fa0b4c893",
+        "need-s-f48dcf5f91b2",
+        "need-s-d098815aa92d",
+        "need-s-6db3ee5f89d2",
+        "need-s-2edd0513264c",
+        "need-s-213cadbfb8f8",
+        "need-s-5ce98d2bbed4"
+      ]
+    },
+    {
+      "service_id": "s-6db3ee5f89d2",
+      "group": "nonprofit",
+      "publication_ids": [
+        "case-c050657bc230",
+        "case-5d6b9a42fffb"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-3dab478b36dd",
+        "need-s-e57fa0b4c893",
+        "need-s-f48dcf5f91b2",
+        "need-s-d098815aa92d",
+        "need-s-6db3ee5f89d2",
+        "need-s-2edd0513264c",
+        "need-s-213cadbfb8f8",
+        "need-s-5ce98d2bbed4"
+      ]
+    },
+    {
+      "service_id": "s-a2be9eb3d5fd",
+      "group": "nonprofit",
+      "publication_ids": [
+        "case-0736650a73c1",
+        "case-991509fc4f0c",
+        "case-2e11e52469",
+        "case-e482bfca01"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-3dab478b36dd",
+        "need-s-e57fa0b4c893",
+        "need-s-f48dcf5f91b2",
+        "need-s-d098815aa92d",
+        "need-s-6db3ee5f89d2",
+        "need-s-2edd0513264c",
+        "need-s-213cadbfb8f8",
+        "need-s-5ce98d2bbed4"
+      ]
+    },
+    {
+      "service_id": "s-2edd0513264c",
+      "group": "nonprofit",
+      "publication_ids": [
+        "case-5d6b9a42fffb",
+        "case-a288f42dc819",
+        "case-534435bbcae7"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-3dab478b36dd",
+        "need-s-e57fa0b4c893",
+        "need-s-f48dcf5f91b2",
+        "need-s-d098815aa92d",
+        "need-s-6db3ee5f89d2",
+        "need-s-2edd0513264c",
+        "need-s-213cadbfb8f8",
+        "need-s-5ce98d2bbed4"
+      ]
+    },
+    {
+      "service_id": "s-213cadbfb8f8",
+      "group": "nonprofit",
+      "publication_ids": [
+        "case-121e58677d"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-3dab478b36dd",
+        "need-s-e57fa0b4c893",
+        "need-s-f48dcf5f91b2",
+        "need-s-d098815aa92d",
+        "need-s-6db3ee5f89d2",
+        "need-s-2edd0513264c",
+        "need-s-213cadbfb8f8",
+        "need-s-5ce98d2bbed4"
+      ]
+    },
+    {
+      "service_id": "s-5ce98d2bbed4",
+      "group": "nonprofit",
+      "publication_ids": [
+        "case-9267ecd54c52",
+        "case-23860a0a9ec9",
+        "case-255527a765",
+        "case-4e840cf0ec71",
+        "case-17bd85a31c40",
+        "case-e06fde1e4e42",
+        "case-8f17bcf48ae3",
+        "case-4a5f3a097f4c",
+        "case-39b7e125a8b3"
+      ],
+      "profiles_via_publications_or_media": [
+        "vladimir-gurlov"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-3dab478b36dd",
+        "need-s-e57fa0b4c893",
+        "need-s-f48dcf5f91b2",
+        "need-s-d098815aa92d",
+        "need-s-6db3ee5f89d2",
+        "need-s-2edd0513264c",
+        "need-s-213cadbfb8f8",
+        "need-s-5ce98d2bbed4"
+      ]
+    },
+    {
+      "service_id": "s-4c8649530a2e",
+      "group": "nonprofit",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-3dab478b36dd",
+        "need-s-e57fa0b4c893",
+        "need-s-f48dcf5f91b2",
+        "need-s-d098815aa92d",
+        "need-s-6db3ee5f89d2",
+        "need-s-2edd0513264c",
+        "need-s-213cadbfb8f8",
+        "need-s-5ce98d2bbed4"
+      ]
+    },
+    {
+      "service_id": "s-7743c0dd9ab9",
+      "group": "nonprofit",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-3dab478b36dd",
+        "need-s-e57fa0b4c893",
+        "need-s-f48dcf5f91b2",
+        "need-s-d098815aa92d",
+        "need-s-6db3ee5f89d2",
+        "need-s-2edd0513264c",
+        "need-s-213cadbfb8f8",
+        "need-s-5ce98d2bbed4"
+      ]
+    },
+    {
+      "service_id": "s-7b06bc574857",
+      "group": "nonprofit",
+      "publication_ids": [
+        "case-6f01a4f10706"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-3dab478b36dd",
+        "need-s-e57fa0b4c893",
+        "need-s-f48dcf5f91b2",
+        "need-s-d098815aa92d",
+        "need-s-6db3ee5f89d2",
+        "need-s-2edd0513264c",
+        "need-s-213cadbfb8f8",
+        "need-s-5ce98d2bbed4"
+      ]
+    },
+    {
+      "service_id": "s-0c4f3ac29d42",
+      "group": "nonprofit",
+      "publication_ids": [
+        "case-afd1a94751b4"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-3dab478b36dd",
+        "need-s-e57fa0b4c893",
+        "need-s-f48dcf5f91b2",
+        "need-s-d098815aa92d",
+        "need-s-6db3ee5f89d2",
+        "need-s-2edd0513264c",
+        "need-s-213cadbfb8f8",
+        "need-s-5ce98d2bbed4"
+      ]
+    },
+    {
+      "service_id": "s-3b86c62970f0",
+      "group": "nonprofit",
+      "publication_ids": [
+        "case-5d6b9a42fffb",
+        "case-p87",
+        "case-94ec2768558b",
+        "case-o938",
+        "case-ecddf9f76746",
+        "case-a288f42dc819",
+        "case-683f4830ea15",
+        "case-16452cfa58",
+        "case-a1fed434e84f",
+        "case-e482bfca01",
+        "case-a8375bbb4bd2",
+        "case-10f5645a0791",
+        "case-d35d14a80143"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-3dab478b36dd",
+        "need-s-e57fa0b4c893",
+        "need-s-f48dcf5f91b2",
+        "need-s-d098815aa92d",
+        "need-s-6db3ee5f89d2",
+        "need-s-2edd0513264c",
+        "need-s-213cadbfb8f8",
+        "need-s-5ce98d2bbed4"
+      ]
+    },
+    {
+      "service_id": "s-5481d4e1c3cc",
+      "group": "ongoing",
+      "publication_ids": [
+        "case-f687aca9ce6a",
+        "case-3ce6800ea979",
+        "case-58a3f4806a57",
+        "case-24d3c05bfd64",
+        "case-18c65cec592d",
+        "case-4e6ed1e31efe",
+        "case-9d50297c59",
+        "case-f62c5c46aa8e"
+      ],
+      "profiles_via_publications_or_media": [
+        "vladimir-gurlov"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-6f394dba2bdd",
+        "need-s-066a766a3e74",
+        "need-s-4d0943b69463",
+        "need-s-99d096b19a94"
+      ]
+    },
+    {
+      "service_id": "s-4d0943b69463",
+      "group": "ongoing",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-6f394dba2bdd",
+        "need-s-066a766a3e74",
+        "need-s-4d0943b69463",
+        "need-s-99d096b19a94"
+      ]
+    },
+    {
+      "service_id": "s-6f394dba2bdd",
+      "group": "ongoing",
+      "publication_ids": [
+        "case-p39",
+        "case-85f776aa95",
+        "case-00bf08982e3d",
+        "case-2b881965d827",
+        "case-581c8c352353",
+        "case-3d3667fa8a",
+        "case-288000a8a616",
+        "case-0199dfda362d",
+        "case-b0bc77581ba1",
+        "case-0f28cc489d",
+        "case-3970c666bedd",
+        "case-cfc9403e6a29",
+        "case-d14290b2ff15",
+        "case-a88ae330c29e",
+        "case-18c65cec592d",
+        "case-652119612949",
+        "case-faa645540e37",
+        "case-5d79573b7736",
+        "case-f7e65e49f8e2",
+        "case-70709c5e20ab",
+        "case-f0ca54bc8f",
+        "case-34a95ef8d3a0",
+        "case-b9c5e27a4565"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-6f394dba2bdd",
+        "need-s-066a766a3e74",
+        "need-s-4d0943b69463",
+        "need-s-99d096b19a94"
+      ]
+    },
+    {
+      "service_id": "s-99d096b19a94",
+      "group": "ongoing",
+      "publication_ids": [
+        "case-2e6fe9035834",
+        "case-f21a1739b009",
+        "case-4138afe0e32d",
+        "case-5b7b99916cd3",
+        "case-b406574f70ad",
+        "case-b870f7e82fb3",
+        "case-7c3ddee8bb5f",
+        "case-db7357dfa9ea",
+        "case-1685da92d9c7",
+        "case-fe18217a2a54",
+        "case-0f28cc489d",
+        "case-b6a20202e194",
+        "case-13e179cc93ea",
+        "case-201613b552",
+        "case-5b506d8fdadc",
+        "case-8bb377b7dfaa",
+        "case-0c8eb44b00b5"
+      ],
+      "profiles_via_publications_or_media": [
+        "vladimir-gurlov",
+        "edgar"
+      ],
+      "media_ids": [
+        "media-6"
+      ],
+      "group_examples_of_needs": [
+        "need-s-6f394dba2bdd",
+        "need-s-066a766a3e74",
+        "need-s-4d0943b69463",
+        "need-s-99d096b19a94"
+      ]
+    },
+    {
+      "service_id": "s-3e71414539b4",
+      "group": "ongoing",
+      "publication_ids": [
+        "case-3a0bbfbad9e4",
+        "case-130e0f94a859",
+        "case-1685da92d9c7",
+        "case-46000aa1bf3e",
+        "case-611048586867",
+        "case-70ad756ea259",
+        "case-c946af8336a8",
+        "case-f0ca54bc8f"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-6f394dba2bdd",
+        "need-s-066a766a3e74",
+        "need-s-4d0943b69463",
+        "need-s-99d096b19a94"
+      ]
+    },
+    {
+      "service_id": "s-7c12aef8eacf",
+      "group": "ongoing",
+      "publication_ids": [
+        "case-p15",
+        "case-b870f7e82fb3",
+        "case-b9fd0efdca91",
+        "case-6510481dc3e0",
+        "case-6540e1952985",
+        "case-13e179cc93ea",
+        "case-66a1c8717135"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [
+        "media-6"
+      ],
+      "group_examples_of_needs": [
+        "need-s-6f394dba2bdd",
+        "need-s-066a766a3e74",
+        "need-s-4d0943b69463",
+        "need-s-99d096b19a94"
+      ]
+    },
+    {
+      "service_id": "s-89f9e57eada0",
+      "group": "ongoing",
+      "publication_ids": [
+        "case-ecf2ef8298c1",
+        "case-eef00bbe24da",
+        "case-b104bc8ab83d",
+        "case-5da3cc3b7e08",
+        "case-b9c5e27a4565",
+        "case-cf33e7101aa4"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-6f394dba2bdd",
+        "need-s-066a766a3e74",
+        "need-s-4d0943b69463",
+        "need-s-99d096b19a94"
+      ]
+    },
+    {
+      "service_id": "s-31e0730a4b73",
+      "group": "ongoing",
+      "publication_ids": [
+        "case-9add96f5180e",
+        "case-b6ccd7020d6d"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-6f394dba2bdd",
+        "need-s-066a766a3e74",
+        "need-s-4d0943b69463",
+        "need-s-99d096b19a94"
+      ]
+    },
+    {
+      "service_id": "s-1d5173da06df",
+      "group": "ongoing",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-6f394dba2bdd",
+        "need-s-066a766a3e74",
+        "need-s-4d0943b69463",
+        "need-s-99d096b19a94"
+      ]
+    },
+    {
+      "service_id": "s-066a766a3e74",
+      "group": "ongoing",
+      "publication_ids": [
+        "case-3d3667fa8a",
+        "case-6e19b82cdfce",
+        "case-8dc1ee9f0f68",
+        "case-e8b3633699",
+        "case-0199dfda362d",
+        "case-616f19087ec3",
+        "case-813fc68e14",
+        "case-77e5fae13e",
+        "case-ad79082d5b74",
+        "case-8e8441616eec",
+        "case-0be8ce4ab349",
+        "case-2765791391c6",
+        "case-1763822f006c"
+      ],
+      "profiles_via_publications_or_media": [
+        "vladimir-gurlov"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-6f394dba2bdd",
+        "need-s-066a766a3e74",
+        "need-s-4d0943b69463",
+        "need-s-99d096b19a94"
+      ]
+    },
+    {
+      "service_id": "s-9daf3f7b5586",
+      "group": "company-transfer",
+      "publication_ids": [
+        "case-c61ef8261d33",
+        "case-121e58677d",
+        "case-7ac399065ffc"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-907ce58626b6",
+        "need-s-ced00c354299",
+        "need-s-2ce346eb429b",
+        "need-s-f59fc11641c7",
+        "need-s-9daf3f7b5586"
+      ]
+    },
+    {
+      "service_id": "s-907ce58626b6",
+      "group": "company-transfer",
+      "publication_ids": [
+        "case-121e58677d",
+        "case-f555af31eb92"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-907ce58626b6",
+        "need-s-ced00c354299",
+        "need-s-2ce346eb429b",
+        "need-s-f59fc11641c7",
+        "need-s-9daf3f7b5586"
+      ]
+    },
+    {
+      "service_id": "s-40501583e107",
+      "group": "company-transfer",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-907ce58626b6",
+        "need-s-ced00c354299",
+        "need-s-2ce346eb429b",
+        "need-s-f59fc11641c7",
+        "need-s-9daf3f7b5586"
+      ]
+    },
+    {
+      "service_id": "s-ced00c354299",
+      "group": "company-transfer",
+      "publication_ids": [
+        "case-47b8f44d7457",
+        "case-c05c49b53e27",
+        "case-85f63b6c2ce9",
+        "case-613ae9328683"
+      ],
+      "profiles_via_publications_or_media": [
+        "vladimir-gurlov"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-907ce58626b6",
+        "need-s-ced00c354299",
+        "need-s-2ce346eb429b",
+        "need-s-f59fc11641c7",
+        "need-s-9daf3f7b5586"
+      ]
+    },
+    {
+      "service_id": "s-2ce346eb429b",
+      "group": "company-transfer",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-907ce58626b6",
+        "need-s-ced00c354299",
+        "need-s-2ce346eb429b",
+        "need-s-f59fc11641c7",
+        "need-s-9daf3f7b5586"
+      ]
+    },
+    {
+      "service_id": "s-7f089672672f",
+      "group": "company-transfer",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-907ce58626b6",
+        "need-s-ced00c354299",
+        "need-s-2ce346eb429b",
+        "need-s-f59fc11641c7",
+        "need-s-9daf3f7b5586"
+      ]
+    },
+    {
+      "service_id": "s-ff70a3bdc5af",
+      "group": "company-transfer",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-907ce58626b6",
+        "need-s-ced00c354299",
+        "need-s-2ce346eb429b",
+        "need-s-f59fc11641c7",
+        "need-s-9daf3f7b5586"
+      ]
+    },
+    {
+      "service_id": "s-00e2c889513e",
+      "group": "company-transfer",
+      "publication_ids": [
+        "case-132d3fbbee31",
+        "case-1d12e83648",
+        "case-ad79082d5b74",
+        "case-9f3b365a20e3"
+      ],
+      "profiles_via_publications_or_media": [
+        "vladimir-gurlov"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-907ce58626b6",
+        "need-s-ced00c354299",
+        "need-s-2ce346eb429b",
+        "need-s-f59fc11641c7",
+        "need-s-9daf3f7b5586"
+      ]
+    },
+    {
+      "service_id": "s-daaadeb4b1af",
+      "group": "company-transfer",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-907ce58626b6",
+        "need-s-ced00c354299",
+        "need-s-2ce346eb429b",
+        "need-s-f59fc11641c7",
+        "need-s-9daf3f7b5586"
+      ]
+    },
+    {
+      "service_id": "s-4a8810144df0",
+      "group": "company-transfer",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-907ce58626b6",
+        "need-s-ced00c354299",
+        "need-s-2ce346eb429b",
+        "need-s-f59fc11641c7",
+        "need-s-9daf3f7b5586"
+      ]
+    },
+    {
+      "service_id": "s-2e8184017356",
+      "group": "company-transfer",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-907ce58626b6",
+        "need-s-ced00c354299",
+        "need-s-2ce346eb429b",
+        "need-s-f59fc11641c7",
+        "need-s-9daf3f7b5586"
+      ]
+    },
+    {
+      "service_id": "s-f59fc11641c7",
+      "group": "company-transfer",
+      "publication_ids": [
+        "case-ff0735d7047d",
+        "case-5924014b4758",
+        "case-74619dc01f15",
+        "case-a9ffdaeb395f",
+        "case-31ff48ad5fcf",
+        "case-afeed3bca659"
+      ],
+      "profiles_via_publications_or_media": [
+        "vladimir-gurlov"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-907ce58626b6",
+        "need-s-ced00c354299",
+        "need-s-2ce346eb429b",
+        "need-s-f59fc11641c7",
+        "need-s-9daf3f7b5586"
+      ]
+    },
+    {
+      "service_id": "s-951b3b906112",
+      "group": "company-transfer",
+      "publication_ids": [
+        "case-1d12e83648",
+        "case-781a77e14fd0",
+        "case-aa6d0b906656"
+      ],
+      "profiles_via_publications_or_media": [
+        "vladimir-gurlov"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-907ce58626b6",
+        "need-s-ced00c354299",
+        "need-s-2ce346eb429b",
+        "need-s-f59fc11641c7",
+        "need-s-9daf3f7b5586"
+      ]
+    },
+    {
+      "service_id": "s-fe20b0d6a1e4",
+      "group": "migration",
+      "publication_ids": [
+        "case-a36adfb92492",
+        "case-p8",
+        "case-c23f300b757c",
+        "case-1bb9401093",
+        "case-a6231e1735",
+        "case-5e8846dabf42",
+        "case-a15bc72cd56c",
+        "case-06b6d906c6",
+        "case-6f202c3ee340",
+        "case-a59fb1dbf088",
+        "case-e8198ef3a2c8",
+        "case-30a3356aa2",
+        "case-6d2dd7c78257",
+        "case-22dd73a19078",
+        "case-c6dc6a7b6cea",
+        "case-f737ee056842",
+        "case-41c91b4d1d81",
+        "case-5c2c0ed5515c",
+        "case-eec16bb2293f",
+        "case-491cfcea9d",
+        "case-43158929ccb4",
+        "case-5bf205fbc2eb",
+        "case-f0ca54bc8f",
+        "case-85bedcf71926",
+        "case-8182ae5c44",
+        "case-813fc68e14",
+        "case-980a8bb246f5",
+        "case-1e53b61007",
+        "case-062e3742b518",
+        "case-13364aa6a2",
+        "case-90a7b2e8aae8",
+        "case-c0d5cc4aa3cb",
+        "case-c983ffe15986",
+        "case-3f6ee0491c",
+        "case-509acf166138"
+      ],
+      "profiles_via_publications_or_media": [
+        "edgar"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-fe20b0d6a1e4",
+        "need-s-82debe6c7fe7",
+        "need-s-685c0a940081",
+        "need-s-a92daba009d1",
+        "need-s-b9f6950c9ba1"
+      ]
+    },
+    {
+      "service_id": "s-1cd879ddc284",
+      "group": "migration",
+      "publication_ids": [
+        "case-p10",
+        "case-f05b04b439b5",
+        "case-78546dbace5f",
+        "case-eb5d9d50a7",
+        "case-a6231e1735",
+        "case-2a2e376b004f",
+        "case-06b6d906c6",
+        "case-b75f9a4bd464",
+        "case-2836aa9bab",
+        "case-3104c4dea1c2",
+        "case-81ccc7056851",
+        "case-f0ca54bc8f",
+        "case-da042cae1f0e",
+        "case-d30f0ff718",
+        "case-7f73e095ff0e",
+        "case-13364aa6a2"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-fe20b0d6a1e4",
+        "need-s-82debe6c7fe7",
+        "need-s-685c0a940081",
+        "need-s-a92daba009d1",
+        "need-s-b9f6950c9ba1"
+      ]
+    },
+    {
+      "service_id": "s-43c629019cfd",
+      "group": "migration",
+      "publication_ids": [
+        "case-7c9c2140e381",
+        "case-038b9a1a2d0b",
+        "case-30c7f3c9a57e",
+        "case-efd586ecfc56",
+        "case-89d6d845b847",
+        "case-c0d5cc4aa3cb"
+      ],
+      "profiles_via_publications_or_media": [
+        "vladimir-gurlov"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-fe20b0d6a1e4",
+        "need-s-82debe6c7fe7",
+        "need-s-685c0a940081",
+        "need-s-a92daba009d1",
+        "need-s-b9f6950c9ba1"
+      ]
+    },
+    {
+      "service_id": "s-82debe6c7fe7",
+      "group": "migration",
+      "publication_ids": [
+        "case-3f66ce4bd1e8",
+        "case-85f776aa95",
+        "case-491cfcea9d",
+        "case-f0ca54bc8f",
+        "case-201613b552",
+        "case-acfeb5f2a39a",
+        "case-8062f499ad91",
+        "case-1ad73a216b38",
+        "case-f5d171688ac3",
+        "case-e9c29475d76c"
+      ],
+      "profiles_via_publications_or_media": [
+        "vladimir-gurlov"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-fe20b0d6a1e4",
+        "need-s-82debe6c7fe7",
+        "need-s-685c0a940081",
+        "need-s-a92daba009d1",
+        "need-s-b9f6950c9ba1"
+      ]
+    },
+    {
+      "service_id": "s-cd9ae9716a6b",
+      "group": "migration",
+      "publication_ids": [
+        "case-203433ab8418",
+        "case-40a05d1f973a",
+        "case-537a7513e7a4",
+        "case-f14ebd8ecf",
+        "case-ce786259978d",
+        "case-9e7e5fa56e70",
+        "case-d30f0ff718",
+        "case-16aea8a8579e",
+        "case-476be5dff9c8"
+      ],
+      "profiles_via_publications_or_media": [
+        "vladimir-gurlov"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-fe20b0d6a1e4",
+        "need-s-82debe6c7fe7",
+        "need-s-685c0a940081",
+        "need-s-a92daba009d1",
+        "need-s-b9f6950c9ba1"
+      ]
+    },
+    {
+      "service_id": "s-685c0a940081",
+      "group": "migration",
+      "publication_ids": [
+        "case-07536e85583b",
+        "case-3d3667fa8a",
+        "case-06b6d906c6",
+        "case-61377478a1df",
+        "case-46456d981831",
+        "case-30a3356aa2",
+        "case-e73d1a0f0d5c",
+        "case-b7244daa6256",
+        "case-6d2dd7c78257",
+        "case-62f28ecfbdec",
+        "case-491cfcea9d",
+        "case-906b492a5d",
+        "case-f0ca54bc8f",
+        "case-61821a9bf01a",
+        "case-8182ae5c44",
+        "case-201613b552",
+        "case-813fc68e14",
+        "case-1e53b61007",
+        "case-3f6ee0491c",
+        "case-509acf166138"
+      ],
+      "profiles_via_publications_or_media": [
+        "marina-losenko"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-fe20b0d6a1e4",
+        "need-s-82debe6c7fe7",
+        "need-s-685c0a940081",
+        "need-s-a92daba009d1",
+        "need-s-b9f6950c9ba1"
+      ]
+    },
+    {
+      "service_id": "s-dad17ec5bce7",
+      "group": "migration",
+      "publication_ids": [
+        "case-a6231e1735",
+        "case-7f73e095ff0e",
+        "case-8bb377b7dfaa"
+      ],
+      "profiles_via_publications_or_media": [
+        "vladimir-gurlov"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-fe20b0d6a1e4",
+        "need-s-82debe6c7fe7",
+        "need-s-685c0a940081",
+        "need-s-a92daba009d1",
+        "need-s-b9f6950c9ba1"
+      ]
+    },
+    {
+      "service_id": "s-5cf359782239",
+      "group": "migration",
+      "publication_ids": [
+        "case-78546dbace5f",
+        "case-eb5d9d50a7",
+        "case-2a2e376b004f",
+        "case-375cfc675d50"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-fe20b0d6a1e4",
+        "need-s-82debe6c7fe7",
+        "need-s-685c0a940081",
+        "need-s-a92daba009d1",
+        "need-s-b9f6950c9ba1"
+      ]
+    },
+    {
+      "service_id": "s-277927664c06",
+      "group": "migration",
+      "publication_ids": [
+        "case-e48ccfd19db2",
+        "case-6af763beb2",
+        "case-eb3f388eac84",
+        "case-e263bae16f27",
+        "case-4fd5b3cefcf6",
+        "case-0b7636c894"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-fe20b0d6a1e4",
+        "need-s-82debe6c7fe7",
+        "need-s-685c0a940081",
+        "need-s-a92daba009d1",
+        "need-s-b9f6950c9ba1"
+      ]
+    },
+    {
+      "service_id": "s-a92daba009d1",
+      "group": "migration",
+      "publication_ids": [
+        "case-553b535f7042",
+        "case-6befe427956b",
+        "case-3d3667fa8a",
+        "case-a46a306778",
+        "case-06b6d906c6",
+        "case-b75f9a4bd464",
+        "case-d0159477ec3a",
+        "case-6f202c3ee340",
+        "case-30a3356aa2",
+        "case-6d2dd7c78257",
+        "case-c6dc6a7b6cea",
+        "case-491cfcea9d",
+        "case-be03b59bbcb7",
+        "case-43158929ccb4",
+        "case-f0ca54bc8f",
+        "case-8182ae5c44",
+        "case-efd586ecfc56",
+        "case-878af80340e9",
+        "case-f8527ac554cc"
+      ],
+      "profiles_via_publications_or_media": [
+        "vladimir-gurlov"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-fe20b0d6a1e4",
+        "need-s-82debe6c7fe7",
+        "need-s-685c0a940081",
+        "need-s-a92daba009d1",
+        "need-s-b9f6950c9ba1"
+      ]
+    },
+    {
+      "service_id": "s-a530f5d85ef4",
+      "group": "migration",
+      "publication_ids": [
+        "case-262cdc2774f3"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-fe20b0d6a1e4",
+        "need-s-82debe6c7fe7",
+        "need-s-685c0a940081",
+        "need-s-a92daba009d1",
+        "need-s-b9f6950c9ba1"
+      ]
+    },
+    {
+      "service_id": "s-68c8dafc92c1",
+      "group": "migration",
+      "publication_ids": [
+        "case-e076a9d5fe"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-fe20b0d6a1e4",
+        "need-s-82debe6c7fe7",
+        "need-s-685c0a940081",
+        "need-s-a92daba009d1",
+        "need-s-b9f6950c9ba1"
+      ]
+    },
+    {
+      "service_id": "s-54685a29572d",
+      "group": "migration",
+      "publication_ids": [
+        "case-471c5d3872c0",
+        "case-69fa2bdb3409",
+        "case-5774a63c26de"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-fe20b0d6a1e4",
+        "need-s-82debe6c7fe7",
+        "need-s-685c0a940081",
+        "need-s-a92daba009d1",
+        "need-s-b9f6950c9ba1"
+      ]
+    },
+    {
+      "service_id": "s-b9f6950c9ba1",
+      "group": "migration",
+      "publication_ids": [
+        "case-43f48243202e",
+        "case-45812ef5d955"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-fe20b0d6a1e4",
+        "need-s-82debe6c7fe7",
+        "need-s-685c0a940081",
+        "need-s-a92daba009d1",
+        "need-s-b9f6950c9ba1"
+      ]
+    },
+    {
+      "service_id": "s-26efc6c01228",
+      "group": "migration",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-fe20b0d6a1e4",
+        "need-s-82debe6c7fe7",
+        "need-s-685c0a940081",
+        "need-s-a92daba009d1",
+        "need-s-b9f6950c9ba1"
+      ]
+    },
+    {
+      "service_id": "s-d121b3f16acb",
+      "group": "education",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-838b82d412be",
+        "need-s-fa0d29eef46f"
+      ]
+    },
+    {
+      "service_id": "s-838b82d412be",
+      "group": "education",
+      "publication_ids": [
+        "case-3909a4de639a",
+        "case-571a4e5984b0",
+        "case-8964c5d91b5c",
+        "case-25eed3a88443",
+        "case-46d513e7de",
+        "case-p113",
+        "case-8804af7415b4",
+        "case-3ec1107c00ba",
+        "case-5adc3426acdb",
+        "case-ae9fbcf6cfa2",
+        "case-f6c90192895a",
+        "case-f1dc42952891",
+        "case-62be37db2fa8"
+      ],
+      "profiles_via_publications_or_media": [
+        "marina-losenko"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-838b82d412be",
+        "need-s-fa0d29eef46f"
+      ]
+    },
+    {
+      "service_id": "s-fa0d29eef46f",
+      "group": "education",
+      "publication_ids": [
+        "case-04df798a91a5",
+        "case-f6c90192895a"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-838b82d412be",
+        "need-s-fa0d29eef46f"
+      ]
+    },
+    {
+      "service_id": "s-79f918aa737a",
+      "group": "funds",
+      "publication_ids": [
+        "case-ee83baa5a0f3",
+        "case-c825669e7eb2",
+        "case-99614812bd",
+        "case-c2fbdd9ea7c0",
+        "case-ecea18056126",
+        "case-16a0e7ad2ebe",
+        "case-ff14e566e3b8",
+        "case-d013607c726d"
+      ],
+      "profiles_via_publications_or_media": [
+        "edgar"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-2a1ef99bf2f0",
+        "need-s-79f918aa737a",
+        "need-s-39f03a84fd7e",
+        "need-s-e57bddced724"
+      ]
+    },
+    {
+      "service_id": "s-39f03a84fd7e",
+      "group": "funds",
+      "publication_ids": [
+        "case-1bd3b088789f",
+        "case-1cf06a30aa06",
+        "case-811a928d32",
+        "case-be0a4a9be92d",
+        "case-da2158a4d3f9",
+        "case-ef08968201",
+        "case-b6a20202e194",
+        "case-eb0dce13c9f6"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [
+        "media-22"
+      ],
+      "group_examples_of_needs": [
+        "need-s-2a1ef99bf2f0",
+        "need-s-79f918aa737a",
+        "need-s-39f03a84fd7e",
+        "need-s-e57bddced724"
+      ]
+    },
+    {
+      "service_id": "s-e57bddced724",
+      "group": "funds",
+      "publication_ids": [
+        "case-102267a79a4e",
+        "case-9f7474a14ca9",
+        "case-3d3667fa8a",
+        "case-f0ca54bc8f",
+        "case-639573c74516",
+        "case-763b27842c40"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-2a1ef99bf2f0",
+        "need-s-79f918aa737a",
+        "need-s-39f03a84fd7e",
+        "need-s-e57bddced724"
+      ]
+    },
+    {
+      "service_id": "s-2a1ef99bf2f0",
+      "group": "funds",
+      "publication_ids": [
+        "case-a8459dcf33",
+        "case-2ce3672518df",
+        "case-56483d37b8",
+        "case-b9845cf24969",
+        "case-88cda5e442b8"
+      ],
+      "profiles_via_publications_or_media": [
+        "ulyanec-karina"
+      ],
+      "media_ids": [
+        "media-5",
+        "media-11",
+        "media-12"
+      ],
+      "group_examples_of_needs": [
+        "need-s-2a1ef99bf2f0",
+        "need-s-79f918aa737a",
+        "need-s-39f03a84fd7e",
+        "need-s-e57bddced724"
+      ]
+    },
+    {
+      "service_id": "s-3b74acd003b7",
+      "group": "tax",
+      "publication_ids": [
+        "case-ec243de2cdb4",
+        "case-ab051d6fdeb7",
+        "case-6b7cc13d87e4",
+        "case-040007fe9c08",
+        "case-6ae7f97c66ea"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-f2017678effa"
+      ]
+    },
+    {
+      "service_id": "s-f2017678effa",
+      "group": "tax",
+      "publication_ids": [
+        "case-3b618e9edc",
+        "case-87f2bf56887c",
+        "case-0c8eb44b00b5",
+        "case-9cd57c97fe16"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-f2017678effa"
+      ]
+    },
+    {
+      "service_id": "s-876f25c00209",
+      "group": "tax",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-f2017678effa"
+      ]
+    },
+    {
+      "service_id": "s-51f25268916d",
+      "group": "tax",
+      "publication_ids": [
+        "case-ec243de2cdb4",
+        "case-ab051d6fdeb7",
+        "case-040007fe9c08",
+        "case-181039b44b92"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-f2017678effa"
+      ]
+    },
+    {
+      "service_id": "s-d5ac0d3756f2",
+      "group": "tax",
+      "publication_ids": [
+        "case-1bd3b088789f",
+        "case-e250b0902b65"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-f2017678effa"
+      ]
+    },
+    {
+      "service_id": "s-79337d079c68",
+      "group": "tax",
+      "publication_ids": [
+        "case-p39",
+        "case-8da4162f36fe",
+        "case-811a928d32",
+        "case-efdc0faddd",
+        "case-9ed93d627be2",
+        "case-e1fc7156065b",
+        "case-3b618e9edc",
+        "case-3672f93b33",
+        "case-7a27f9929b",
+        "case-87f2bf56887c",
+        "case-f0be393669b4",
+        "case-7db40ab51b84",
+        "case-53c1f22187f2"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-f2017678effa"
+      ]
+    },
+    {
+      "service_id": "s-fcf234523b67",
+      "group": "tax",
+      "publication_ids": [
+        "case-ec243de2cdb4",
+        "case-6af763beb2",
+        "case-581c8c352353",
+        "case-eb3f388eac84",
+        "case-e8e4f3613ab1",
+        "case-3672f93b33",
+        "case-7c3ddee8bb5f",
+        "case-58a3f4806a57",
+        "case-a8c1023188ac",
+        "case-181039b44b92",
+        "case-7cf1fd47f471",
+        "case-cfc9403e6a29",
+        "case-a88ae330c29e",
+        "case-652119612949",
+        "case-70709c5e20ab",
+        "case-4af9cf7b4005",
+        "case-0b7636c894",
+        "case-133cd57877d7",
+        "case-53c1f22187f2"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-f2017678effa"
+      ]
+    },
+    {
+      "service_id": "s-418849ef4dca",
+      "group": "contracts",
+      "publication_ids": [
+        "case-f5f43c794cc9",
+        "case-595f9d8675d6",
+        "case-55ff695818d1",
+        "case-7981934e65",
+        "case-f2cfc290a48c"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-3f39d3cadc4d"
+      ]
+    },
+    {
+      "service_id": "s-fb2d346a78a7",
+      "group": "contracts",
+      "publication_ids": [
+        "case-727f10874e37"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-3f39d3cadc4d"
+      ]
+    },
+    {
+      "service_id": "s-9fa3a8903cc3",
+      "group": "contracts",
+      "publication_ids": [
+        "case-0e6e5d089ac6",
+        "case-12181363b110"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-3f39d3cadc4d"
+      ]
+    },
+    {
+      "service_id": "s-555c0301d043",
+      "group": "contracts",
+      "publication_ids": [
+        "case-069ec273ccc9",
+        "case-0f3ae9610f",
+        "case-2e11e52469",
+        "case-7981934e65",
+        "case-p505",
+        "case-398728f67081"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-3f39d3cadc4d"
+      ]
+    },
+    {
+      "service_id": "s-3f39d3cadc4d",
+      "group": "contracts",
+      "publication_ids": [
+        "case-c7b87ff942ab",
+        "case-p15",
+        "case-727f10874e37",
+        "case-05342313ccad",
+        "case-92e72ca8128c",
+        "case-85f776aa95",
+        "case-1bd3b088789f",
+        "case-069ec273ccc9",
+        "case-efdc0faddd",
+        "case-c4ea9b6ebdf0",
+        "case-56483d37b8",
+        "case-3d3667fa8a",
+        "case-ecddf9f76746",
+        "case-1a987f905389",
+        "case-p303",
+        "case-p255",
+        "case-1ca6833d7eb0",
+        "case-cddfc57a82ff",
+        "case-3a0bbfbad9e4",
+        "case-4854af909dcc",
+        "case-043eddaf5c",
+        "case-f5f43c794cc9",
+        "case-5325212b0a8f",
+        "case-dff7c923e6fb",
+        "case-636fe1dca0ae",
+        "case-52ee8c0df725",
+        "case-30a3356aa2",
+        "case-7d47bbd7d191",
+        "case-130e0f94a859",
+        "case-4e2c05cc2ff5",
+        "case-eaa826a633c5",
+        "case-b9fd0efdca91",
+        "case-6540e1952985",
+        "case-39aadbfe6208",
+        "case-86de7b8b7971",
+        "case-2e11e52469",
+        "case-fe1b5d66d3b1",
+        "case-d3ea91530c92",
+        "case-d90bf35664dc",
+        "case-df4c3feffb85",
+        "case-a66be5e7bd41",
+        "case-0e6e5d089ac6",
+        "case-611048586867",
+        "case-17765fc6a1ea",
+        "case-4839f9df9a70",
+        "case-a281a4ca8325",
+        "case-7981934e65",
+        "case-3ab4736aaac1",
+        "case-77e5fae13e",
+        "case-6d19382e826f",
+        "case-5a91f95134fe",
+        "case-318266184316",
+        "case-0be8ce4ab349",
+        "case-05f3a596ee91",
+        "case-f5a0e3195d8c",
+        "case-abb6b1fe58ec",
+        "case-3809b41ef312",
+        "case-e662a483fb74"
+      ],
+      "profiles_via_publications_or_media": [
+        "edgar"
+      ],
+      "media_ids": [
+        "media-21"
+      ],
+      "group_examples_of_needs": [
+        "need-s-3f39d3cadc4d"
+      ]
+    },
+    {
+      "service_id": "s-c64fdc275bd3",
+      "group": "disputes",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-90274aab8274"
+      ]
+    },
+    {
+      "service_id": "s-a54940b458e1",
+      "group": "disputes",
+      "publication_ids": [
+        "case-fa3b144a84e8"
+      ],
+      "profiles_via_publications_or_media": [
+        "edgar"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-90274aab8274"
+      ]
+    },
+    {
+      "service_id": "s-04e95e7c1508",
+      "group": "disputes",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-90274aab8274"
+      ]
+    },
+    {
+      "service_id": "s-aa2e4d8cc47b",
+      "group": "disputes",
+      "publication_ids": [
+        "case-p505"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-90274aab8274"
+      ]
+    },
+    {
+      "service_id": "s-90274aab8274",
+      "group": "disputes",
+      "publication_ids": [
+        "case-ec243de2cdb4",
+        "case-227b3a91a150",
+        "case-4af9cf7b4005",
+        "case-efcbae88033c",
+        "case-d25807ef8237"
+      ],
+      "profiles_via_publications_or_media": [
+        "marina-losenko"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-90274aab8274"
+      ]
+    },
+    {
+      "service_id": "s-53b068f731d5",
+      "group": "property",
+      "publication_ids": [
+        "case-7a7de7f5ae14",
+        "case-3550ae14410a"
+      ],
+      "profiles_via_publications_or_media": [
+        "vladimir-gurlov"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-5bb303e245ad"
+      ]
+    },
+    {
+      "service_id": "s-e2f014eb01df",
+      "group": "property",
+      "publication_ids": [
+        "case-f401efc75f8b",
+        "case-68e495054826"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-5bb303e245ad"
+      ]
+    },
+    {
+      "service_id": "s-1ae6e1a00931",
+      "group": "property",
+      "publication_ids": [
+        "case-9e4de9800b6c",
+        "case-dc69c6dcca7c",
+        "case-62e6c32510f6",
+        "case-fe30ba78cf08"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-5bb303e245ad"
+      ]
+    },
+    {
+      "service_id": "s-d96eb4bff44f",
+      "group": "property",
+      "publication_ids": [
+        "case-871419dcedea",
+        "case-553bed261034"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-5bb303e245ad"
+      ]
+    },
+    {
+      "service_id": "s-4d14cc8f5992",
+      "group": "property",
+      "publication_ids": [
+        "case-792096cf3c",
+        "case-b40fbd6fc612",
+        "case-871419dcedea",
+        "case-68e495054826",
+        "case-ed2405fa6319",
+        "case-0f3ae9610f"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-5bb303e245ad"
+      ]
+    },
+    {
+      "service_id": "s-24047c818a75",
+      "group": "property",
+      "publication_ids": [
+        "case-p303",
+        "case-c42b05f6ccf6",
+        "case-1e3f6c1f15dd",
+        "case-2c57e916c7c9",
+        "case-43bbab251cfa",
+        "case-ce47645f7dd1",
+        "case-f8eaf76bfd95"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-5bb303e245ad"
+      ]
+    },
+    {
+      "service_id": "s-510a843216b5",
+      "group": "property",
+      "publication_ids": [
+        "case-p303",
+        "case-48e0c898c918",
+        "case-43bbab251cfa"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-5bb303e245ad"
+      ]
+    },
+    {
+      "service_id": "s-5bb303e245ad",
+      "group": "property",
+      "publication_ids": [
+        "case-792096cf3c",
+        "case-88cda5e442b8",
+        "case-0f3ae9610f"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-5bb303e245ad"
+      ]
+    },
+    {
+      "service_id": "s-db8c2042688d",
+      "group": "property",
+      "publication_ids": [
+        "case-b3ec66fa14",
+        "case-069ec273ccc9",
+        "case-792096cf3c",
+        "case-88cda5e442b8",
+        "case-p303",
+        "case-1971129df8",
+        "case-1e3f6c1f15dd",
+        "case-4e2c05cc2ff5",
+        "case-0f3ae9610f",
+        "case-c946af8336a8",
+        "case-3ab4736aaac1",
+        "case-58b5a0385c45",
+        "case-cc3dcd089749",
+        "case-cbb3114b3fb7",
+        "case-ce47645f7dd1"
+      ],
+      "profiles_via_publications_or_media": [
+        "vladimir-gurlov"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-5bb303e245ad"
+      ]
+    },
+    {
+      "service_id": "s-b3edc658b94c",
+      "group": "property",
+      "publication_ids": [
+        "case-aa73fd2feae0",
+        "case-813fc68e14",
+        "case-60867a65abcb",
+        "case-28e888f2f2d3",
+        "case-fa1ae22972b7",
+        "case-19d401766d67"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-5bb303e245ad"
+      ]
+    },
+    {
+      "service_id": "s-84c55946b84b",
+      "group": "property",
+      "publication_ids": [
+        "case-9e4de9800b6c",
+        "case-62e6c32510f6"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-5bb303e245ad"
+      ]
+    },
+    {
+      "service_id": "s-0e660a6b1c24",
+      "group": "property",
+      "publication_ids": [
+        "case-89c96f4d7002"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-5bb303e245ad"
+      ]
+    },
+    {
+      "service_id": "s-c29c2da06d95",
+      "group": "property",
+      "publication_ids": [
+        "case-b40fbd6fc612",
+        "case-c17dabd35c81",
+        "case-8eef5c3f0995",
+        "case-c42b05f6ccf6",
+        "case-51352780622d",
+        "case-eaa826a633c5",
+        "case-ed2405fa6319",
+        "case-2c57e916c7c9",
+        "case-c95adc15dbb8"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-5bb303e245ad"
+      ]
+    },
+    {
+      "service_id": "s-e07587b1b7aa",
+      "group": "family",
+      "publication_ids": [
+        "case-06b6d906c6",
+        "case-13c8dd4c2c9f",
+        "case-8062f499ad91"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-e07587b1b7aa"
+      ]
+    },
+    {
+      "service_id": "s-38b493ab5d00",
+      "group": "family",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-e07587b1b7aa"
+      ]
+    },
+    {
+      "service_id": "s-c4dea3b7f6ec",
+      "group": "family",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-e07587b1b7aa"
+      ]
+    },
+    {
+      "service_id": "s-fe25e41d90f4",
+      "group": "family",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-e07587b1b7aa"
+      ]
+    },
+    {
+      "service_id": "s-73ab3ab2562a",
+      "group": "family",
+      "publication_ids": [
+        "case-c0638f757fc4"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-e07587b1b7aa"
+      ]
+    },
+    {
+      "service_id": "s-fdcbb8b74589",
+      "group": "family",
+      "publication_ids": [
+        "case-56483d37b8",
+        "case-06b6d906c6",
+        "case-3b6ee1215b",
+        "case-13401a5c7ea9",
+        "case-be03b59bbcb7",
+        "case-13364aa6a2",
+        "case-13c8dd4c2c9f",
+        "case-8062f499ad91"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-e07587b1b7aa"
+      ]
+    },
+    {
+      "service_id": "s-a35cdf487a2a",
+      "group": "estate",
+      "publication_ids": [
+        "case-3ba840a07d0f",
+        "case-b761905f7089",
+        "case-9ec72f32e0da",
+        "case-90a52b8e3fc1",
+        "case-69f171ffd8e4",
+        "case-593033ac94a8",
+        "case-936a194c9951",
+        "case-a629b9a32243"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-a35cdf487a2a"
+      ]
+    },
+    {
+      "service_id": "s-766eb0c38844",
+      "group": "estate",
+      "publication_ids": [
+        "case-3ba840a07d0f",
+        "case-620d221acd65",
+        "case-c096659a2a01",
+        "case-90a52b8e3fc1",
+        "case-69f171ffd8e4",
+        "case-e03e8c7224fa",
+        "case-593033ac94a8",
+        "case-a281a4ca8325",
+        "case-6d19382e826f",
+        "case-936a194c9951",
+        "case-d25807ef8237",
+        "case-e702a2e509f8"
+      ],
+      "profiles_via_publications_or_media": [
+        "marina-losenko"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-a35cdf487a2a"
+      ]
+    },
+    {
+      "service_id": "s-0e194ec2ce1f",
+      "group": "military",
+      "publication_ids": [
+        "case-2e6fe9035834",
+        "case-6913dcb53030",
+        "case-2ea6dbe2a9f8",
+        "case-3f5a7a976984",
+        "case-c9d6dc95e6",
+        "case-p4",
+        "case-4138afe0e32d",
+        "case-5b7b99916cd3",
+        "case-5f376d90bf0c",
+        "case-eea4cd49b6",
+        "case-41afc74d8ab1",
+        "case-559ae98d3b63",
+        "case-b406574f70ad"
+      ],
+      "profiles_via_publications_or_media": [
+        "edgar"
+      ],
+      "media_ids": [
+        "media-13",
+        "media-20"
+      ],
+      "group_examples_of_needs": [
+        "need-s-0e194ec2ce1f"
+      ]
+    },
+    {
+      "service_id": "s-a16169ff3354",
+      "group": "military",
+      "publication_ids": [
+        "case-p23",
+        "case-6913dcb53030",
+        "case-a6618aa45d29",
+        "case-126687b1c473",
+        "case-efdc0faddd"
+      ],
+      "profiles_via_publications_or_media": [
+        "edgar"
+      ],
+      "media_ids": [
+        "media-20"
+      ],
+      "group_examples_of_needs": [
+        "need-s-0e194ec2ce1f"
+      ]
+    },
+    {
+      "service_id": "s-a78cd8fe02c6",
+      "group": "permits",
+      "publication_ids": [
+        "case-d7ec6819bca5",
+        "case-d82196d04888",
+        "case-f46801e5cbdb",
+        "case-d00654ad6de4",
+        "case-3132dd89dea6",
+        "case-99891c392cb3",
+        "case-4609c831452c",
+        "case-efcbae88033c",
+        "case-726f6ae744",
+        "case-f5eeaff1f8"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-0fac90e4fb70",
+        "need-s-6a8bcb359f30"
+      ]
+    },
+    {
+      "service_id": "s-2a433de22a57",
+      "group": "permits",
+      "publication_ids": [
+        "case-44b1bc00d3",
+        "case-17765fc6a1ea",
+        "case-77e5fae13e",
+        "case-e28b215bc932",
+        "case-8b17f3c9832c",
+        "case-05f3a596ee91",
+        "case-afac4c35b339",
+        "case-cb37ab45258b",
+        "case-eca150a34581",
+        "case-abb6b1fe58ec",
+        "case-509300b4a597",
+        "case-eba4089381a2"
+      ],
+      "profiles_via_publications_or_media": [
+        "marina-losenko"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-0fac90e4fb70",
+        "need-s-6a8bcb359f30"
+      ]
+    },
+    {
+      "service_id": "s-c7bdc2328b93",
+      "group": "permits",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-0fac90e4fb70",
+        "need-s-6a8bcb359f30"
+      ]
+    },
+    {
+      "service_id": "s-0fac90e4fb70",
+      "group": "permits",
+      "publication_ids": [
+        "case-33f76f4378",
+        "case-a4fc5b0b99",
+        "case-69db16f82615",
+        "case-47b8f44d7457",
+        "case-5ada34ffa1d1",
+        "case-c712585f3a34",
+        "case-9c0d3330fc1e",
+        "case-02b3c860d722",
+        "case-3809b41ef312"
+      ],
+      "profiles_via_publications_or_media": [
+        "vladimir-gurlov"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-0fac90e4fb70",
+        "need-s-6a8bcb359f30"
+      ]
+    },
+    {
+      "service_id": "s-f0ca22c7f14b",
+      "group": "permits",
+      "publication_ids": [
+        "case-699451da27a7"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-0fac90e4fb70",
+        "need-s-6a8bcb359f30"
+      ]
+    },
+    {
+      "service_id": "s-6f5b5141cd1b",
+      "group": "permits",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-0fac90e4fb70",
+        "need-s-6a8bcb359f30"
+      ]
+    },
+    {
+      "service_id": "s-6a8bcb359f30",
+      "group": "permits",
+      "publication_ids": [
+        "case-ee932179e5ad",
+        "case-5929cd03b36c",
+        "case-0749a496e3a8",
+        "case-bc19079a2914",
+        "case-85e21a60592f",
+        "case-0b9899b2f145",
+        "case-d1aad91e1143",
+        "case-ab0ee9a05ecd",
+        "case-38ce9786a372",
+        "case-e855e2be7118",
+        "case-8aff50fa6146",
+        "case-4a428c72d207",
+        "case-1763822f006c",
+        "case-0197f92fb820",
+        "case-c64d899fbb7d",
+        "case-62bbc674303a",
+        "case-bf29376d5d1f"
+      ],
+      "profiles_via_publications_or_media": [
+        "vladimir-gurlov"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-0fac90e4fb70",
+        "need-s-6a8bcb359f30"
+      ]
+    },
+    {
+      "service_id": "s-485b0d9eb549",
+      "group": "permits",
+      "publication_ids": [
+        "case-4210fab210",
+        "case-f53de615617e",
+        "case-7dea3b55b078",
+        "case-41a2134735",
+        "case-94555a813a",
+        "case-139ebd228c65",
+        "case-0dc2ddf1c2b9",
+        "case-6007d9708ec3"
+      ],
+      "profiles_via_publications_or_media": [
+        "vladimir-gurlov"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-0fac90e4fb70",
+        "need-s-6a8bcb359f30"
+      ]
+    },
+    {
+      "service_id": "s-7423cce7e3c0",
+      "group": "permits",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-0fac90e4fb70",
+        "need-s-6a8bcb359f30"
+      ]
+    },
+    {
+      "service_id": "s-417432d4d924",
+      "group": "permits",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-0fac90e4fb70",
+        "need-s-6a8bcb359f30"
+      ]
+    },
+    {
+      "service_id": "s-a7b84e9737c8",
+      "group": "permits",
+      "publication_ids": [
+        "case-4ec535c3f5ba"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-0fac90e4fb70",
+        "need-s-6a8bcb359f30"
+      ]
+    },
+    {
+      "service_id": "s-ed72565e4491",
+      "group": "permits",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-0fac90e4fb70",
+        "need-s-6a8bcb359f30"
+      ]
+    },
+    {
+      "service_id": "s-b6a9d20ee1be",
+      "group": "permits",
+      "publication_ids": [
+        "case-b64488895f02"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-0fac90e4fb70",
+        "need-s-6a8bcb359f30"
+      ]
+    },
+    {
+      "service_id": "s-c76e2043377f",
+      "group": "permits",
+      "publication_ids": [
+        "case-d82196d04888",
+        "case-f46801e5cbdb",
+        "case-d00654ad6de4",
+        "case-726f6ae744",
+        "case-f5eeaff1f8"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-0fac90e4fb70",
+        "need-s-6a8bcb359f30"
+      ]
+    },
+    {
+      "service_id": "s-605c55bce764",
+      "group": "permits",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-0fac90e4fb70",
+        "need-s-6a8bcb359f30"
+      ]
+    },
+    {
+      "service_id": "s-f8817cede551",
+      "group": "permits",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-0fac90e4fb70",
+        "need-s-6a8bcb359f30"
+      ]
+    },
+    {
+      "service_id": "s-42157758e501",
+      "group": "permits",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-0fac90e4fb70",
+        "need-s-6a8bcb359f30"
+      ]
+    },
+    {
+      "service_id": "s-10b60b0d8e58",
+      "group": "permits",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-0fac90e4fb70",
+        "need-s-6a8bcb359f30"
+      ]
+    },
+    {
+      "service_id": "s-8f6066ebe05b",
+      "group": "permits",
+      "publication_ids": [
+        "case-43d349e2be7e"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-0fac90e4fb70",
+        "need-s-6a8bcb359f30"
+      ]
+    },
+    {
+      "service_id": "s-c4b032b00e62",
+      "group": "permits",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-0fac90e4fb70",
+        "need-s-6a8bcb359f30"
+      ]
+    },
+    {
+      "service_id": "s-2f86f13011e0",
+      "group": "permits",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-0fac90e4fb70",
+        "need-s-6a8bcb359f30"
+      ]
+    },
+    {
+      "service_id": "s-8ba93c498478",
+      "group": "permits",
+      "publication_ids": [
+        "case-3ac9f93274",
+        "case-318266184316",
+        "case-0f67449e7204"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-0fac90e4fb70",
+        "need-s-6a8bcb359f30"
+      ]
+    },
+    {
+      "service_id": "s-6946c830dd71",
+      "group": "permits",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-0fac90e4fb70",
+        "need-s-6a8bcb359f30"
+      ]
+    },
+    {
+      "service_id": "s-8dd62676313d",
+      "group": "permits",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-0fac90e4fb70",
+        "need-s-6a8bcb359f30"
+      ]
+    },
+    {
+      "service_id": "s-c31084830614",
+      "group": "permits",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-0fac90e4fb70",
+        "need-s-6a8bcb359f30"
+      ]
+    },
+    {
+      "service_id": "s-88806b9bed4a",
+      "group": "permits",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-0fac90e4fb70",
+        "need-s-6a8bcb359f30"
+      ]
+    },
+    {
+      "service_id": "s-9da6d739feef",
+      "group": "permits",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-0fac90e4fb70",
+        "need-s-6a8bcb359f30"
+      ]
+    },
+    {
+      "service_id": "s-9aa02945a54a",
+      "group": "permits",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-0fac90e4fb70",
+        "need-s-6a8bcb359f30"
+      ]
+    },
+    {
+      "service_id": "s-8c8ba6ad8092",
+      "group": "permits",
+      "publication_ids": [
+        "case-c93aa8b4ac4c"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-0fac90e4fb70",
+        "need-s-6a8bcb359f30"
+      ]
+    },
+    {
+      "service_id": "s-dbe0af685a20",
+      "group": "permits",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-0fac90e4fb70",
+        "need-s-6a8bcb359f30"
+      ]
+    },
+    {
+      "service_id": "s-6381df014347",
+      "group": "permits",
+      "publication_ids": [
+        "case-097358e3fa63",
+        "case-23d7b4c9f1de"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-0fac90e4fb70",
+        "need-s-6a8bcb359f30"
+      ]
+    },
+    {
+      "service_id": "s-eb56b5914f3c",
+      "group": "permits",
+      "publication_ids": [
+        "case-9b27058352a4"
+      ],
+      "profiles_via_publications_or_media": [
+        "marina-losenko"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-0fac90e4fb70",
+        "need-s-6a8bcb359f30"
+      ]
+    },
+    {
+      "service_id": "s-1edc1272bca9",
+      "group": "permits",
+      "publication_ids": [
+        "case-91e0b57f2e25",
+        "case-d7ec6819bca5",
+        "case-882bf3aef2b3"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-0fac90e4fb70",
+        "need-s-6a8bcb359f30"
+      ]
+    },
+    {
+      "service_id": "s-2f2c4364160c",
+      "group": "regulatory",
+      "publication_ids": [
+        "case-46d513e7de",
+        "case-e8e4f3613ab1",
+        "case-73a5f3e031f9"
+      ],
+      "profiles_via_publications_or_media": [
+        "vladimir-gurlov"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-2f2c4364160c"
+      ]
+    },
+    {
+      "service_id": "s-2d70088b43a5",
+      "group": "regulatory",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-2f2c4364160c"
+      ]
+    },
+    {
+      "service_id": "s-a1a700e71d68",
+      "group": "regulatory",
+      "publication_ids": [
+        "case-ecddf9f76746",
+        "case-c61ef8261d33",
+        "case-636fe1dca0ae",
+        "case-559a08a13410",
+        "case-70ad756ea259"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-2f2c4364160c"
+      ]
+    },
+    {
+      "service_id": "s-3d20b9484ad6",
+      "group": "regulatory",
+      "publication_ids": [
+        "case-2232faffdac8",
+        "case-12d990ca3553",
+        "case-5c7bec628f",
+        "case-2ea11afc8682",
+        "case-6af763beb2",
+        "case-24eab17fa775",
+        "case-553bed261034",
+        "case-7c9c2140e381",
+        "case-8182ae5c44",
+        "case-0b7636c894",
+        "case-7d0241323bd3",
+        "case-133cd57877d7",
+        "case-3f6ee0491c"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-2f2c4364160c"
+      ]
+    },
+    {
+      "service_id": "s-96dd8edcbc59",
+      "group": "regulatory",
+      "publication_ids": [
+        "case-3b2d59f83518"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-2f2c4364160c"
+      ]
+    },
+    {
+      "service_id": "s-61370e65f63b",
+      "group": "regulatory",
+      "publication_ids": [
+        "case-3b2d59f83518"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-2f2c4364160c"
+      ]
+    },
+    {
+      "service_id": "s-563d4366f2e0",
+      "group": "regulatory",
+      "publication_ids": [
+        "case-740e9de30f29",
+        "case-3f66ce4bd1e8",
+        "case-p39",
+        "case-5c7bec628f",
+        "case-b3ec66fa14",
+        "case-102267a79a4e",
+        "case-792096cf3c",
+        "case-6af763beb2",
+        "case-80671bebc81d",
+        "case-3b6ee1215b",
+        "case-ae66aa2d6452",
+        "case-2215e0b75965",
+        "case-0f3ae9610f",
+        "case-f3e84d2058b1",
+        "case-0b7636c894",
+        "case-13364aa6a2"
+      ],
+      "profiles_via_publications_or_media": [
+        "vladimir-gurlov",
+        "edgar"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-2f2c4364160c"
+      ]
+    },
+    {
+      "service_id": "s-1e1a2fb220b4",
+      "group": "regulatory",
+      "publication_ids": [
+        "case-126687b1c473",
+        "case-ef8d92b9b287",
+        "case-f54831776236"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-2f2c4364160c"
+      ]
+    },
+    {
+      "service_id": "s-e683c611d120",
+      "group": "privacy",
+      "publication_ids": [
+        "case-p15",
+        "case-8d58140be651",
+        "case-eef00bbe24da"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-e683c611d120"
+      ]
+    },
+    {
+      "service_id": "s-1be5634d3c20",
+      "group": "consultation",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [
+        "media-2"
+      ],
+      "group_examples_of_needs": [
+        "need-s-1be5634d3c20"
+      ]
+    },
+    {
+      "service_id": "s-161af6ff9cec",
+      "group": "consultation",
+      "publication_ids": [],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-1be5634d3c20"
+      ]
+    },
+    {
+      "service_id": "s-f6243ceaa929",
+      "group": "consultation",
+      "publication_ids": [
+        "case-p10",
+        "case-p13",
+        "case-34df72d61510",
+        "case-e076a9d5fe",
+        "case-d16f61edb3",
+        "case-1cf06a30aa06",
+        "case-811a928d32",
+        "case-p113",
+        "case-24142539901c",
+        "case-1febb9a62be4",
+        "case-5dfbb3c5d2",
+        "case-2e11e52469",
+        "case-f101313dca65",
+        "case-d8c7dd1934e3",
+        "case-cfc02922364b",
+        "case-ef582522b5",
+        "case-9cb09f6a48ad",
+        "case-b97ebdf7b618"
+      ],
+      "profiles_via_publications_or_media": [
+        "marina-losenko"
+      ],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-1be5634d3c20"
+      ]
+    },
+    {
+      "service_id": "s-6cb183253003",
+      "group": "sole-trader",
+      "publication_ids": [
+        "case-p39",
+        "case-85f776aa95",
+        "case-7a27f9929b",
+        "case-616f19087ec3",
+        "case-9d89f7b50278",
+        "case-0f10cd317956"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-6cb183253003"
+      ]
+    },
+    {
+      "service_id": "s-6dd4d2c9fa6a",
+      "group": "accounting-automation",
+      "publication_ids": [
+        "case-0f28cc489d",
+        "case-5d79573b7736",
+        "case-b220d8c9a6fe"
+      ],
+      "profiles_via_publications_or_media": [],
+      "media_ids": [],
+      "group_examples_of_needs": [
+        "need-s-6dd4d2c9fa6a"
+      ]
+    }
+  ],
+  "media": [
+    {
+      "id": "media-1",
+      "title": {
+        "uk": "Як пояснити мету без назви послуги",
+        "en": "Explaining the goal without naming a service",
+        "ru": "Как объяснить цель без названия услуги",
+        "es": "Cómo explicar el objetivo sin nombrar un servicio"
+      },
+      "url": "https://www.instagram.com/p/Dd1tn4FDrX-/",
+      "service_ids": [],
+      "profile": null,
+      "related_article": null,
+      "source_type": "firm_channel"
+    },
+    {
+      "id": "media-2",
+      "title": {
+        "uk": "Що уточнити після консультації",
+        "en": "What to ask after a consultation",
+        "ru": "Что уточнить после консультации",
+        "es": "Qué preguntar tras la consulta"
+      },
+      "url": "https://www.instagram.com/p/DhGROxJCByf/",
+      "service_ids": [
+        "s-1be5634d3c20"
+      ],
+      "profile": null,
+      "related_article": null,
+      "source_type": "firm_channel"
+    },
+    {
+      "id": "media-3",
+      "title": {
+        "uk": "Перевірка упаковки до друку",
+        "en": "Packaging checks before printing",
+        "ru": "Проверка упаковки до печати",
+        "es": "Comprobaciones antes de imprimir envases"
+      },
+      "url": "https://www.instagram.com/p/DhddVewlPbh/",
+      "service_ids": [
+        "s-b9a949b61fcd",
+        "s-ea8bd63a6c8a"
+      ],
+      "profile": null,
+      "related_article": null,
+      "source_type": "firm_channel"
+    },
+    {
+      "id": "media-4",
+      "title": {
+        "uk": "Чинний договір клініки і новий період",
+        "en": "Clinic contracts and the next term",
+        "ru": "Договор клиники и новый период",
+        "es": "Contratos clínicos para el siguiente periodo"
+      },
+      "url": "https://www.instagram.com/p/DhVqyyEFByp/",
+      "service_ids": [
+        "s-98839abbd027"
+      ],
+      "profile": null,
+      "related_article": null,
+      "source_type": "firm_channel"
+    },
+    {
+      "id": "media-5",
+      "title": {
+        "uk": "Каріна Улянець про документи для поїздки з готівкою",
+        "en": "Karina Ulianets on cash and travel documents",
+        "ru": "Карина Улянец о документах для поездки с наличными",
+        "es": "Karina Ulianets sobre documentos para viajar con efectivo"
+      },
+      "url": "https://www.instagram.com/p/DhQZsHhAg0u/",
+      "service_ids": [
+        "s-2a1ef99bf2f0"
+      ],
+      "profile": "ulyanec-karina",
+      "related_article": null,
+      "source_type": "firm_channel"
+    },
+    {
+      "id": "media-6",
+      "title": {
+        "uk": "Стартап і резидентство Дія City. Додаткова згадка тієї самої ситуації",
+        "en": "Startup and Diia City residency. Another account of the same situation",
+        "ru": "Стартап и резидентство Дія City. То же обращение",
+        "es": "Empresa emergente y residencia en Diia City. Otra referencia al mismo asunto"
+      },
+      "url": "https://ua.linkedin.com/posts/pravovadopomoga_%D1%8E%D1%80%D0%B8%D1%81%D1%82-%D1%8E%D1%80%D0%B8%D0%B4%D0%B8%D1%87%D0%BD%D0%B8%D0%B9%D0%B5%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D1%82-legalservices-activity-7226482151687401473-LNa5",
+      "service_ids": [
+        "s-99d096b19a94",
+        "s-7c12aef8eacf"
+      ],
+      "profile": null,
+      "related_article": "case-b870f7e82fb3",
+      "source_type": "firm_channel"
+    },
+    {
+      "id": "media-7",
+      "title": {
+        "uk": "Як Каріна Улянець перевіряє джерела й документи",
+        "en": "How Karina Ulianets checks documents and sources",
+        "ru": "Как Карина Улянец проверяет документы и источники",
+        "es": "Cómo revisa Karina Ulianets los documentos y las fuentes"
+      },
+      "url": "https://ua.linkedin.com/posts/pravovadopomoga_%D1%8F%D1%8E%D1%80%D0%B8%D1%81%D1%82%D1%96%D1%8F%D0%BD%D1%96%D0%BA%D0%BE%D0%BB%D0%B8-%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D0%B2%D0%B0%D0%B4%D0%BE%D0%BF%D0%BE%D0%BC%D0%BE%D0%B3%D0%B0-pravdop-activity-7524739187749875713-pPPJ",
+      "service_ids": [],
+      "profile": "ulyanec-karina",
+      "related_article": null,
+      "source_type": "firm_channel"
+    },
+    {
+      "id": "media-8",
+      "title": {
+        "uk": "Володимир Гурлов про створення компанії",
+        "en": "Volodymyr Hurlov on founding the firm",
+        "ru": "Владимир Гурлов о создании компании",
+        "es": "Volodymyr Hurlov sobre la fundación del despacho"
+      },
+      "url": "https://www.youtube.com/watch?v=OhTksqRQ2ec",
+      "service_ids": [],
+      "profile": "vladimir-gurlov",
+      "related_article": null,
+      "source_type": "firm_channel"
+    },
+    {
+      "id": "media-9",
+      "title": {
+        "uk": "Good Standing та документи про інтернатуру",
+        "en": "Good Standing and internship records",
+        "ru": "Good Standing и сведения об интернатуре",
+        "es": "Good Standing y acreditación de prácticas"
+      },
+      "url": "https://www.youtube.com/watch?v=9o4lfecA1ZQ",
+      "service_ids": [
+        "s-2f0b0f42e946"
+      ],
+      "profile": "ulyanec-karina",
+      "related_article": null,
+      "source_type": "firm_channel"
+    },
+    {
+      "id": "media-10",
+      "title": {
+        "uk": "Перевірки для реабілітаційного центру",
+        "en": "Checks for a rehabilitation centre",
+        "ru": "Проверки для реабилитационного центра",
+        "es": "Verificaciones para un centro de rehabilitación"
+      },
+      "url": "https://www.youtube.com/watch?v=6aDA9Opjpi4",
+      "service_ids": [
+        "s-5f49ce072196"
+      ],
+      "profile": "ulyanec-karina",
+      "related_article": null,
+      "source_type": "firm_channel"
+    },
+    {
+      "id": "media-11",
+      "title": {
+        "uk": "Зняття та обмін готівки перед поїздкою до Польщі",
+        "en": "Cash withdrawal and exchange before travelling to Poland",
+        "ru": "Снятие и обмен наличных до поездки в Польшу",
+        "es": "Retirada y cambio de efectivo antes de viajar a Polonia"
+      },
+      "url": "https://www.youtube.com/watch?v=uLrdRdv9xl4",
+      "service_ids": [
+        "s-2a1ef99bf2f0"
+      ],
+      "profile": "ulyanec-karina",
+      "related_article": null,
+      "source_type": "firm_channel"
+    },
+    {
+      "id": "media-12",
+      "title": {
+        "uk": "Практичні ситуації на кордоні · 03:47",
+        "en": "Border scenarios · 03:47",
+        "ru": "Ситуации на границе · 03:47",
+        "es": "Situaciones en la frontera · 03:47"
+      },
+      "url": "https://www.youtube.com/watch?v=466Rvy00gDc&t=227s",
+      "service_ids": [
+        "s-2a1ef99bf2f0"
+      ],
+      "profile": null,
+      "related_article": null,
+      "source_type": "firm_channel"
+    },
+    {
+      "id": "media-13",
+      "title": {
+        "uk": "Розповідь про виробника сонячної енергії · 00:58",
+        "en": "A solar producer’s situation · 00:58",
+        "ru": "История производителя солнечной энергии · 00:58",
+        "es": "Situación de un productor solar · 00:58"
+      },
+      "url": "https://www.youtube.com/watch?v=eq9GGc1gprw&t=58s",
+      "service_ids": [
+        "s-0e194ec2ce1f"
+      ],
+      "profile": null,
+      "related_article": null,
+      "source_type": "firm_channel"
+    },
+    {
+      "id": "media-14",
+      "title": {
+        "uk": "Постачати електроенергію чи торгувати нею",
+        "en": "Electricity supply or trading",
+        "ru": "Поставка электроэнергии или трейдинг",
+        "es": "Suministro o comercialización mayorista de electricidad"
+      },
+      "url": "https://www.youtube.com/watch?v=x8T0yhTB5hE",
+      "service_ids": [
+        "s-f6076ff65c21",
+        "s-1bca96617257"
+      ],
+      "profile": null,
+      "related_article": null,
+      "source_type": "firm_channel"
+    },
+    {
+      "id": "media-15",
+      "title": {
+        "uk": "Документи медичного центру",
+        "en": "Medical centre documents",
+        "ru": "Документы медицинского центра",
+        "es": "Documentos del centro médico"
+      },
+      "url": "https://www.youtube.com/watch?v=lOFceNC5dWw",
+      "service_ids": [
+        "s-dc5779a78ba7",
+        "s-5f49ce072196"
+      ],
+      "profile": null,
+      "related_article": null,
+      "source_type": "firm_channel"
+    },
+    {
+      "id": "media-16",
+      "title": {
+        "uk": "Як оцінити приміщення до оренди",
+        "en": "Assessing a clinic site before leasing",
+        "ru": "Как оценить помещение до аренды",
+        "es": "Evaluar un local antes de alquilarlo"
+      },
+      "url": "https://www.youtube.com/watch?v=YqJNPvdwczA",
+      "service_ids": [
+        "s-264e49c56961",
+        "s-a1a630030803"
+      ],
+      "profile": null,
+      "related_article": null,
+      "source_type": "firm_channel"
+    },
+    {
+      "id": "media-17",
+      "title": {
+        "uk": "Медична практика іноземного лікаря · EN",
+        "en": "Medical licensing for a foreign doctor · EN",
+        "ru": "Практика иностранного врача · EN",
+        "es": "Licencia médica para profesionales extranjeros · EN"
+      },
+      "url": "https://www.youtube.com/watch?v=CiyEaX6vqwI",
+      "service_ids": [
+        "s-264e49c56961"
+      ],
+      "profile": null,
+      "related_article": null,
+      "source_type": "firm_channel"
+    },
+    {
+      "id": "media-18",
+      "title": {
+        "uk": "Дистанційний прийом психіатра",
+        "en": "Remote psychiatric consultations",
+        "ru": "Дистанционный приём психиатра",
+        "es": "Consulta psiquiátrica a distancia"
+      },
+      "url": "https://www.youtube.com/watch?v=jb8ZMJQmMP0",
+      "service_ids": [
+        "s-dc5779a78ba7"
+      ],
+      "profile": null,
+      "related_article": null,
+      "source_type": "firm_channel"
+    },
+    {
+      "id": "media-19",
+      "title": {
+        "uk": "Придбання авто благодійною організацією",
+        "en": "Vehicle purchase by a charity",
+        "ru": "Покупка автомобиля благотворительной организацией",
+        "es": "Compra de vehículos por una entidad benéfica"
+      },
+      "url": "https://www.youtube.com/watch?v=ZqGGoud3ICQ",
+      "service_ids": [
+        "s-3dab478b36dd"
+      ],
+      "profile": null,
+      "related_article": null,
+      "source_type": "firm_channel"
+    },
+    {
+      "id": "media-20",
+      "title": {
+        "uk": "Організація військового обліку",
+        "en": "Military record keeping for employers",
+        "ru": "Организация воинского учёта",
+        "es": "Registro militar para empleadores"
+      },
+      "url": "https://www.youtube.com/watch?v=2PTRoUd9mS8",
+      "service_ids": [
+        "s-0e194ec2ce1f",
+        "s-a16169ff3354"
+      ],
+      "profile": null,
+      "related_article": null,
+      "source_type": "firm_channel"
+    },
+    {
+      "id": "media-21",
+      "title": {
+        "uk": "Межі типового договору",
+        "en": "Limits of a contract template",
+        "ru": "Ограничения шаблона договора",
+        "es": "Límites de un contrato modelo"
+      },
+      "url": "https://www.youtube.com/watch?v=at6vTuUJBp0",
+      "service_ids": [
+        "s-3f39d3cadc4d"
+      ],
+      "profile": null,
+      "related_article": null,
+      "source_type": "firm_channel"
+    },
+    {
+      "id": "media-22",
+      "title": {
+        "uk": "Вибір країни для бізнесу в ЄС",
+        "en": "Choosing a country for a business in the EU",
+        "ru": "Выбор страны для бизнеса в ЕС",
+        "es": "Elegir un país para operar en la UE"
+      },
+      "url": "https://www.youtube.com/watch?v=i89ZS5dANiU",
+      "service_ids": [
+        "s-39f03a84fd7e"
+      ],
+      "profile": null,
+      "related_article": null,
+      "source_type": "firm_channel"
+    },
+    {
+      "id": "media-23",
+      "title": {
+        "uk": "Модельні стандарти якості правничої допомоги · НААУ",
+        "en": "Model legal service quality standards · Ukrainian National Bar Association",
+        "ru": "Модельные стандарты качества юридической помощи · НААУ",
+        "es": "Estándares de calidad de la asistencia jurídica · Colegio Nacional de Abogados de Ucrania"
+      },
+      "url": "https://unba.org.ua/publications/12106-model-ni-standarti-yakosti-profesijnoi-pravnichoi-dopomogi-7-umov.html",
+      "service_ids": [],
+      "profile": "edgar",
+      "related_article": null,
+      "source_type": "external_byline"
+    }
+  ],
+  "attribution_note": {
+    "uk": "Посади й мови наведено за профілями компанії. Мову конкретної консультації та відповідального за справу підтвердьте заздалегідь. Посилання з профілю на публікацію показує тематичний зв’язок. Воно саме по собі не встановлює, хто виконував доручення.",
+    "en": "Roles and languages come from the firm’s profiles. Confirm the adviser and language for your matter. A publication listed on a profile shows a topic connection and does not establish who handled the case.",
+    "ru": "Должности и языки указаны по профилям компании. Подтвердите язык и ответственного за конкретное дело. Публикация в профиле показывает связь с темой и сама по себе не подтверждает ведение дела.",
+    "es": "Los cargos e idiomas proceden de los perfiles del despacho. Confirme profesional e idioma. Que una publicación figure en un perfil indica una relación temática y no acredita quién llevó el asunto."
+  }
+}

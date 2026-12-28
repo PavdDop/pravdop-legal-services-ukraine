@@ -1,0 +1,1810 @@
+[
+  {
+    "id": "need-s-dc5779a78ba7",
+    "service_id": "s-dc5779a78ba7",
+    "prompts": {
+      "uk": "Які процедури реально проводимо і де пацієнтові бракує пояснення? Зіставте шлях пацієнта з чинними формами до замовлення пакета.",
+      "en": "Which procedures do you perform and where are patients missing information? Map each step to existing forms before commissioning a set.",
+      "ru": "Какие процедуры проводите и где пациенту не хватает пояснений? Сопоставьте путь пациента с формами до заказа комплекта.",
+      "es": "¿Qué procedimientos realiza y dónde le falta información al paciente? Compare cada paso con los formularios antes de encargar un paquete."
+    },
+    "acceptance_check": {
+      "uk": "Звірте назву підрозділу та послідовність дій у всьому пакеті. Пройдіть з працівником один приклад до передання матеріалу зовнішній лабораторії. Внесіть погоджені уточнення в усі пов’язані форми.",
+      "en": "Check unit names and steps throughout the set. Walk through a sample handover to an external laboratory with a staff member. Apply agreed edits to every affected form.",
+      "ru": "Сверьте подразделение и этапы во всём комплекте. Вместе с сотрудником пройдите пример передачи материала внешней лаборатории. Внесите согласованные изменения во все связанные формы.",
+      "es": "Coteje unidades y pasos en todo el paquete. Simule con un empleado la entrega de una muestra al laboratorio externo. Aplique los cambios acordados a todos los formularios afectados."
+    },
+    "group": "medical-docs",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-dc5779a78ba7",
+      "en": "en/Ситуації.md#s-dc5779a78ba7",
+      "ru": "ru/Ситуації.md#s-dc5779a78ba7",
+      "es": "es/Ситуації.md#s-dc5779a78ba7"
+    }
+  },
+  {
+    "id": "need-s-264e49c56961",
+    "service_id": "s-264e49c56961",
+    "prompts": {
+      "uk": "Хочу приймати пацієнтів. Це перший старт, нова адреса чи повторне подання після відмови? В останньому випадку почнімо з тексту рішення.",
+      "en": "I want to see patients. Is this a first opening, a new site or a refusal? For a resubmission, start with the decision.",
+      "ru": "Хочу принимать пациентов. Первый запуск, новый адрес или повторная подача после отказа? При отказе начнём с текста решения.",
+      "es": "Quiero atender a pacientes. ¿Primera apertura, nueva sede o solicitud denegada? Si hubo denegación, empecemos por la resolución."
+    },
+    "acceptance_check": {
+      "uk": "Окремо зафіксуйте подання, рішення та отримання підтвердження за потрібною адресою. Під час переїзду перевірте, що сталося із записом про попереднє місце.",
+      "en": "Record filing, decision and receipt of confirmation for the intended site separately. When relocating, check the old site entry.",
+      "ru": "Раздельно зафиксируйте подачу, решение и получение подтверждения по нужному адресу. При переезде проверьте запись о прежнем месте.",
+      "es": "Registre por separado solicitud, resolución y recepción de la confirmación de la sede. Si hay traslado, compruebe la anterior."
+    },
+    "group": "medical-license",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-264e49c56961",
+      "en": "en/Ситуації.md#s-264e49c56961",
+      "ru": "ru/Ситуації.md#s-264e49c56961",
+      "es": "es/Ситуації.md#s-264e49c56961"
+    }
+  },
+  {
+    "id": "need-s-a1a630030803",
+    "service_id": "s-a1a630030803",
+    "prompts": {
+      "uk": "Чи зможе пацієнт дістатися кабінету? Перед замовленням акта простежте шлях від входу, позначте перешкоди та межі орендованої площі.",
+      "en": "Can patients reach the consulting room? Trace the route from the entrance, noting obstacles and lease boundaries before requesting an assessment.",
+      "ru": "Сможет ли пациент попасть в кабинет? До заказа акта отметьте препятствия от входа и границы арендованной площади.",
+      "es": "¿Puede el paciente llegar a la consulta? Identifique obstáculos desde la entrada y límites del alquiler antes de pedir el informe."
+    },
+    "acceptance_check": {
+      "uk": "Чи вказано у висновку саме оглянуту адресу і що потрібно усунути? Збережіть фінальний примірник та окремо перевірте виконання рекомендацій.",
+      "en": "Does the report identify the inspected address and any outstanding work? Keep the final copy and check implementation separately.",
+      "ru": "Указаны ли адрес осмотра и недостатки? Сохраните итоговое заключение и отдельно проверьте выполнение рекомендаций.",
+      "es": "¿Constan la dirección examinada y las mejoras pendientes? Conserve el informe final y verifique la ejecución por separado."
+    },
+    "group": "medical-access",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-a1a630030803",
+      "en": "en/Ситуації.md#s-a1a630030803",
+      "ru": "ru/Ситуації.md#s-a1a630030803",
+      "es": "es/Ситуації.md#s-a1a630030803"
+    }
+  },
+  {
+    "id": "need-s-6f394dba2bdd",
+    "service_id": "s-6f394dba2bdd",
+    "prompts": {
+      "uk": "Яку звітну дату не можна пропустити? За останньою прийнятою звітністю й залишками відрізнімо передачу обліку від його відновлення.",
+      "en": "Which reporting date is critical? Compare the last accepted filing with balances to distinguish handover from reconstruction.",
+      "ru": "Какую отчётную дату нельзя пропустить? По последней принятой отчётности и остаткам отличим передачу учёта от восстановления.",
+      "es": "¿Qué fecha de declaración es crítica? Compare la última declaración aceptada y los saldos para distinguir el traspaso de la reconstrucción contable."
+    },
+    "acceptance_check": null,
+    "group": "ongoing",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-6f394dba2bdd",
+      "en": "en/Ситуації.md#s-6f394dba2bdd",
+      "ru": "ru/Ситуації.md#s-6f394dba2bdd",
+      "es": "es/Ситуації.md#s-6f394dba2bdd"
+    }
+  },
+  {
+    "id": "need-s-066a766a3e74",
+    "service_id": "s-066a766a3e74",
+    "prompts": {
+      "uk": "Які рішення регулярно затримуються без юриста? Покажіть чергу завдань за місяць і строки відповіді. Для одного спору обговоріть окреме доручення.",
+      "en": "Which decisions repeatedly stall without counsel? Bring a month of requests and response deadlines. Scope a single dispute separately.",
+      "ru": "Какие решения регулярно задерживаются без юриста? Покажите задачи за месяц и сроки ответа. Для одного спора обсудите отдельное поручение.",
+      "es": "¿Qué decisiones se retrasan por falta de asesoría? Revise un mes de consultas y plazos de respuesta. Trate un litigio aislado por separado."
+    },
+    "acceptance_check": null,
+    "group": "ongoing",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-066a766a3e74",
+      "en": "en/Ситуації.md#s-066a766a3e74",
+      "ru": "ru/Ситуації.md#s-066a766a3e74",
+      "es": "es/Ситуації.md#s-066a766a3e74"
+    }
+  },
+  {
+    "id": "need-s-fe20b0d6a1e4",
+    "service_id": "s-fe20b0d6a1e4",
+    "prompts": {
+      "uk": "Хочу залишитися в Україні. Коли спливає чинний документ і чи зберігається підстава проживання? Перед вибором процедури звірте дати поїздок.",
+      "en": "I want to stay in Ukraine. When does my document expire and does the basis for residence still exist? Check travel dates first.",
+      "ru": "Хочу остаться в Украине. Когда истекает документ и сохраняется ли основание для проживания? Сначала сверим даты поездок.",
+      "es": "Quiero quedarme en Ucrania. ¿Cuándo vence el documento y sigue vigente el motivo de residencia? Revise primero las fechas de viaje."
+    },
+    "acceptance_check": null,
+    "group": "migration",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-fe20b0d6a1e4",
+      "en": "en/Ситуації.md#s-fe20b0d6a1e4",
+      "ru": "ru/Ситуації.md#s-fe20b0d6a1e4",
+      "es": "es/Ситуації.md#s-fe20b0d6a1e4"
+    }
+  },
+  {
+    "id": "need-s-2a1ef99bf2f0",
+    "service_id": "s-2a1ef99bf2f0",
+    "prompts": {
+      "uk": "Як доставити кошти до місця призначення й підтвердити походження? Простежте весь шлях від джерела до банку одержувача, включно з транзитом.",
+      "en": "How can I move funds and demonstrate their origin? Map the full route from the source to the receiving bank, including transit.",
+      "ru": "Как доставить средства и подтвердить происхождение? Проследите весь маршрут от источника до банка получателя, включая транзит.",
+      "es": "¿Cómo trasladar fondos y acreditar su origen? Trace la ruta desde el origen hasta el banco receptor, incluido el tránsito."
+    },
+    "acceptance_check": null,
+    "group": "funds",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-2a1ef99bf2f0",
+      "en": "en/Ситуації.md#s-2a1ef99bf2f0",
+      "ru": "ru/Ситуації.md#s-2a1ef99bf2f0",
+      "es": "es/Ситуації.md#s-2a1ef99bf2f0"
+    }
+  },
+  {
+    "id": "need-s-0e194ec2ce1f",
+    "service_id": "s-0e194ec2ce1f",
+    "prompts": {
+      "uk": "Хто забезпечує безперервність роботи? Перевірте докази важливості підприємства, а потім окремо обставини кожного працівника.",
+      "en": "Whose work keeps operations running? Check evidence of the company’s critical role, then review each employee’s situation separately.",
+      "ru": "От кого зависит непрерывность работы? Проверьте доказательства критической важности компании, затем отдельно ситуацию каждого работника.",
+      "es": "¿De quién depende la continuidad de la actividad? Examine primero las pruebas de la importancia crítica de la empresa y después cada situación laboral."
+    },
+    "acceptance_check": {
+      "uk": "Відокремте оцінку критеріїв, підготовку пакета і рішення. Після телефонного повідомлення уточніть, коли й де перевірити письмове підтвердження.",
+      "en": "Separate eligibility review, document preparation and the decision. After a call, establish where and when written confirmation can be checked.",
+      "ru": "Разделите оценку критериев, подготовку пакета и решение. После звонка уточните, когда и где проверить письменное подтверждение.",
+      "es": "Separe evaluación, preparación y resolución. Tras una llamada, aclare dónde y cuándo verificar la confirmación escrita."
+    },
+    "group": "military",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-0e194ec2ce1f",
+      "en": "en/Ситуації.md#s-0e194ec2ce1f",
+      "ru": "ru/Ситуації.md#s-0e194ec2ce1f",
+      "es": "es/Ситуації.md#s-0e194ec2ce1f"
+    }
+  },
+  {
+    "id": "need-s-97cd5ad9d7b9",
+    "service_id": "s-97cd5ad9d7b9",
+    "prompts": {
+      "uk": "Хто надаватиме допомогу учням — школа чи залучена клініка? Визначте виконавця, приміщення й персонал до подання.",
+      "en": "Will the school or a clinic treat pupils? Identify the provider, room and staff before filing.",
+      "ru": "Кто будет помогать ученикам — школа или клиника? Определите исполнителя, помещение и персонал до подачи.",
+      "es": "¿Atenderá al alumnado la escuela o una clínica? Determine prestador, espacio y personal antes de presentar la solicitud."
+    },
+    "acceptance_check": {
+      "uk": "Окремо зафіксуйте подання, рішення та отримання підтвердження за потрібною адресою. Під час переїзду перевірте, що сталося із записом про попереднє місце.",
+      "en": "Record filing, decision and receipt of confirmation for the intended site separately. When relocating, check the old site entry.",
+      "ru": "Раздельно зафиксируйте подачу, решение и получение подтверждения по нужному адресу. При переезде проверьте запись о прежнем месте.",
+      "es": "Registre por separado solicitud, resolución y recepción de la confirmación de la sede. Si hay traslado, compruebe la anterior."
+    },
+    "group": "medical-license",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-97cd5ad9d7b9",
+      "en": "en/Ситуації.md#s-97cd5ad9d7b9",
+      "ru": "ru/Ситуації.md#s-97cd5ad9d7b9",
+      "es": "es/Ситуації.md#s-97cd5ad9d7b9"
+    }
+  },
+  {
+    "id": "need-s-3b2072b62dea",
+    "service_id": "s-3b2072b62dea",
+    "prompts": {
+      "uk": "Чи придатне приміщення під аптеку? Перевірте формат торгівлі, план і доступність до ремонту.",
+      "en": "Will the premises work for a pharmacy? Review the sales model, layout and access before renovations.",
+      "ru": "Подойдёт ли помещение под аптеку? Проверьте формат торговли, план и доступность до ремонта.",
+      "es": "¿Sirve el local para una farmacia? Revise la modalidad de venta, el plano y el acceso antes de reformarlo."
+    },
+    "acceptance_check": null,
+    "group": "medical-supply",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-3b2072b62dea",
+      "en": "en/Ситуації.md#s-3b2072b62dea",
+      "ru": "ru/Ситуації.md#s-3b2072b62dea",
+      "es": "es/Ситуації.md#s-3b2072b62dea"
+    }
+  },
+  {
+    "id": "need-s-628c003fb97b",
+    "service_id": "s-628c003fb97b",
+    "prompts": {
+      "uk": "Які тварини, втручання та виїзди заплановані? Зіставте їх із кваліфікацією команди та обладнанням.",
+      "en": "Which animals, interventions and off-site visits are planned? Match them to qualifications and equipment.",
+      "ru": "Какие животные, вмешательства и выезды запланированы? Сверьте их с квалификацией и оборудованием.",
+      "es": "¿Qué animales, intervenciones y visitas se prevén? Contraste el plan con la formación y el equipo disponible."
+    },
+    "acceptance_check": null,
+    "group": "medical-supply",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-628c003fb97b",
+      "en": "en/Ситуації.md#s-628c003fb97b",
+      "ru": "ru/Ситуації.md#s-628c003fb97b",
+      "es": "es/Ситуації.md#s-628c003fb97b"
+    }
+  },
+  {
+    "id": "need-s-f6076ff65c21",
+    "service_id": "s-f6076ff65c21",
+    "prompts": {
+      "uk": "Хто купуватиме електроенергію? Відокремте постачання споживачу від торгівлі між учасниками та передбачте дії після ліцензії.",
+      "en": "Who will buy the electricity? Distinguish end-user supply from wholesale trading and plan for market entry after licensing.",
+      "ru": "Кто будет покупать электроэнергию? Разделите поставку потребителю и оптовую торговлю, спланируйте действия после лицензирования.",
+      "es": "¿Quién comprará la electricidad? Distinga suministro al consumidor y comercio mayorista. Planifique el acceso al mercado tras la licencia."
+    },
+    "acceptance_check": {
+      "uk": "Розділіть консультацію, рішення органу, виконання умов після рішення та готовність до першої операції. Зазначте, до якого етапу замовлено супровід і хто відповідає за наступний.",
+      "en": "Separate advice, the authority’s decision, follow-up conditions and readiness to trade. Agree where the engagement ends and who owns the next step.",
+      "ru": "Разделите консультацию, решение органа, выполнение последующих условий и готовность к первой операции. Установите границу сопровождения и ответственного за следующий шаг.",
+      "es": "Separe asesoría, resolución, actuaciones posteriores y capacidad de operar. Acuerde hasta dónde llega el encargo y quién asume el siguiente paso."
+    },
+    "group": "energy",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-f6076ff65c21",
+      "en": "en/Ситуації.md#s-f6076ff65c21",
+      "ru": "ru/Ситуації.md#s-f6076ff65c21",
+      "es": "es/Ситуації.md#s-f6076ff65c21"
+    }
+  },
+  {
+    "id": "need-s-9a23be790fce",
+    "service_id": "s-9a23be790fce",
+    "prompts": {
+      "uk": "Кому й коли треба почати постачання газу? Зіставте проєкти договорів із роллю компанії та окремо перевірте готовність до роботи на ринку.",
+      "en": "Who needs gas and by when? Check draft contracts against the company’s role and assess market readiness separately.",
+      "ru": "Кому и когда начать поставку газа? Сверьте проекты договоров с ролью компании, отдельно оцените готовность к работе на рынке.",
+      "es": "¿A quién y desde cuándo se suministrará gas? Contraste los contratos con la función de la empresa y evalúe por separado el acceso al mercado."
+    },
+    "acceptance_check": {
+      "uk": "Розділіть консультацію, рішення органу, виконання умов після рішення та готовність до першої операції. Зазначте, до якого етапу замовлено супровід і хто відповідає за наступний.",
+      "en": "Separate advice, the authority’s decision, follow-up conditions and readiness to trade. Agree where the engagement ends and who owns the next step.",
+      "ru": "Разделите консультацию, решение органа, выполнение последующих условий и готовность к первой операции. Установите границу сопровождения и ответственного за следующий шаг.",
+      "es": "Separe asesoría, resolución, actuaciones posteriores y capacidad de operar. Acuerde hasta dónde llega el encargo y quién asume el siguiente paso."
+    },
+    "group": "energy",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-9a23be790fce",
+      "en": "en/Ситуації.md#s-9a23be790fce",
+      "ru": "ru/Ситуації.md#s-9a23be790fce",
+      "es": "es/Ситуації.md#s-9a23be790fce"
+    }
+  },
+  {
+    "id": "need-s-914fedfd9dab",
+    "service_id": "s-914fedfd9dab",
+    "prompts": {
+      "uk": "Коли іноземний засновник має підписати перший договір? Узгодьте реєстрацію, підписанта, банк і право працювати.",
+      "en": "When must the foreign founder sign the first contract? Coordinate incorporation, signing authority, banking and work eligibility.",
+      "ru": "Когда иностранцу нужно подписать первый договор? Согласуйте регистрацию, полномочия, банк и право работать.",
+      "es": "¿Cuándo debe firmar el primer contrato el fundador extranjero? Coordine constitución, poderes, banco y habilitación laboral."
+    },
+    "acceptance_check": null,
+    "group": "company",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-914fedfd9dab",
+      "en": "en/Ситуації.md#s-914fedfd9dab",
+      "ru": "ru/Ситуації.md#s-914fedfd9dab",
+      "es": "es/Ситуації.md#s-914fedfd9dab"
+    }
+  },
+  {
+    "id": "need-s-20aca50f4bff",
+    "service_id": "s-20aca50f4bff",
+    "prompts": {
+      "uk": "Чи змінилася діяльність або лише опис у договорі? Зіставте майбутні операції з кодами та дозволами.",
+      "en": "Has the activity changed or just the contract wording? Compare planned transactions against activity codes and permits.",
+      "ru": "Изменилась деятельность или формулировка в договоре? Сопоставьте операции с кодами и разрешениями.",
+      "es": "¿Cambió la actividad o solo la redacción contractual? Compare operaciones, códigos y permisos."
+    },
+    "acceptance_check": null,
+    "group": "company",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-20aca50f4bff",
+      "en": "en/Ситуації.md#s-20aca50f4bff",
+      "ru": "ru/Ситуації.md#s-20aca50f4bff",
+      "es": "es/Ситуації.md#s-20aca50f4bff"
+    }
+  },
+  {
+    "id": "need-s-6c1bcc7baa76",
+    "service_id": "s-6c1bcc7baa76",
+    "prompts": {
+      "uk": "Яке рішення блокує чинний статут? Знайдіть конкретне положення й перевірте, хто може його змінити.",
+      "en": "Which decision is blocked by the charter? Identify the clause and who can amend it.",
+      "ru": "Какое решение блокирует устав? Найдите пункт и определите, кто вправе его изменить.",
+      "es": "¿Qué decisión impiden los estatutos? Localice la cláusula y quién puede modificarla."
+    },
+    "acceptance_check": null,
+    "group": "company",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-6c1bcc7baa76",
+      "en": "en/Ситуації.md#s-6c1bcc7baa76",
+      "ru": "ru/Ситуації.md#s-6c1bcc7baa76",
+      "es": "es/Ситуації.md#s-6c1bcc7baa76"
+    }
+  },
+  {
+    "id": "need-s-aaee8dc75827",
+    "service_id": "s-aaee8dc75827",
+    "prompts": {
+      "uk": "Хто підпише платіж у день зміни директора? Сплануйте передачу справ, банківських прав і доступів.",
+      "en": "Who will authorise payments on the handover date? Plan the transfer of records, bank mandates and access.",
+      "ru": "Кто подпишет платёж в день смены директора? Спланируйте передачу дел, банковских прав и доступов.",
+      "es": "¿Quién autorizará pagos el día del relevo? Planifique la entrega de archivos, permisos bancarios y accesos."
+    },
+    "acceptance_check": null,
+    "group": "company",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-aaee8dc75827",
+      "en": "en/Ситуації.md#s-aaee8dc75827",
+      "ru": "ru/Ситуації.md#s-aaee8dc75827",
+      "es": "es/Ситуації.md#s-aaee8dc75827"
+    }
+  },
+  {
+    "id": "need-s-000a3367563c",
+    "service_id": "s-000a3367563c",
+    "prompts": {
+      "uk": "Як партнери ухвалюватимуть рішення після реєстрації ТОВ? Узгодьте частки, голоси та повноваження директора.",
+      "en": "How will the owners make decisions after incorporation? Agree on shares, votes and director powers.",
+      "ru": "Как партнёры будут принимать решения после регистрации ООО? Согласуйте доли, голоса и полномочия директора.",
+      "es": "¿Cómo decidirán los socios tras constituir la sociedad? Acuerden participaciones, votos y facultades de dirección."
+    },
+    "acceptance_check": null,
+    "group": "company",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-000a3367563c",
+      "en": "en/Ситуації.md#s-000a3367563c",
+      "ru": "ru/Ситуації.md#s-000a3367563c",
+      "es": "es/Ситуації.md#s-000a3367563c"
+    }
+  },
+  {
+    "id": "need-s-725fe32d35ef",
+    "service_id": "s-725fe32d35ef",
+    "prompts": {
+      "uk": "Мета — вийти з бізнесу чи припинити саму компанію? Зіставте борги, активи, персонал і незавершені договори.",
+      "en": "Do you want to exit or dissolve the company? Review debts, assets, staff and open contracts.",
+      "ru": "Цель — выйти из бизнеса или ликвидировать компанию? Сверьте долги, активы, персонал и открытые договоры.",
+      "es": "¿Quiere salir del negocio o disolver la sociedad? Revise deudas, activos, plantilla y contratos pendientes."
+    },
+    "acceptance_check": null,
+    "group": "company",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-725fe32d35ef",
+      "en": "en/Ситуації.md#s-725fe32d35ef",
+      "ru": "ru/Ситуації.md#s-725fe32d35ef",
+      "es": "es/Ситуації.md#s-725fe32d35ef"
+    }
+  },
+  {
+    "id": "need-s-b8db32ead125",
+    "service_id": "s-b8db32ead125",
+    "prompts": {
+      "uk": "Як передати частку й отримати оплату? Узгодьте черговість розрахунку, підписання і зміни контролю.",
+      "en": "How will ownership and payment change hands? Agree on the order of signing, payment and transfer of control.",
+      "ru": "Как передать долю и получить оплату? Согласуйте порядок подписания, расчёта и передачи контроля.",
+      "es": "¿Cómo transmitir la participación y cobrar? Acuerden el orden de firma, pago y traspaso de control."
+    },
+    "acceptance_check": null,
+    "group": "company",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-b8db32ead125",
+      "en": "en/Ситуації.md#s-b8db32ead125",
+      "ru": "ru/Ситуації.md#s-b8db32ead125",
+      "es": "es/Ситуації.md#s-b8db32ead125"
+    }
+  },
+  {
+    "id": "need-s-796dcbc8c14e",
+    "service_id": "s-796dcbc8c14e",
+    "prompts": {
+      "uk": "Що саме не відповідає дійсності у витягу? Порівняйте запис із рішенням до вибору виправлення чи реєстрації зміни.",
+      "en": "What in the extract is inaccurate? Compare the entry with the underlying decision before choosing correction or amendment.",
+      "ru": "Какая запись в выписке неверна? Сравните её с решением до выбора исправления или регистрации изменений.",
+      "es": "¿Qué dato del extracto es incorrecto? Compárelo con la decisión antes de elegir entre rectificación y modificación."
+    },
+    "acceptance_check": null,
+    "group": "company",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-796dcbc8c14e",
+      "en": "en/Ситуації.md#s-796dcbc8c14e",
+      "ru": "ru/Ситуації.md#s-796dcbc8c14e",
+      "es": "es/Ситуації.md#s-796dcbc8c14e"
+    }
+  },
+  {
+    "id": "need-s-3dab478b36dd",
+    "service_id": "s-3dab478b36dd",
+    "prompts": {
+      "uk": "Що донор має побачити у звіті? Пов’яжіть умови гранту з закупівлею, переданням допомоги та доказами використання.",
+      "en": "What must the donor see in the report? Connect grant terms to purchasing, distribution and proof of use.",
+      "ru": "Что донор должен увидеть в отчёте? Свяжите условия гранта с закупкой, передачей помощи и подтверждением использования.",
+      "es": "¿Qué debe ver el donante en el informe? Relacione condiciones, compras, entrega y prueba de uso."
+    },
+    "acceptance_check": null,
+    "group": "nonprofit",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-3dab478b36dd",
+      "en": "en/Ситуації.md#s-3dab478b36dd",
+      "ru": "ru/Ситуації.md#s-3dab478b36dd",
+      "es": "es/Ситуації.md#s-3dab478b36dd"
+    }
+  },
+  {
+    "id": "need-s-e57fa0b4c893",
+    "service_id": "s-e57fa0b4c893",
+    "prompts": {
+      "uk": "Хто мав право голосувати за зміни в ГО? Звірте список членів, повідомлення та протокол зі статутом.",
+      "en": "Who could vote on the association’s changes? Compare membership, notice and minutes with the charter.",
+      "ru": "Кто мог голосовать за изменения в организации? Сверьте список членов, уведомление и протокол с уставом.",
+      "es": "¿Quién podía votar en la asociación? Contraste socios, convocatoria y acta con los estatutos."
+    },
+    "acceptance_check": null,
+    "group": "nonprofit",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-e57fa0b4c893",
+      "en": "en/Ситуації.md#s-e57fa0b4c893",
+      "ru": "ru/Ситуації.md#s-e57fa0b4c893",
+      "es": "es/Ситуації.md#s-e57fa0b4c893"
+    }
+  },
+  {
+    "id": "need-s-f48dcf5f91b2",
+    "service_id": "s-f48dcf5f91b2",
+    "prompts": {
+      "uk": "Для чого об’єднуються учасники? Визначте, хто вступає, обирає керівництво і представляє ГО.",
+      "en": "Why are members joining forces? Define membership, elections and representation.",
+      "ru": "Для чего объединяются участники? Определите членство, выборы и представительство.",
+      "es": "¿Para qué se asocian? Definan afiliación, elecciones y representación."
+    },
+    "acceptance_check": null,
+    "group": "nonprofit",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-f48dcf5f91b2",
+      "en": "en/Ситуації.md#s-f48dcf5f91b2",
+      "ru": "ru/Ситуації.md#s-f48dcf5f91b2",
+      "es": "es/Ситуації.md#s-f48dcf5f91b2"
+    }
+  },
+  {
+    "id": "need-s-d098815aa92d",
+    "service_id": "s-d098815aa92d",
+    "prompts": {
+      "uk": "Яку допомогу фонд має надати першою? Від цього залежать статутні цілі та подальші кроки після створення.",
+      "en": "What aid must the foundation deliver first? Use this to define its purposes and post-registration steps.",
+      "ru": "Какую помощь фонд окажет первой? От этого зависят уставные цели и действия после создания.",
+      "es": "¿Qué ayuda entregará primero la fundación? Defina fines y pasos posteriores a partir de esa necesidad."
+    },
+    "acceptance_check": null,
+    "group": "nonprofit",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-d098815aa92d",
+      "en": "en/Ситуації.md#s-d098815aa92d",
+      "ru": "ru/Ситуації.md#s-d098815aa92d",
+      "es": "es/Ситуації.md#s-d098815aa92d"
+    }
+  },
+  {
+    "id": "need-s-6db3ee5f89d2",
+    "service_id": "s-6db3ee5f89d2",
+    "prompts": {
+      "uk": "Яку громаду представлятиме організація? З’ясуйте, хто уповноважений діяти й на яких установчих рішеннях.",
+      "en": "Which community will the organisation represent? Identify representatives and the resolutions authorising them.",
+      "ru": "Какую общину представит организация? Определите представителей и решения об их полномочиях.",
+      "es": "¿A qué comunidad representará la entidad? Identifique representantes y acuerdos que los autorizan."
+    },
+    "acceptance_check": null,
+    "group": "nonprofit",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-6db3ee5f89d2",
+      "en": "en/Ситуації.md#s-6db3ee5f89d2",
+      "ru": "ru/Ситуації.md#s-6db3ee5f89d2",
+      "es": "es/Ситуації.md#s-6db3ee5f89d2"
+    }
+  },
+  {
+    "id": "need-s-2edd0513264c",
+    "service_id": "s-2edd0513264c",
+    "prompts": {
+      "uk": "Яке фінансування планується? Зіставте порядок використання доходів у статуті з фактичними виплатами.",
+      "en": "What funding is expected? Compare the charter’s income rules with actual payments.",
+      "ru": "Какое финансирование ожидается? Сопоставьте правила использования доходов в уставе с выплатами.",
+      "es": "¿Qué financiación se prevé? Compare las reglas estatutarias sobre ingresos con los pagos reales."
+    },
+    "acceptance_check": null,
+    "group": "nonprofit",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-2edd0513264c",
+      "en": "en/Ситуації.md#s-2edd0513264c",
+      "ru": "ru/Ситуації.md#s-2edd0513264c",
+      "es": "es/Ситуації.md#s-2edd0513264c"
+    }
+  },
+  {
+    "id": "need-s-213cadbfb8f8",
+    "service_id": "s-213cadbfb8f8",
+    "prompts": {
+      "uk": "Що змінює фонд і які донорські договори це зачіпає? Перевірте повноваження органу та повідомлення партнерам.",
+      "en": "What is changing at the foundation and which donor agreements are affected? Check signing powers and notices.",
+      "ru": "Что меняет фонд и какие договоры с донорами затронуты? Проверьте полномочия и уведомления.",
+      "es": "¿Qué cambia en la fundación y qué convenios se ven afectados? Revise facultades y avisos."
+    },
+    "acceptance_check": null,
+    "group": "nonprofit",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-213cadbfb8f8",
+      "en": "en/Ситуації.md#s-213cadbfb8f8",
+      "ru": "ru/Ситуації.md#s-213cadbfb8f8",
+      "es": "es/Ситуації.md#s-213cadbfb8f8"
+    }
+  },
+  {
+    "id": "need-s-5ce98d2bbed4",
+    "service_id": "s-5ce98d2bbed4",
+    "prompts": {
+      "uk": "Які правила заважають ГО провести збори? Випробуйте нову редакцію статуту на конкретному сценарії голосування.",
+      "en": "Which rules prevent the association from meeting? Test the revised charter against an actual voting scenario.",
+      "ru": "Что мешает организации провести собрание? Проверьте новую редакцию устава на примере голосования.",
+      "es": "¿Qué impide celebrar la asamblea? Pruebe los nuevos estatutos con un ejemplo de votación."
+    },
+    "acceptance_check": null,
+    "group": "nonprofit",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-5ce98d2bbed4",
+      "en": "en/Ситуації.md#s-5ce98d2bbed4",
+      "ru": "ru/Ситуації.md#s-5ce98d2bbed4",
+      "es": "es/Ситуації.md#s-5ce98d2bbed4"
+    }
+  },
+  {
+    "id": "need-s-4d0943b69463",
+    "service_id": "s-4d0943b69463",
+    "prompts": {
+      "uk": "Які претензії власників тварин повторюються? Оцініть знеособлені звернення, згоди та записи про лікування до вибору формату супроводу.",
+      "en": "Which complaints recur at the veterinary clinic? Review redacted complaints, consents and treatment records before choosing ongoing support.",
+      "ru": "Какие претензии владельцев животных повторяются? Оцените обезличенные жалобы, согласия и записи о лечении до выбора сопровождения.",
+      "es": "¿Qué reclamaciones se repiten en la clínica veterinaria? Revise quejas, consentimientos e historiales anonimizados antes de contratar apoyo continuo."
+    },
+    "acceptance_check": null,
+    "group": "ongoing",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-4d0943b69463",
+      "en": "en/Ситуації.md#s-4d0943b69463",
+      "ru": "ru/Ситуації.md#s-4d0943b69463",
+      "es": "es/Ситуації.md#s-4d0943b69463"
+    }
+  },
+  {
+    "id": "need-s-907ce58626b6",
+    "service_id": "s-907ce58626b6",
+    "prompts": {
+      "uk": "Навіщо потрібен діючий фонд? Порівняйте нову реєстрацію зі зміною управління, перевіривши старі гранти й зобов’язання.",
+      "en": "Why use an existing foundation? Compare formation with a governance change after reviewing grants and liabilities.",
+      "ru": "Зачем нужен действующий фонд? Сравните учреждение нового со сменой управления, проверив гранты и обязательства.",
+      "es": "¿Por qué usar una fundación existente? Compare crear una nueva con cambiar la dirección tras revisar subvenciones y obligaciones."
+    },
+    "acceptance_check": null,
+    "group": "company-transfer",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-907ce58626b6",
+      "en": "en/Ситуації.md#s-907ce58626b6",
+      "ru": "ru/Ситуації.md#s-907ce58626b6",
+      "es": "es/Ситуації.md#s-907ce58626b6"
+    }
+  },
+  {
+    "id": "need-s-ced00c354299",
+    "service_id": "s-ced00c354299",
+    "prompts": {
+      "uk": "Який контракт має виконати охоронна фірма? Перевірте персонал, ліцензійну історію і борги до передачі коштів.",
+      "en": "What contract must the security company perform? Review staff, licensing history and debts before payment.",
+      "ru": "Какой контракт должна исполнить охранная фирма? Проверьте персонал, историю лицензии и долги до оплаты.",
+      "es": "¿Qué contrato ejecutará la empresa de seguridad? Revise personal, licencias y deudas antes de pagar."
+    },
+    "acceptance_check": null,
+    "group": "company-transfer",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-ced00c354299",
+      "en": "en/Ситуації.md#s-ced00c354299",
+      "ru": "ru/Ситуації.md#s-ced00c354299",
+      "es": "es/Ситуації.md#s-ced00c354299"
+    }
+  },
+  {
+    "id": "need-s-2ce346eb429b",
+    "service_id": "s-2ce346eb429b",
+    "prompts": {
+      "uk": "Що потрібно від існуючої ГО? Перевірте членство, повноваження зборів і зобов’язання перед порівнянням зі створенням нової організації.",
+      "en": "Why use an existing association? Check membership, assembly powers and liabilities before comparing a new entity.",
+      "ru": "Зачем нужна действующая организация? Проверьте членство, полномочия собрания и обязательства до сравнения с созданием новой.",
+      "es": "¿Por qué usar una asociación existente? Examine socios, facultades de la asamblea y obligaciones antes de valorar una nueva."
+    },
+    "acceptance_check": null,
+    "group": "company-transfer",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-2ce346eb429b",
+      "en": "en/Ситуації.md#s-2ce346eb429b",
+      "ru": "ru/Ситуації.md#s-2ce346eb429b",
+      "es": "es/Ситуації.md#s-2ce346eb429b"
+    }
+  },
+  {
+    "id": "need-s-f59fc11641c7",
+    "service_id": "s-f59fc11641c7",
+    "prompts": {
+      "uk": "Чи можна виконати першу поставку після зміни контролю? Звірте чинність договорів, доступ до ринку й попередні розрахунки.",
+      "en": "Can supply start after the change of control? Check contracts, market access and outstanding settlements.",
+      "ru": "Можно ли начать поставки после смены контроля? Проверьте договоры, доступ к рынку и расчёты.",
+      "es": "¿Se podrá suministrar tras cambiar el control? Revise contratos, acceso al mercado y liquidaciones."
+    },
+    "acceptance_check": {
+      "uk": "Розділіть консультацію, рішення органу, виконання умов після рішення та готовність до першої операції. Зазначте, до якого етапу замовлено супровід і хто відповідає за наступний.",
+      "en": "Separate advice, the authority’s decision, follow-up conditions and readiness to trade. Agree where the engagement ends and who owns the next step.",
+      "ru": "Разделите консультацию, решение органа, выполнение последующих условий и готовность к первой операции. Установите границу сопровождения и ответственного за следующий шаг.",
+      "es": "Separe asesoría, resolución, actuaciones posteriores y capacidad de operar. Acuerde hasta dónde llega el encargo y quién asume el siguiente paso."
+    },
+    "group": "company-transfer",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-f59fc11641c7",
+      "en": "en/Ситуації.md#s-f59fc11641c7",
+      "ru": "ru/Ситуації.md#s-f59fc11641c7",
+      "es": "es/Ситуації.md#s-f59fc11641c7"
+    }
+  },
+  {
+    "id": "need-s-82debe6c7fe7",
+    "service_id": "s-82debe6c7fe7",
+    "prompts": {
+      "uk": "Для якого правочину потрібен податковий номер? Звірте написання імені в паспорті, перекладі та довіреності.",
+      "en": "Which transaction requires a tax number? Check name spelling across the passport, translation and power of attorney.",
+      "ru": "Для какой сделки нужен налоговый номер? Сверьте имя в паспорте, переводе и доверенности.",
+      "es": "¿Qué operación exige el número fiscal? Coteje el nombre en el pasaporte, la traducción y el poder."
+    },
+    "acceptance_check": null,
+    "group": "migration",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-82debe6c7fe7",
+      "en": "en/Ситуації.md#s-82debe6c7fe7",
+      "ru": "ru/Ситуації.md#s-82debe6c7fe7",
+      "es": "es/Ситуації.md#s-82debe6c7fe7"
+    }
+  },
+  {
+    "id": "need-s-685c0a940081",
+    "service_id": "s-685c0a940081",
+    "prompts": {
+      "uk": "Де перебуває іноземний працівник і коли має почати роботу? Окремо оцініть потребу в оформленні проживання.",
+      "en": "Where is the foreign employee and when must work start? Assess residence needs separately.",
+      "ru": "Где находится иностранный работник и когда приступит к работе? Отдельно оцените оформление проживания.",
+      "es": "¿Dónde está el trabajador extranjero y cuándo empezará? Evalúe por separado la residencia."
+    },
+    "acceptance_check": null,
+    "group": "migration",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-685c0a940081",
+      "en": "en/Ситуації.md#s-685c0a940081",
+      "ru": "ru/Ситуації.md#s-685c0a940081",
+      "es": "es/Ситуації.md#s-685c0a940081"
+    }
+  },
+  {
+    "id": "need-s-a92daba009d1",
+    "service_id": "s-a92daba009d1",
+    "prompts": {
+      "uk": "Для чого й на який час заплановано в’їзд? Перевірте маршрут, запрошення і дату подальшого оформлення документів.",
+      "en": "Why and for how long are you entering Ukraine? Check itinerary, invitation and follow-up appointments.",
+      "ru": "Каковы цель и длительность въезда? Проверьте маршрут, приглашение и даты дальнейшего оформления.",
+      "es": "¿Para qué y por cuánto tiempo entrará en Ucrania? Revise itinerario, invitación y citas posteriores."
+    },
+    "acceptance_check": null,
+    "group": "migration",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-a92daba009d1",
+      "en": "en/Ситуації.md#s-a92daba009d1",
+      "ru": "ru/Ситуації.md#s-a92daba009d1",
+      "es": "es/Ситуації.md#s-a92daba009d1"
+    }
+  },
+  {
+    "id": "need-s-b9f6950c9ba1",
+    "service_id": "s-b9f6950c9ba1",
+    "prompts": {
+      "uk": "У якій країні хочете жити, де роботодавець і як підтвердити віддалений дохід? Перевірте придатність програми до витрат на переклад.",
+      "en": "Where will you live, where is your employer and how can you document remote income? Check eligibility before paying for translations.",
+      "ru": "Где хотите жить, где работодатель и как подтвердить удалённый доход? Проверьте программу до расходов на перевод.",
+      "es": "¿Dónde vivirá, dónde está su empleador y cómo acreditará ingresos a distancia? Compruebe la vía antes de pagar traducciones."
+    },
+    "acceptance_check": null,
+    "group": "migration",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-b9f6950c9ba1",
+      "en": "en/Ситуації.md#s-b9f6950c9ba1",
+      "ru": "ru/Ситуації.md#s-b9f6950c9ba1",
+      "es": "es/Ситуації.md#s-b9f6950c9ba1"
+    }
+  },
+  {
+    "id": "need-s-838b82d412be",
+    "service_id": "s-838b82d412be",
+    "prompts": {
+      "uk": "Яку кваліфікацію має отримати випускник? Зіставте програму, викладачів, ресурси й документ про освіту.",
+      "en": "What qualification should graduates obtain? Match the curriculum, staff and resources to the intended credential.",
+      "ru": "Какую квалификацию получит выпускник? Сверьте программу, преподавателей, ресурсы и итоговый документ.",
+      "es": "¿Qué título recibirá el alumnado? Contraste programa, docentes y recursos con la acreditación prevista."
+    },
+    "acceptance_check": null,
+    "group": "education",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-838b82d412be",
+      "en": "en/Ситуації.md#s-838b82d412be",
+      "ru": "ru/Ситуації.md#s-838b82d412be",
+      "es": "es/Ситуації.md#s-838b82d412be"
+    }
+  },
+  {
+    "id": "need-s-fa0d29eef46f",
+    "service_id": "s-fa0d29eef46f",
+    "prompts": {
+      "uk": "Онлайн-школа видаватиме документ про освіту чи проводитиме окремі курси? Спочатку визначте модель і виконавця програми.",
+      "en": "Will the online school issue a formal credential or run individual courses? Identify who delivers the programme and how.",
+      "ru": "Онлайн-школа выдаст документ об образовании или проведёт отдельные курсы? Определите модель и исполнителя.",
+      "es": "¿La escuela en línea expedirá títulos o impartirá cursos sueltos? Defina el modelo y quién prestará la enseñanza."
+    },
+    "acceptance_check": null,
+    "group": "education",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-fa0d29eef46f",
+      "en": "en/Ситуації.md#s-fa0d29eef46f",
+      "ru": "ru/Ситуації.md#s-fa0d29eef46f",
+      "es": "es/Ситуації.md#s-fa0d29eef46f"
+    }
+  },
+  {
+    "id": "need-s-79f918aa737a",
+    "service_id": "s-79f918aa737a",
+    "prompts": {
+      "uk": "Які платежі очікує банк за кордоном? Узгодьте профіль операцій із договорами та доказами походження коштів.",
+      "en": "Which payments should the foreign bank expect? Match transaction patterns with contracts and source-of-funds evidence.",
+      "ru": "Какие платежи ожидает зарубежный банк? Сверьте операции с договорами и подтверждением происхождения средств.",
+      "es": "¿Qué pagos espera el banco extranjero? Contraste operaciones, contratos y pruebas del origen de los fondos."
+    },
+    "acceptance_check": null,
+    "group": "funds",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-79f918aa737a",
+      "en": "en/Ситуації.md#s-79f918aa737a",
+      "ru": "ru/Ситуації.md#s-79f918aa737a",
+      "es": "es/Ситуації.md#s-79f918aa737a"
+    }
+  },
+  {
+    "id": "need-s-39f03a84fd7e",
+    "service_id": "s-39f03a84fd7e",
+    "prompts": {
+      "uk": "Де будуть клієнти, управління й працівники? Порівняйте юрисдикції за реальною моделлю бізнесу до реєстрації.",
+      "en": "Where will customers, management and staff be based? Compare jurisdictions against actual operations before incorporation.",
+      "ru": "Где будут клиенты, управление и персонал? Сравните юрисдикции с учётом реальной деятельности до регистрации.",
+      "es": "¿Dónde estarán clientes, dirección y plantilla? Compare jurisdicciones según la actividad real antes de constituir la sociedad."
+    },
+    "acceptance_check": null,
+    "group": "funds",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-39f03a84fd7e",
+      "en": "en/Ситуації.md#s-39f03a84fd7e",
+      "ru": "ru/Ситуації.md#s-39f03a84fd7e",
+      "es": "es/Ситуації.md#s-39f03a84fd7e"
+    }
+  },
+  {
+    "id": "need-s-e57bddced724",
+    "service_id": "s-e57bddced724",
+    "prompts": {
+      "uk": "Навіщо іноземцю український рахунок? Уточніть тип платежу, присутність власника та документи для перевірки банком.",
+      "en": "Why does the foreign applicant need a Ukrainian account? Check payment type, availability in person and bank documentation.",
+      "ru": "Зачем иностранцу счёт в Украине? Уточните тип платежа, личное присутствие и документы для банка.",
+      "es": "¿Para qué necesita el extranjero una cuenta en Ucrania? Aclare pagos, presencia personal y documentación bancaria."
+    },
+    "acceptance_check": null,
+    "group": "funds",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-e57bddced724",
+      "en": "en/Ситуації.md#s-e57bddced724",
+      "ru": "ru/Ситуації.md#s-e57bddced724",
+      "es": "es/Ситуації.md#s-e57bddced724"
+    }
+  },
+  {
+    "id": "need-s-f2017678effa",
+    "service_id": "s-f2017678effa",
+    "prompts": {
+      "uk": "Які операції створюють податкові витрати? Зіставте реальні функції сторін, договори й рух коштів до зміни структури.",
+      "en": "Which transactions drive tax costs? Compare actual functions, contracts and money flows before restructuring.",
+      "ru": "Какие операции создают налоговые расходы? Сопоставьте функции сторон, договоры и движение средств до изменений.",
+      "es": "¿Qué operaciones generan costes fiscales? Compare funciones reales, contratos y flujos antes de reestructurar."
+    },
+    "acceptance_check": null,
+    "group": "tax",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-f2017678effa",
+      "en": "en/Ситуації.md#s-f2017678effa",
+      "ru": "ru/Ситуації.md#s-f2017678effa",
+      "es": "es/Ситуації.md#s-f2017678effa"
+    }
+  },
+  {
+    "id": "need-s-a35cdf487a2a",
+    "service_id": "s-a35cdf487a2a",
+    "prompts": {
+      "uk": "Де перебуває спадкоємець і коли відкрилась спадщина? Перед оформленням документів з-за кордону терміново перевірте строк.",
+      "en": "Where is the heir and when did the succession open? Check the deadline urgently before arranging documents abroad.",
+      "ru": "Где наследник и когда открылось наследство? Срочно проверьте срок до оформления документов за границей.",
+      "es": "¿Dónde está el heredero y cuándo se abrió la sucesión? Compruebe el plazo urgentemente antes de tramitar documentos en el extranjero."
+    },
+    "acceptance_check": null,
+    "group": "estate",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-a35cdf487a2a",
+      "en": "en/Ситуації.md#s-a35cdf487a2a",
+      "ru": "ru/Ситуації.md#s-a35cdf487a2a",
+      "es": "es/Ситуації.md#s-a35cdf487a2a"
+    }
+  },
+  {
+    "id": "need-s-0fac90e4fb70",
+    "service_id": "s-0fac90e4fb70",
+    "prompts": {
+      "uk": "Які об’єкти треба охороняти і з якої дати? Звірте модель послуг, ресурси та підтвердження кваліфікації.",
+      "en": "Which sites need protection and from what date? Check service model, resources and evidence of qualifications.",
+      "ru": "Какие объекты и с какой даты нужно охранять? Сверьте модель услуг, ресурсы и квалификацию.",
+      "es": "¿Qué instalaciones requieren vigilancia y desde cuándo? Revise servicios, recursos y cualificaciones."
+    },
+    "acceptance_check": null,
+    "group": "permits",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-0fac90e4fb70",
+      "en": "en/Ситуації.md#s-0fac90e4fb70",
+      "ru": "ru/Ситуації.md#s-0fac90e4fb70",
+      "es": "es/Ситуації.md#s-0fac90e4fb70"
+    }
+  },
+  {
+    "id": "need-s-6a8bcb359f30",
+    "service_id": "s-6a8bcb359f30",
+    "prompts": {
+      "uk": "З якою речовиною, концентрацією й операцією маєте справу? Оцініть паспорт безпеки та місце зберігання до визначення процедури.",
+      "en": "Which substance, concentration and activity are involved? Review the safety data sheet and storage site to determine the procedure.",
+      "ru": "Какое вещество, концентрация и операция? Проверьте паспорт безопасности и место хранения до выбора процедуры.",
+      "es": "¿Qué sustancia, concentración y operación intervienen? Revise la ficha de seguridad y el lugar de almacenamiento antes de elegir el trámite."
+    },
+    "acceptance_check": null,
+    "group": "permits",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-6a8bcb359f30",
+      "en": "en/Ситуації.md#s-6a8bcb359f30",
+      "ru": "ru/Ситуації.md#s-6a8bcb359f30",
+      "es": "es/Ситуації.md#s-6a8bcb359f30"
+    }
+  },
+  {
+    "id": "need-s-64bc8742199a",
+    "service_id": "s-64bc8742199a",
+    "prompts": {
+      "uk": "Що зміниться в роботі клініки за новою адресою? Порівняйте спеціальності й персонал із поданими раніше даними.",
+      "en": "What changes at the new clinic site? Compare staff and specialties with earlier filings.",
+      "ru": "Что меняется по новому адресу клиники? Сравните персонал и специальности с прежними сведениями.",
+      "es": "¿Qué cambia en la nueva sede clínica? Compare personal y especialidades con la información presentada."
+    },
+    "acceptance_check": {
+      "uk": "Окремо зафіксуйте подання, рішення та отримання підтвердження за потрібною адресою. Під час переїзду перевірте, що сталося із записом про попереднє місце.",
+      "en": "Record filing, decision and receipt of confirmation for the intended site separately. When relocating, check the old site entry.",
+      "ru": "Раздельно зафиксируйте подачу, решение и получение подтверждения по нужному адресу. При переезде проверьте запись о прежнем месте.",
+      "es": "Registre por separado solicitud, resolución y recepción de la confirmación de la sede. Si hay traslado, compruebe la anterior."
+    },
+    "group": "medical-license",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-64bc8742199a",
+      "en": "en/Ситуації.md#s-64bc8742199a",
+      "ru": "ru/Ситуації.md#s-64bc8742199a",
+      "es": "es/Ситуації.md#s-64bc8742199a"
+    }
+  },
+  {
+    "id": "need-s-5f49ce072196",
+    "service_id": "s-5f49ce072196",
+    "prompts": {
+      "uk": "Чи можна зберегти клініку при падінні попиту? Перевірте інші способи використання приміщень та досвіду команди перед закриттям.",
+      "en": "Can the clinic survive falling demand? Explore other uses of its space and expertise before closing.",
+      "ru": "Как сохранить клинику при падении спроса? До закрытия оцените другие способы использовать помещения и опыт команды.",
+      "es": "¿Puede seguir abierta la clínica si cae la demanda? Estudie otros usos del espacio y de los conocimientos del equipo."
+    },
+    "acceptance_check": null,
+    "group": "healthcare",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-5f49ce072196",
+      "en": "en/Ситуації.md#s-5f49ce072196",
+      "ru": "ru/Ситуації.md#s-5f49ce072196",
+      "es": "es/Ситуації.md#s-5f49ce072196"
+    }
+  },
+  {
+    "id": "need-s-220d7b733007",
+    "service_id": "s-220d7b733007",
+    "prompts": {
+      "uk": "Як пацієнти й персонал дістануться укриття з кожної адреси? Перевірте доступ, маршрут і допомогу людям з обмеженою мобільністю.",
+      "en": "How will patients and staff reach shelter from each site? Check access, routes and support for people with limited mobility.",
+      "ru": "Как пациентам и персоналу попасть в укрытие с каждого адреса? Проверьте доступ, маршрут и помощь маломобильным людям.",
+      "es": "¿Cómo llegarán pacientes y personal al refugio desde cada sede? Revise acceso, rutas y apoyo a personas con movilidad reducida."
+    },
+    "acceptance_check": {
+      "uk": "На кожній локації перевірте маршрут, реальну доступність, відповідального за зміну і запасний варіант. Передання інструкції та її перевірка на місці — різні етапи.",
+      "en": "At each site check the route, actual access, shift lead and fallback. Delivery of instructions and an on-site check are separate stages.",
+      "ru": "На каждом объекте проверьте маршрут, фактический доступ, ответственного за смену и запасной вариант. Передача инструкции и проверка на месте — разные этапы.",
+      "es": "Verifique en cada sede el recorrido, acceso real, responsable de turno y alternativa. Distinga la entrega de instrucciones de la comprobación en el lugar."
+    },
+    "group": "shelter",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-220d7b733007",
+      "en": "en/Ситуації.md#s-220d7b733007",
+      "ru": "ru/Ситуації.md#s-220d7b733007",
+      "es": "es/Ситуації.md#s-220d7b733007"
+    }
+  },
+  {
+    "id": "need-s-745cc5435302",
+    "service_id": "s-745cc5435302",
+    "prompts": {
+      "uk": "Хто під час тривоги повідомляє відвідувачів і відповідає за кожну зміну? Зіставте інструкцію з реальним чергуванням.",
+      "en": "Who alerts visitors and takes responsibility on each shift during an air raid? Compare the instructions with actual staffing.",
+      "ru": "Кто оповещает посетителей и отвечает за каждую смену при тревоге? Сверьте инструкцию с графиком дежурств.",
+      "es": "¿Quién avisa a los visitantes y responde en cada turno durante una alerta aérea? Compare instrucciones y turnos reales."
+    },
+    "acceptance_check": {
+      "uk": "На кожній локації перевірте маршрут, реальну доступність, відповідального за зміну і запасний варіант. Передання інструкції та її перевірка на місці — різні етапи.",
+      "en": "At each site check the route, actual access, shift lead and fallback. Delivery of instructions and an on-site check are separate stages.",
+      "ru": "На каждом объекте проверьте маршрут, фактический доступ, ответственного за смену и запасной вариант. Передача инструкции и проверка на месте — разные этапы.",
+      "es": "Verifique en cada sede el recorrido, acceso real, responsable de turno y alternativa. Distinga la entrega de instrucciones de la comprobación en el lugar."
+    },
+    "group": "civil-protection",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-745cc5435302",
+      "en": "en/Ситуації.md#s-745cc5435302",
+      "ru": "ru/Ситуації.md#s-745cc5435302",
+      "es": "es/Ситуації.md#s-745cc5435302"
+    }
+  },
+  {
+    "id": "need-s-4eed14090aec",
+    "service_id": "s-4eed14090aec",
+    "prompts": {
+      "uk": "Для якого об’єкта потрібна декларація? З’ясуйте користувача й фактичне призначення приміщення окремо від ліцензування пожежних робіт.",
+      "en": "Which site is the declaration for? Check occupancy and use separately from licensing fire protection contractors.",
+      "ru": "Для какого объекта нужна декларация? Уточните пользователя и назначение помещения отдельно от лицензирования противопожарных работ.",
+      "es": "¿Para qué local se plantea la declaración? Analice usuario y uso por separado de la licencia del contratista de protección contra incendios."
+    },
+    "acceptance_check": null,
+    "group": "civil-protection",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-4eed14090aec",
+      "en": "en/Ситуації.md#s-4eed14090aec",
+      "ru": "ru/Ситуації.md#s-4eed14090aec",
+      "es": "es/Ситуації.md#s-4eed14090aec"
+    }
+  },
+  {
+    "id": "need-s-fa5a9db17cc3",
+    "service_id": "s-fa5a9db17cc3",
+    "prompts": {
+      "uk": "Хочете закріпити назву чи вже маєте заперечення? Збережіть лист з датою отримання й перелік товарів.",
+      "en": "Protecting a name or responding to an objection? Keep the notice, date received and goods list.",
+      "ru": "Хотите защитить название или уже получили возражение? Сохраните письмо, дату получения и перечень товаров.",
+      "es": "¿Quiere proteger un nombre o responder a una objeción? Conserve la carta, fecha de recepción y lista de productos."
+    },
+    "acceptance_check": {
+      "uk": "Звіт про пошук має дозволити вибрати між поданням, зміною позначення і відкладенням. Якщо обрано подання, зафіксуйте дату, перелік товарів та наступне повідомлення. Отримання свідоцтва перевірте окремо.",
+      "en": "A search report should support a choice to file, amend the sign or wait. If filing, record the date, goods and next notice. Verify receipt of the certificate separately.",
+      "ru": "Отчёт о поиске помогает решить, подавать заявку, менять обозначение или отложить подачу. Запишите дату, товары и следующее уведомление. Отдельно проверьте получение свидетельства.",
+      "es": "El informe permite decidir si solicitar, cambiar el signo o esperar. Si solicita, anote fecha, productos y próxima comunicación. Verifique aparte la recepción del certificado."
+    },
+    "group": "trademark",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-fa5a9db17cc3",
+      "en": "en/Ситуації.md#s-fa5a9db17cc3",
+      "ru": "ru/Ситуації.md#s-fa5a9db17cc3",
+      "es": "es/Ситуації.md#s-fa5a9db17cc3"
+    }
+  },
+  {
+    "id": "need-s-b9be28b11356",
+    "service_id": "s-b9be28b11356",
+    "prompts": {
+      "uk": "Які товари реально виходять на ринок США? Визначте власника, докази використання і потребу в місцевому представнику.",
+      "en": "Which goods are entering the US market? Check ownership, evidence of use and need for local counsel.",
+      "ru": "Какие товары выходят на рынок США? Уточните владельца, доказательства использования и участие местного представителя.",
+      "es": "¿Qué productos entrarán en EE. UU.? Compruebe titularidad, pruebas de uso y representación local."
+    },
+    "acceptance_check": null,
+    "group": "trademark",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-b9be28b11356",
+      "en": "en/Ситуації.md#s-b9be28b11356",
+      "ru": "ru/Ситуації.md#s-b9be28b11356",
+      "es": "es/Ситуації.md#s-b9be28b11356"
+    }
+  },
+  {
+    "id": "need-s-cc76761d896c",
+    "service_id": "s-cc76761d896c",
+    "prompts": {
+      "uk": "У яких країнах ЄС плануєте продажі? Зіставте єдину заявку з національними варіантами та ризиками конфлікту.",
+      "en": "Where in the EU will you sell? Compare an EU filing with national options and conflict risks.",
+      "ru": "Где в ЕС планируете продажи? Сравните единую заявку с национальными вариантами и рисками конфликта.",
+      "es": "¿En qué países de la UE venderá? Compare la solicitud de la UE con vías nacionales y riesgos de conflicto."
+    },
+    "acceptance_check": null,
+    "group": "trademark",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-cc76761d896c",
+      "en": "en/Ситуації.md#s-cc76761d896c",
+      "ru": "ru/Ситуації.md#s-cc76761d896c",
+      "es": "es/Ситуації.md#s-cc76761d896c"
+    }
+  },
+  {
+    "id": "need-s-b9a949b61fcd",
+    "service_id": "s-b9a949b61fcd",
+    "prompts": {
+      "uk": "Чи можна вже друкувати упаковку? До тиражу перевірте назву, зображення і схожі позначення для суміжних товарів.",
+      "en": "Ready to print packaging? Check the name, artwork and similar signs for related goods before the print run.",
+      "ru": "Можно печатать упаковку? До тиража проверьте название, графику и похожие обозначения смежных товаров.",
+      "es": "¿Puede imprimir el envase? Revise nombre, diseño y signos similares para productos afines antes de la tirada."
+    },
+    "acceptance_check": {
+      "uk": "Звіт про пошук має дозволити вибрати між поданням, зміною позначення і відкладенням. Якщо обрано подання, зафіксуйте дату, перелік товарів та наступне повідомлення. Отримання свідоцтва перевірте окремо.",
+      "en": "A search report should support a choice to file, amend the sign or wait. If filing, record the date, goods and next notice. Verify receipt of the certificate separately.",
+      "ru": "Отчёт о поиске помогает решить, подавать заявку, менять обозначение или отложить подачу. Запишите дату, товары и следующее уведомление. Отдельно проверьте получение свидетельства.",
+      "es": "El informe permite decidir si solicitar, cambiar el signo o esperar. Si solicita, anote fecha, productos y próxima comunicación. Verifique aparte la recepción del certificado."
+    },
+    "group": "trademark",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-b9a949b61fcd",
+      "en": "en/Ситуації.md#s-b9a949b61fcd",
+      "ru": "ru/Ситуації.md#s-b9a949b61fcd",
+      "es": "es/Ситуації.md#s-b9a949b61fcd"
+    }
+  },
+  {
+    "id": "need-s-beb424d976bd",
+    "service_id": "s-beb424d976bd",
+    "prompts": {
+      "uk": "Чи можна показувати чужу марку в рекламі? Зіставте канали кампанії, територію і строк з отриманими правами.",
+      "en": "Can another brand appear in your ads? Match media, territory and dates with licensed rights.",
+      "ru": "Можно использовать чужой бренд в рекламе? Сравните каналы, территорию и сроки кампании с объёмом прав.",
+      "es": "¿Puede mostrar otra marca en publicidad? Compare canales, territorio y fechas con los derechos concedidos."
+    },
+    "acceptance_check": null,
+    "group": "ip-rights",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-beb424d976bd",
+      "en": "en/Ситуації.md#s-beb424d976bd",
+      "ru": "ru/Ситуації.md#s-beb424d976bd",
+      "es": "es/Ситуації.md#s-beb424d976bd"
+    }
+  },
+  {
+    "id": "need-s-d8cc950a6cec",
+    "service_id": "s-d8cc950a6cec",
+    "prompts": {
+      "uk": "Хто скопіював бренд і де бачать копію покупці? Збережіть адреси та датовані докази до скарги платформі.",
+      "en": "Who copied the brand and where can buyers see it? Preserve links and dated evidence before contacting the platform.",
+      "ru": "Кто скопировал бренд и где покупатели видят копию? Сохраните ссылки и доказательства с датой до жалобы.",
+      "es": "¿Quién copió la marca y dónde lo ve el comprador? Guarde enlaces y pruebas fechadas antes de reclamar."
+    },
+    "acceptance_check": null,
+    "group": "ip-disputes",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-d8cc950a6cec",
+      "en": "en/Ситуації.md#s-d8cc950a6cec",
+      "ru": "ru/Ситуації.md#s-d8cc950a6cec",
+      "es": "es/Ситуації.md#s-d8cc950a6cec"
+    }
+  },
+  {
+    "id": "need-s-5d315bfb761f",
+    "service_id": "s-5d315bfb761f",
+    "prompts": {
+      "uk": "Коли має відбутися перша операція на ринку електроенергії? Перевірте окремо договори, доступи й незавершені реєстрації.",
+      "en": "When is the first electricity trade due? Check contracts, system access and pending registrations separately.",
+      "ru": "Когда планируется первая операция на рынке электроэнергии? Проверьте договоры, доступ и незавершённые регистрации.",
+      "es": "¿Cuándo será la primera operación eléctrica? Compruebe contratos, accesos y registros pendientes."
+    },
+    "acceptance_check": {
+      "uk": "Розділіть консультацію, рішення органу, виконання умов після рішення та готовність до першої операції. Зазначте, до якого етапу замовлено супровід і хто відповідає за наступний.",
+      "en": "Separate advice, the authority’s decision, follow-up conditions and readiness to trade. Agree where the engagement ends and who owns the next step.",
+      "ru": "Разделите консультацию, решение органа, выполнение последующих условий и готовность к первой операции. Установите границу сопровождения и ответственного за следующий шаг.",
+      "es": "Separe asesoría, resolución, actuaciones posteriores y capacidad de operar. Acuerde hasta dónde llega el encargo y quién asume el siguiente paso."
+    },
+    "group": "energy",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-5d315bfb761f",
+      "en": "en/Ситуації.md#s-5d315bfb761f",
+      "ru": "ru/Ситуації.md#s-5d315bfb761f",
+      "es": "es/Ситуації.md#s-5d315bfb761f"
+    }
+  },
+  {
+    "id": "need-s-99d096b19a94",
+    "service_id": "s-99d096b19a94",
+    "prompts": {
+      "uk": "Стартап хоче змінити податковий режим. Чи збігається бажана дата з планом резидентства Дія City? Перевірте обидва рішення.",
+      "en": "The startup wants a tax change. Does the target date fit its Diia City plan? Check the two decisions separately.",
+      "ru": "Стартап меняет налоговый режим. Совпадает ли дата с планом резидентства Дія City? Проверьте оба решения.",
+      "es": "La empresa quiere cambiar de régimen fiscal. ¿Encaja la fecha con la residencia en Diia City? Compruebe ambas decisiones."
+    },
+    "acceptance_check": null,
+    "group": "ongoing",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-99d096b19a94",
+      "en": "en/Ситуації.md#s-99d096b19a94",
+      "ru": "ru/Ситуації.md#s-99d096b19a94",
+      "es": "es/Ситуації.md#s-99d096b19a94"
+    }
+  },
+  {
+    "id": "need-s-3f39d3cadc4d",
+    "service_id": "s-3f39d3cadc4d",
+    "prompts": {
+      "uk": "Де саме зривається виконання договору? Відтворіть останнє замовлення від погодження до приймання й оплати.",
+      "en": "Where does the contract break down? Trace the last order from agreement to acceptance and payment.",
+      "ru": "Где срывается исполнение договора? Проследите заказ от согласования до приёмки и оплаты.",
+      "es": "¿Dónde falla el contrato? Reconstruya el último pedido desde el acuerdo hasta la aceptación y el pago."
+    },
+    "acceptance_check": null,
+    "group": "contracts",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-3f39d3cadc4d",
+      "en": "en/Ситуації.md#s-3f39d3cadc4d",
+      "ru": "ru/Ситуації.md#s-3f39d3cadc4d",
+      "es": "es/Ситуації.md#s-3f39d3cadc4d"
+    }
+  },
+  {
+    "id": "need-s-90274aab8274",
+    "service_id": "s-90274aab8274",
+    "prompts": {
+      "uk": "Коли отримано рішення і що треба зберегти до розгляду? Перевірте строк і докази до обрання способу захисту.",
+      "en": "When did you receive the decision and what must be preserved? Review deadlines and evidence before choosing a remedy.",
+      "ru": "Когда получили решение и что нужно сохранить? Проверьте сроки и доказательства до выбора способа защиты.",
+      "es": "¿Cuándo recibió la resolución y qué debe conservar? Revise plazos y pruebas antes de elegir la vía."
+    },
+    "acceptance_check": null,
+    "group": "disputes",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-90274aab8274",
+      "en": "en/Ситуації.md#s-90274aab8274",
+      "ru": "ru/Ситуації.md#s-90274aab8274",
+      "es": "es/Ситуації.md#s-90274aab8274"
+    }
+  },
+  {
+    "id": "need-s-5bb303e245ad",
+    "service_id": "s-5bb303e245ad",
+    "prompts": {
+      "uk": "Чи можна передати майно без приїзду власника? Зіставте повноваження представника, документи на об’єкт і розрахунки.",
+      "en": "Can the owner transfer property remotely? Check powers, title documents and payment arrangements.",
+      "ru": "Можно передать имущество без приезда владельца? Сверьте полномочия, документы на объект и расчёты.",
+      "es": "¿Puede transmitir el inmueble sin viajar? Revise poderes, títulos y pagos."
+    },
+    "acceptance_check": null,
+    "group": "property",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-5bb303e245ad",
+      "en": "en/Ситуації.md#s-5bb303e245ad",
+      "ru": "ru/Ситуації.md#s-5bb303e245ad",
+      "es": "es/Ситуації.md#s-5bb303e245ad"
+    }
+  },
+  {
+    "id": "need-s-e07587b1b7aa",
+    "service_id": "s-e07587b1b7aa",
+    "prompts": {
+      "uk": "Яке майно й майбутні витрати хочете узгодити? Розділіть набуті активи, плани та чинні борги.",
+      "en": "Which assets and future expenses matter? Separate existing property, plans and current debts.",
+      "ru": "Какое имущество и будущие расходы хотите согласовать? Разделите активы, планы и долги.",
+      "es": "¿Qué bienes y gastos futuros quieren acordar? Separe patrimonio actual, planes y deudas."
+    },
+    "acceptance_check": null,
+    "group": "family",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-e07587b1b7aa",
+      "en": "en/Ситуації.md#s-e07587b1b7aa",
+      "ru": "ru/Ситуації.md#s-e07587b1b7aa",
+      "es": "es/Ситуації.md#s-e07587b1b7aa"
+    }
+  },
+  {
+    "id": "need-s-2f2c4364160c",
+    "service_id": "s-2f2c4364160c",
+    "prompts": {
+      "uk": "Що саме запитав орган і коли отримано лист? Збережіть доказ вручення й перевірте межі відповіді.",
+      "en": "What did the authority request and when did it arrive? Preserve proof of receipt and check the scope of the response.",
+      "ru": "Что запросил орган и когда пришло письмо? Сохраните подтверждение вручения и проверьте объём ответа.",
+      "es": "¿Qué pidió la autoridad y cuándo llegó la carta? Conserve la prueba de recepción y delimite la respuesta."
+    },
+    "acceptance_check": null,
+    "group": "regulatory",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-2f2c4364160c",
+      "en": "en/Ситуації.md#s-2f2c4364160c",
+      "ru": "ru/Ситуації.md#s-2f2c4364160c",
+      "es": "es/Ситуації.md#s-2f2c4364160c"
+    }
+  },
+  {
+    "id": "need-s-e683c611d120",
+    "service_id": "s-e683c611d120",
+    "prompts": {
+      "uk": "Хто бачить дані від першої форми до видалення? Складіть карту доступу до зміни політики.",
+      "en": "Who sees the data from collection to deletion? Map access before rewriting the policy.",
+      "ru": "Кто видит данные от сбора до удаления? Опишите доступ до изменения политики.",
+      "es": "¿Quién ve los datos desde la recogida hasta el borrado? Trace el acceso antes de revisar la política."
+    },
+    "acceptance_check": null,
+    "group": "privacy",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-e683c611d120",
+      "en": "en/Ситуації.md#s-e683c611d120",
+      "ru": "ru/Ситуації.md#s-e683c611d120",
+      "es": "es/Ситуації.md#s-e683c611d120"
+    }
+  },
+  {
+    "id": "need-s-1be5634d3c20",
+    "service_id": "s-1be5634d3c20",
+    "prompts": {
+      "uk": "Яке рішення треба ухвалити після розмови? Підготуйте хронологію, критичну дату й одне головне запитання.",
+      "en": "What decision will you make after the call? Prepare a timeline, a deadline and one key question.",
+      "ru": "Какое решение нужно принять после разговора? Подготовьте хронологию, срок и главный вопрос.",
+      "es": "¿Qué decidirá después de la consulta? Prepare cronología, fecha límite y pregunta principal."
+    },
+    "acceptance_check": null,
+    "group": "consultation",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-1be5634d3c20",
+      "en": "en/Ситуації.md#s-1be5634d3c20",
+      "ru": "ru/Ситуації.md#s-1be5634d3c20",
+      "es": "es/Ситуації.md#s-1be5634d3c20"
+    }
+  },
+  {
+    "id": "need-s-6cb183253003",
+    "service_id": "s-6cb183253003",
+    "prompts": {
+      "uk": "Коли треба підписати перший контракт як ФОП? Зіставте вид діяльності, оплату й готовність до обліку.",
+      "en": "When must you sign your first contract as a sole trader? Check activities, payments and accounting readiness.",
+      "ru": "Когда надо подписать первый договор как ФЛП? Сверьте деятельность, платежи и готовность к учёту.",
+      "es": "¿Cuándo debe firmar su primer contrato como autónomo? Revise actividades, pagos y preparación contable."
+    },
+    "acceptance_check": null,
+    "group": "sole-trader",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-6cb183253003",
+      "en": "en/Ситуації.md#s-6cb183253003",
+      "ru": "ru/Ситуації.md#s-6cb183253003",
+      "es": "es/Ситуації.md#s-6cb183253003"
+    }
+  },
+  {
+    "id": "need-s-6dd4d2c9fa6a",
+    "service_id": "s-6dd4d2c9fa6a",
+    "prompts": {
+      "uk": "Яке ручне перенесення даних спричиняє помилки? Простежте одну операцію і визначте, хто звіряє винятки.",
+      "en": "Which manual entry causes errors? Trace one transaction and identify who checks exceptions.",
+      "ru": "Какой ручной ввод вызывает ошибки? Проследите одну операцию и определите, кто проверяет исключения.",
+      "es": "¿Qué transcripción manual provoca errores? Siga una operación e identifique quién revisa las excepciones."
+    },
+    "acceptance_check": null,
+    "group": "accounting-automation",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-6dd4d2c9fa6a",
+      "en": "en/Ситуації.md#s-6dd4d2c9fa6a",
+      "ru": "ru/Ситуації.md#s-6dd4d2c9fa6a",
+      "es": "es/Ситуації.md#s-6dd4d2c9fa6a"
+    }
+  },
+  {
+    "id": "need-s-5e4350e5a568",
+    "service_id": "s-5e4350e5a568",
+    "prompts": {
+      "uk": "Що саме створено, ким і яку версію слід зафіксувати? Зіставте файл твору, авторство і повноваження заявника. Домовтеся, як перевірите отримання свідоцтва.",
+      "en": "What was created, by whom and which version should be recorded? Check the work, authorship and applicant authority. Agree how receipt of the certificate will be verified.",
+      "ru": "Что создано, кем и какую версию фиксировать? Сверьте произведение, авторство и полномочия заявителя. Согласуйте проверку получения свидетельства.",
+      "es": "¿Qué se creó, quién lo hizo y qué versión debe constar? Coteje obra, autoría y facultades del solicitante. Acuerde cómo comprobar la recepción del certificado."
+    },
+    "acceptance_check": {
+      "uk": "Для електронного звернення перевірте готовність підписанта. Пароль і особистий ключ залишаються у власника. Збережіть підтвердження подання окремо від рішення.",
+      "en": "For an electronic filing, confirm the signer is ready. Passwords and private keys stay with their owner. Keep the filing receipt separate from the decision.",
+      "ru": "Для электронной подачи проверьте готовность подписанта. Пароль и личный ключ остаются у владельца. Храните подтверждение подачи отдельно от решения.",
+      "es": "Compruebe que el firmante esté listo. Contraseña y clave privada quedan con su titular. Guarde por separado el justificante y la resolución."
+    },
+    "group": "ip-rights",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-5e4350e5a568",
+      "en": "en/Ситуації.md#s-5e4350e5a568",
+      "ru": "ru/Ситуації.md#s-5e4350e5a568",
+      "es": "es/Ситуації.md#s-5e4350e5a568"
+    }
+  },
+  {
+    "id": "need-s-72ae08296b0a",
+    "service_id": "s-72ae08296b0a",
+    "prompts": {
+      "uk": "Куди надходитиме вироблена електроенергія? Зіставте схему власного споживання та продажу, об’єкти й точки обліку до вибору процедури.",
+      "en": "Where will generated electricity go? Compare self-consumption and sales, facilities and metering points before choosing a procedure.",
+      "ru": "Куда поступит выработанная электроэнергия? Сопоставьте собственное потребление и продажу, объекты и точки учёта до выбора процедуры.",
+      "es": "¿Adónde irá la energía generada? Compare autoconsumo y venta, instalaciones y puntos de medida antes de elegir la vía."
+    },
+    "acceptance_check": {
+      "uk": "Розділіть консультацію, рішення органу, виконання умов після рішення та готовність до першої операції. Зазначте, до якого етапу замовлено супровід і хто відповідає за наступний.",
+      "en": "Separate advice, the authority’s decision, follow-up conditions and readiness to trade. Agree where the engagement ends and who owns the next step.",
+      "ru": "Разделите консультацию, решение органа, выполнение последующих условий и готовность к первой операции. Установите границу сопровождения и ответственного за следующий шаг.",
+      "es": "Separe asesoría, resolución, actuaciones posteriores y capacidad de operar. Acuerde hasta dónde llega el encargo y quién asume el siguiente paso."
+    },
+    "group": "energy",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-72ae08296b0a",
+      "en": "en/Ситуації.md#s-72ae08296b0a",
+      "ru": "ru/Ситуації.md#s-72ae08296b0a",
+      "es": "es/Ситуації.md#s-72ae08296b0a"
+    }
+  },
+  {
+    "id": "need-s-9daf3f7b5586",
+    "service_id": "s-9daf3f7b5586",
+    "prompts": {
+      "uk": "Що саме хочете отримати після угоди? Перед авансом перевірте обтяження, чинні зобов’язання і можливість продовжувати потрібну діяльність.",
+      "en": "What should the deal deliver? Before a deposit, check encumbrances, ongoing obligations and whether the intended activity can continue.",
+      "ru": "Что хотите получить после сделки? До аванса проверьте обременения, обязательства и возможность продолжить нужную деятельность.",
+      "es": "¿Qué debe aportar la operación? Antes de anticipar dinero, revise cargas, obligaciones y continuidad de la actividad prevista."
+    },
+    "acceptance_check": null,
+    "group": "company-transfer",
+    "scope_note": {
+      "uk": "Які дії справді потрібні? Якщо мети вже досягнуто або достатньо перевірки наявного документа, погодьте менший обсяг. Перед додатковими роботами уточніть їхню мету, ціну і строк.",
+      "en": "Which steps are essential? If the goal is already met or a document review suffices, narrow the scope. Confirm purpose, cost and timing before adding work.",
+      "ru": "Какие действия действительно нужны? Если цель достигнута или достаточно проверки документа, сократите объём. До дополнительных работ согласуйте цель, цену и срок.",
+      "es": "¿Qué pasos son indispensables? Si el objetivo ya se ha cumplido o basta revisar un documento, reduzca el encargo. Aclare finalidad, coste y plazo de cualquier ampliación."
+    },
+    "pages": {
+      "uk": "Ситуації.md#s-9daf3f7b5586",
+      "en": "en/Ситуації.md#s-9daf3f7b5586",
+      "ru": "ru/Ситуації.md#s-9daf3f7b5586",
+      "es": "es/Ситуації.md#s-9daf3f7b5586"
+    }
+  }
+]

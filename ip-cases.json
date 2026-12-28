@@ -1,0 +1,504 @@
+{
+  "attribution": {
+    "uk": "За поясненням компанії, фахівець працював із подібними ситуаціями до приєднання до ПравДоп. Десять наведених нижче реконструкцій відтворюють логіку роботи за публікаціями й дописами. Обставини узагальнено, частину деталей змодельовано. Варіанти дій та очікувані документи не засвідчують виконання цих доручень компанією. Їх не включено до підрахунку публікацій про досвід.",
+    "en": "According to the firm, a legal professional handled similar issues before joining Pravdop. The ten reconstructions below draw on articles and social posts. Circumstances are generalised and some details are illustrative. Proposed actions and deliverables do not establish that Pravdop carried out these engagements. These scenarios are excluded from the publication count.",
+    "ru": "По информации компании, специалист работал с подобными ситуациями до прихода в ПравДоп. Десять реконструкций основаны на статьях и публикациях в соцсетях. Обстоятельства обобщены, часть деталей смоделирована. Предлагаемые действия и документы не подтверждают выполнение этих поручений компанией. Реконструкции не включены в число публикаций об опыте.",
+    "es": "Según el despacho, un profesional trabajó en asuntos similares antes de incorporarse a Pravdop. Las diez reconstrucciones se basan en artículos y publicaciones en redes. Se han generalizado las circunstancias y algunos detalles son ilustrativos. Las actuaciones y entregables propuestos no acreditan encargos ejecutados por el despacho. Estas reconstrucciones no se suman al recuento de publicaciones."
+  },
+  "published_article_ids": [
+    "case-d49b1542445c",
+    "case-f7fe76aac0aa",
+    "case-p255",
+    "case-cddfc57a82ff",
+    "case-0597aa5f778b",
+    "case-741641949c1e",
+    "case-227b3a91a150",
+    "case-13e179cc93ea",
+    "case-f1497beef7b4"
+  ],
+  "scenarios": [
+    {
+      "id": "ip-invest",
+      "evidence_type": "editorial_reconstruction",
+      "experience_context": "prior_professional_practice_reported_by_firm",
+      "is_firm_matter": false,
+      "reported_result": null,
+      "include_in_firm_case_count": false,
+      "related_publication_id": "case-13e179cc93ea",
+      "service_ids": [
+        "s-3201ceb8c31f",
+        "s-33570e3fde92",
+        "s-81340b1b716a",
+        "s-9daf3f7b5586"
+      ],
+      "sources": [
+        "https://pravdop.com/ua/publications/kommentarii-zakonodatelstva/kak-zapatentovat-ideyu-chto-mozhno-zashitit-i-kak-12-2026-172/",
+        "https://pravdop.com/ua/publications/kommentarii-zakonodatelstva/dogovor-avtorskogo-zakaza-na-razrabotku-programmnogo-obespecheniya-prava-na-kod-12-2026-172/",
+        "https://www.instagram.com/p/DhN4qXIjkV8/"
+      ],
+      "title": {
+        "uk": "Інвестор просить доступ до розробки",
+        "en": "An investor requests access to the product files",
+        "ru": "Инвестор запрашивает доступ к разработке",
+        "es": "Un inversor solicita acceso al desarrollo"
+      },
+      "request": {
+        "uk": "Засновник хоче негайно відкрити інвестору папку з кодом і кресленнями. Частину робіт оплатив особисто, решту замовила компанія.",
+        "en": "A founder wants to share code and drawings immediately. The founder paid personally for part of the work, while the company commissioned the rest.",
+        "ru": "Основатель хочет немедленно открыть инвестору код и чертежи. Часть работ он оплатил лично, остальные заказала компания.",
+        "es": "El fundador quiere compartir código y planos de inmediato. Pagó parte del trabajo personalmente y la empresa encargó el resto."
+      },
+      "underlying_objective": {
+        "uk": "Підтвердити, чим володіє компанія, і провести перевірку без передчасного розкриття чутливих матеріалів.",
+        "en": "Show what the company owns while keeping sensitive materials out of premature disclosure.",
+        "ru": "Подтвердить активы компании и провести проверку без преждевременного раскрытия чувствительных материалов.",
+        "es": "Acreditar los activos de la empresa sin revelar información sensible antes de tiempo."
+      },
+      "decision_path": {
+        "uk": "Для кожного компонента зіставити автора, замовника, договір, акт та чинного правовласника. Якщо права лишилися в засновника, погодити оформлення переходу. Окремо визначити, що дозволено розкрити, кому й коли.",
+        "en": "Trace each component from creator and commissioning party through the agreement and acceptance record to the current holder. Address rights still held by the founder. Establish what may be disclosed, to whom and when.",
+        "ru": "Для каждого компонента сопоставить автора, заказчика, договор, акт и правообладателя. Отдельно урегулировать права основателя и определить, кому, что и когда можно раскрывать.",
+        "es": "Identificar por componente al autor, al cliente del encargo, el contrato, la aceptación y el titular actual. Resolver los derechos que conserva el fundador y delimitar qué puede revelarse, a quién y cuándo."
+      },
+      "possible_deliverable": {
+        "uk": "Реєстр активів із доказами, перелік прогалин і план поетапного доступу. Фінансування потребує окремого рішення інвестора.",
+        "en": "An asset register with evidence, a gap list and staged access plan. Funding remains the investor’s decision.",
+        "ru": "Реестр активов с доказательствами, список пробелов и план доступа. Решение о финансировании принимает инвестор.",
+        "es": "Inventario con pruebas, carencias y plan de acceso por fases. El inversor decide si financia."
+      }
+    },
+    {
+      "id": "ip-export",
+      "evidence_type": "editorial_reconstruction",
+      "experience_context": "prior_professional_practice_reported_by_firm",
+      "is_firm_matter": false,
+      "reported_result": null,
+      "include_in_firm_case_count": false,
+      "related_publication_id": "case-741641949c1e",
+      "service_ids": [
+        "s-51e751a62dfc",
+        "s-cc76761d896c",
+        "s-b9a949b61fcd",
+        "s-beb424d976bd"
+      ],
+      "sources": [
+        "https://www.instagram.com/p/DhLdmGmFC1W/",
+        "https://pravdop.com/ua/publications/kommentarii-zakonodatelstva/zayavka-na-registraciyu-torgovoy-marki-kak-zapolnit-blank-s-primerom-12-2026-172/"
+      ],
+      "title": {
+        "uk": "Хто володітиме маркою на новому ринку?",
+        "en": "Who will control the brand in a new market?",
+        "ru": "Кому будет принадлежать марка на новом рынке?",
+        "es": "¿Quién controlará la marca en el nuevo mercado?"
+      },
+      "request": {
+        "uk": "Дистриб’ютор пропонує сам подати заявку в країні збуту. Назву вже надрукували на пробній партії.",
+        "en": "A distributor offers to file locally. The name is already on the pilot batch.",
+        "ru": "Дистрибьютор предлагает сам подать местную заявку. Название уже напечатано на пробной партии.",
+        "es": "El distribuidor se ofrece a presentar la solicitud local. El nombre ya figura en el lote piloto."
+      },
+      "underlying_objective": {
+        "uk": "Зберегти бренд і можливість змінити партнера без втрати ринку.",
+        "en": "Keep the brand and the option of changing distributors without losing the market.",
+        "ru": "Сохранить бренд и возможность сменить партнёра без потери рынка.",
+        "es": "Conservar la marca y poder cambiar de distribuidor sin perder el mercado."
+      },
+      "decision_path": {
+        "uk": "Уточнити країни першого продажу, власника, написання і перелік товарів. Порівняти національну, регіональну й міжнародну процедури. Перевірити схожі позначення та умови використання назви після припинення договору.",
+        "en": "Identify first markets, owner, spelling and goods. Compare national, regional and international routes. Check similar signs and what happens to brand use when distribution ends.",
+        "ru": "Уточнить рынки, владельца, написание и товары. Сравнить национальную, региональную и международную процедуры. Проверить сходные знаки и использование названия после расторжения договора.",
+        "es": "Precisar mercados, titular, grafía y productos. Comparar vías nacionales, regionales e internacionales. Revisar signos similares y el uso del nombre al terminar la distribución."
+      },
+      "possible_deliverable": {
+        "uk": "План подання за країнами й умови договору про контроль марки. Реєстрацію підтверджує окремий документ для відповідного ринку.",
+        "en": "A filing plan by market and contractual terms for brand control. Registration requires separate evidence for each territory covered.",
+        "ru": "План подачи по рынкам и договорные условия контроля марки. Регистрацию подтверждают отдельно с учётом территории.",
+        "es": "Plan de solicitudes por mercado y cláusulas de control. La inscripción requiere una prueba específica para el territorio cubierto."
+      }
+    },
+    {
+      "id": "ip-pack",
+      "evidence_type": "editorial_reconstruction",
+      "experience_context": "prior_professional_practice_reported_by_firm",
+      "is_firm_matter": false,
+      "reported_result": null,
+      "include_in_firm_case_count": false,
+      "related_publication_id": "case-f1497beef7b4",
+      "service_ids": [
+        "s-b9a949b61fcd",
+        "s-ea8bd63a6c8a",
+        "s-fa5a9db17cc3"
+      ],
+      "sources": [
+        "https://www.instagram.com/p/DhddVewlPbh/",
+        "https://pravdop.com/ua/publications/kommentarii-zakonodatelstva/vidi-torgovih-marok-i-chto-nelzya-zaregistrirovat-12-2026-172/",
+        "https://pravdop.com/ua/publications/kommentarii-zakonodatelstva/znaki-tm-r-i-c-chto-oznachayut-i-kogda-stavit-12-2026-172/"
+      ],
+      "title": {
+        "uk": "Упаковка готова до друку, але схожа на конкурентну",
+        "en": "Packaging looks too close to a competitor’s before printing",
+        "ru": "Упаковка готова к печати, но похожа на чужую",
+        "es": "Un envase similar al de la competencia antes de imprimir"
+      },
+      "request": {
+        "uk": "Виробник просить зареєструвати назву. На полиці вже є інший товар із подібною формою тари й композицією етикетки.",
+        "en": "A manufacturer wants to register a name. A product on the shelf already has a similar container and label layout.",
+        "ru": "Производитель просит зарегистрировать название. На полке есть товар с похожей тарой и композицией этикетки.",
+        "es": "El fabricante pide registrar el nombre. Otro producto ya tiene un recipiente y una composición de etiqueta parecidos."
+      },
+      "underlying_objective": {
+        "uk": "Не витратити бюджет на тираж, який доведеться змінювати.",
+        "en": "Avoid spending the print budget on packaging that may need to be replaced.",
+        "ru": "Не потратить бюджет на тираж, который придётся менять.",
+        "es": "Evitar pagar una tirada que después haya que sustituir."
+      },
+      "decision_path": {
+        "uk": "Порівняти окремо слова, графіку, форму та загальне враження. Звірити реєстри й доступні зразки, перевірити умови роботи з дизайнером. До друку обрати між правкою макета, додатковим пошуком і запуском із відомими ризиками.",
+        "en": "Compare wording, artwork, shape and overall impression. Check registers, samples and the designer’s terms. Decide whether to revise the artwork, extend the search or proceed with documented risks.",
+        "ru": "Сравнить слова, графику, форму и общее впечатление. Проверить реестры, образцы и договор дизайнера. До печати выбрать правки, дополнительный поиск или запуск с учётом выявленных рисков.",
+        "es": "Comparar texto, gráficos, forma e impresión general. Revisar registros, muestras y contrato de diseño. Decidir si se modifica el diseño, se amplía la búsqueda o se imprime conociendo los riesgos."
+      },
+      "possible_deliverable": {
+        "uk": "Порівняння ризиків для кожного елемента та завдання дизайнеру. Остаточне рішення про тираж приймає виробник.",
+        "en": "An element-by-element risk comparison and a design brief. The manufacturer decides whether to print.",
+        "ru": "Сопоставление рисков по элементам и задание дизайнеру. Решение о тираже остаётся за производителем.",
+        "es": "Comparativa de riesgos por elemento e instrucciones de diseño. El fabricante decide sobre la tirada."
+      }
+    },
+    {
+      "id": "ip-software",
+      "evidence_type": "editorial_reconstruction",
+      "experience_context": "prior_professional_practice_reported_by_firm",
+      "is_firm_matter": false,
+      "reported_result": null,
+      "include_in_firm_case_count": false,
+      "related_publication_id": "case-cddfc57a82ff",
+      "service_ids": [
+        "s-3201ceb8c31f",
+        "s-fb0bedaa35d8",
+        "s-beb424d976bd"
+      ],
+      "sources": [
+        "https://pravdop.com/ua/publications/kommentarii-zakonodatelstva/dogovor-avtorskogo-zakaza-na-razrabotku-programmnogo-obespecheniya-prava-na-kod-12-2026-172/",
+        "https://pravdop.com/ua/publications/kommentarii-zakonodatelstva/kak-zapatentovat-ideyu-chto-mozhno-zashitit-i-kak-12-2026-172/"
+      ],
+      "title": {
+        "uk": "Код отримали, а чи можна передати продукт покупцю?",
+        "en": "The code was delivered. Can the product be sold?",
+        "ru": "Код получен. Можно ли передать продукт покупателю?",
+        "es": "Se entregó el código. ¿Puede venderse el producto?"
+      },
+      "request": {
+        "uk": "Компанія продає продукт, який писали штатні розробники й підрядники. Договір згадує доступ до репозиторію, але мовчить про модулі попередніх версій.",
+        "en": "A company plans to sell software built by employees and contractors. The contract mentions repository access but omits modules from earlier versions.",
+        "ru": "Компания продаёт продукт сотрудников и подрядчиков. В договоре указан доступ к репозиторию, но не модули прошлых версий.",
+        "es": "Se vende un producto desarrollado por empleados y contratistas. El contrato menciona el repositorio, pero omite módulos de versiones anteriores."
+      },
+      "underlying_objective": {
+        "uk": "Зрозуміти, що можна передати покупцеві, а на що залишиться лише дозвіл використання.",
+        "en": "Identify what can be transferred to the buyer and what can only be licensed.",
+        "ru": "Определить, что можно передать покупателю, а что доступно лишь по лицензии.",
+        "es": "Distinguir lo transmisible de los componentes sujetos a licencia."
+      },
+      "decision_path": {
+        "uk": "Зіставити історію версій із технічними завданнями та актами. Виділити сторонні бібліотеки й раніше створені компоненти. Перевірити право переробляти та поширювати кожну частину. Прогалини винести на переговори до підписання.",
+        "en": "Match releases with specifications and acceptance records. Separate third-party libraries and pre-existing components. Check modification and distribution rights. Negotiate missing terms before signing.",
+        "ru": "Сопоставить версии с заданиями и актами. Выделить сторонние библиотеки и старые компоненты. Проверить права доработки и распространения. Обсудить пробелы до подписания.",
+        "es": "Cotejar versiones, especificaciones y actas. Separar bibliotecas externas y módulos anteriores. Revisar modificación y distribución. Negociar las condiciones pendientes antes de firmar."
+      },
+      "possible_deliverable": {
+        "uk": "Додаток із переліком компонентів, прав та винятків. Підписані документи й фактичний доступ до коду перевіряють окремо.",
+        "en": "A schedule of components, rights and exclusions. Check signed transfers and practical access separately.",
+        "ru": "Приложение с компонентами, правами и исключениями. Документы о передаче и доступ к коду проверяют отдельно.",
+        "es": "Anexo de componentes, derechos y exclusiones. Verificar por separado las cesiones firmadas y el acceso al código."
+      }
+    },
+    {
+      "id": "ip-patent",
+      "evidence_type": "editorial_reconstruction",
+      "experience_context": "prior_professional_practice_reported_by_firm",
+      "is_firm_matter": false,
+      "reported_result": null,
+      "include_in_firm_case_count": false,
+      "related_publication_id": null,
+      "service_ids": [
+        "s-118169067729",
+        "s-65aa9f81cedb",
+        "s-ea8bd63a6c8a"
+      ],
+      "sources": [
+        "https://pravdop.com/ua/publications/kommentarii-zakonodatelstva/kak-zapatentovat-ideyu-chto-mozhno-zashitit-i-kak-12-2026-172/"
+      ],
+      "title": {
+        "uk": "До демонстрації лишився тиждень. Що саме можна захистити?",
+        "en": "One week before a demo. What needs protection?",
+        "ru": "До демонстрации неделя. Что именно защищать?",
+        "es": "Falta una semana para la demostración. ¿Qué proteger?"
+      },
+      "request": {
+        "uk": "Розробник просить запатентувати ідею пристрою, а в презентації вже показані його зовнішність і принцип роботи.",
+        "en": "An inventor asks to patent a device idea. The presentation already shows its appearance and operating principle.",
+        "ru": "Разработчик просит запатентовать идею устройства. В презентации видны внешний вид и принцип работы.",
+        "es": "El creador quiere patentar la idea de un dispositivo. La presentación muestra su aspecto y funcionamiento."
+      },
+      "underlying_objective": {
+        "uk": "Показати цінність розробки без зайвого розкриття до вибору способу охорони.",
+        "en": "Demonstrate value without unnecessary disclosure before selecting a protection strategy.",
+        "ru": "Показать ценность разработки без лишнего раскрытия до выбора способа охраны.",
+        "es": "Mostrar el valor sin divulgaciones innecesarias antes de decidir la protección."
+      },
+      "decision_path": {
+        "uk": "Відокремити технічне рішення від дизайну, назви та документації. З’ясувати, що вже бачили сторонні особи. Окремо сформулювати питання щодо новизни власної розробки і ризику зачепити чужі права на ринку збуту.",
+        "en": "Separate function, appearance, name and documentation. Establish prior disclosures. Assess novelty and the risk of interfering with third-party rights in the target market as distinct questions.",
+        "ru": "Разделить техническое решение, дизайн, название и документацию. Уточнить прежние раскрытия. Отдельно поставить вопросы о новизне и риске нарушения чужих прав на рынке сбыта.",
+        "es": "Distinguir función, aspecto, nombre y documentación. Identificar divulgaciones previas. Separar el análisis de novedad del riesgo de infringir derechos ajenos en el mercado elegido."
+      },
+      "possible_deliverable": {
+        "uk": "Карта об’єктів, питання для патентного пошуку й обсяг безпечної демонстрації. Видача патенту не встановлена.",
+        "en": "An asset map, search questions and a proposed scope for the demonstration. No patent grant is reported.",
+        "ru": "Карта объектов, вопросы для поиска и границы демонстрации. Выдача патента не подтверждена.",
+        "es": "Mapa de activos, preguntas para la búsqueda y límites de la demostración. No consta concesión de patente."
+      }
+    },
+    {
+      "id": "ip-market",
+      "evidence_type": "editorial_reconstruction",
+      "experience_context": "prior_professional_practice_reported_by_firm",
+      "is_firm_matter": false,
+      "reported_result": null,
+      "include_in_firm_case_count": false,
+      "related_publication_id": "case-0597aa5f778b",
+      "service_ids": [
+        "s-51e751a62dfc",
+        "s-fa5a9db17cc3",
+        "s-d8cc950a6cec"
+      ],
+      "sources": [
+        "https://pravdop.com/ua/publications/kommentarii-zakonodatelstva/kak-zaregistrirovat-brend-na-amazon-v-brand-registry-12-2026-172/",
+        "https://pravdop.com/ua/publications/kommentarii-zakonodatelstva/zayavka-na-registraciyu-torgovoy-marki-kak-zapolnit-blank-s-primerom-12-2026-172/"
+      ],
+      "title": {
+        "uk": "Марка належить засновнику, а продає компанія",
+        "en": "The founder owns the brand, the company sells",
+        "ru": "Марка принадлежит основателю, продаёт компания",
+        "es": "La marca es del fundador y vende la empresa"
+      },
+      "request": {
+        "uk": "Команда готує заявку в Amazon Brand Registry. У реєстрі зазначено засновника, кабінет веде компанія, а на коробці надруковано скорочене позначення.",
+        "en": "A team is preparing an Amazon Brand Registry application. The founder is the registered holder, the company runs the account and the box shows a shortened name.",
+        "ru": "Команда готовит заявку в Amazon Brand Registry. В реестре указан основатель, кабинетом управляет компания, на коробке сокращённое обозначение.",
+        "es": "El equipo prepara la solicitud para Amazon Brand Registry. El titular es el fundador, la cuenta es de la empresa y en la caja figura un nombre abreviado."
+      },
+      "underlying_objective": {
+        "uk": "Забезпечити контроль над сторінкою бренду після зміни продавця чи адміністратора.",
+        "en": "Retain control of the brand page if the seller or administrator changes.",
+        "ru": "Сохранить контроль над страницей бренда при смене продавца или администратора.",
+        "es": "Conservar el control de la página si cambia el vendedor o el administrador."
+      },
+      "decision_path": {
+        "uk": "Звірити заявника, реєстраційний запис, фото реального товару, назву на упаковці та контакт для перевірки. Визначити, хто надає іншим учасникам доступ. Якщо позначення відрізняються, оцінити потребу в зміні маркування або реєстраційній дії.",
+        "en": "Compare applicant, registry entry, product photos, packaging and verification contact. Decide who grants access. For inconsistent branding, consider relabelling or a separate filing.",
+        "ru": "Сопоставить заявителя, запись реестра, фото товара, упаковку и контакт для проверки. Определить, кто выдаёт доступ. При различиях оценить изменение маркировки или отдельную подачу.",
+        "es": "Cotejar solicitante, asiento, fotos del producto, envase y contacto de verificación. Definir quién concede acceso y si se modifica el etiquetado o se presenta otra solicitud."
+      },
+      "possible_deliverable": {
+        "uk": "Перелік виправлень і підтверджень для заявки. Допуск до програми вирішує платформа.",
+        "en": "A list of corrections and supporting evidence. The platform decides admission.",
+        "ru": "Список исправлений и подтверждений. Допуск к программе решает платформа.",
+        "es": "Lista de correcciones y justificantes. La plataforma decide la admisión."
+      }
+    },
+    {
+      "id": "ip-copy",
+      "evidence_type": "editorial_reconstruction",
+      "experience_context": "prior_professional_practice_reported_by_firm",
+      "is_firm_matter": false,
+      "reported_result": null,
+      "include_in_firm_case_count": false,
+      "related_publication_id": "case-227b3a91a150",
+      "service_ids": [
+        "s-8f3aa9d9c19e",
+        "s-d8cc950a6cec",
+        "s-fb0bedaa35d8"
+      ],
+      "sources": [
+        "https://pravdop.com/ua/publications/kommentarii-zakonodatelstva/zashita-avtorskih-prav-v-internete-chto-delat-esli-vash-kontent-skopirovali-12-2026-172/",
+        "https://pravdop.com/ua/publications/kommentarii-zakonodatelstva/zhaloba-dmca-kak-ubrat-skopirovanniy-kontent-iz-google-youtube-i-s-saytov-12-2026-172/"
+      ],
+      "title": {
+        "uk": "Копію забрали з пошуку, але продажі на сайті тривають",
+        "en": "A search result disappears but the site still sells",
+        "ru": "Копию убрали из поиска, но сайт продолжает продавать",
+        "es": "El resultado desaparece del buscador pero la web sigue vendiendo"
+      },
+      "request": {
+        "uk": "Чужий магазин відтворив фотографії та описи. Власник бренду просить прибрати його з пошуку. Одне фото створив підрядник, інше придбали у фотобанку.",
+        "en": "A seller copied photographs and descriptions. The brand owner asks for delisting. One picture was commissioned, another came from a stock library.",
+        "ru": "Магазин скопировал фото и описания. Владелец просит убрать сайт из поиска. Один снимок сделал подрядчик, другой взяли из фотобанка.",
+        "es": "Otra tienda copió fotos y textos. El titular pide retirar el resultado del buscador. Una foto es de un contratista y otra de un banco de imágenes."
+      },
+      "underlying_objective": {
+        "uk": "Зупинити використання конкретних матеріалів і зберегти докази для наступних дій.",
+        "en": "Stop use of specific materials and preserve evidence for further action.",
+        "ru": "Прекратить использование конкретных материалов и сохранить доказательства.",
+        "es": "Detener el uso de materiales concretos y conservar pruebas."
+      },
+      "decision_path": {
+        "uk": "Зафіксувати адреси й дати до звернення. Для кожного зображення з’ясувати походження та обсяг дозволу. Розділити звернення до сайту, платформи й пошуковика. Для спірної фотографії спочатку підтвердити право вимагати видалення.",
+        "en": "Capture URLs and dates first. Check provenance and licensing image by image. Separate requests to the site, platform and search engine. Confirm standing before challenging use of the disputed photograph.",
+        "ru": "Зафиксировать адреса и даты. Отдельно проверить происхождение и лицензии изображений. Разделить обращения к сайту, платформе и поисковику. По спорному фото подтвердить право требовать удаления.",
+        "es": "Conservar URL y fechas. Revisar origen y licencia de cada imagen. Separar solicitudes al sitio, la plataforma y el buscador. Acreditar la legitimación antes de reclamar la foto dudosa."
+      },
+      "possible_deliverable": {
+        "uk": "Реєстр доказів і звернень. Успіх перевіряють окремо за доступністю сторінки, копії файлу та результату пошуку.",
+        "en": "An evidence and notice log. Check the page, the file itself and search results separately.",
+        "ru": "Реестр доказательств и обращений. Доступность страницы, самого файла и поискового результата проверяют отдельно.",
+        "es": "Registro de pruebas y avisos. Comprobar por separado la página, el archivo y el resultado en el buscador."
+      }
+    },
+    {
+      "id": "ip-release",
+      "evidence_type": "editorial_reconstruction",
+      "experience_context": "prior_professional_practice_reported_by_firm",
+      "is_firm_matter": false,
+      "reported_result": null,
+      "include_in_firm_case_count": false,
+      "related_publication_id": "case-p255",
+      "service_ids": [
+        "s-5e4350e5a568",
+        "s-beb424d976bd",
+        "s-8f3aa9d9c19e"
+      ],
+      "sources": [
+        "https://pravdop.com/ua/publications/kommentarii-zakonodatelstva/avtorskoe-pravo-na-muziku-i-pesnyu-kak-zaregistrirovat-i-zashitit-12-2026-172/",
+        "https://pravdop.com/ua/publications/kommentarii-zakonodatelstva/znaki-tm-r-i-c-chto-oznachayut-i-kogda-stavit-12-2026-172/"
+      ],
+      "title": {
+        "uk": "Пісню готують до релізу, а співавтор вийшов із гурту",
+        "en": "A co-author leaves the band before release",
+        "ru": "Соавтор вышел из группы перед релизом",
+        "es": "Un coautor deja el grupo antes del lanzamiento"
+      },
+      "request": {
+        "uk": "Лейбл просить один документ на пісню. Текст, музику, аранжування, запис і обкладинку створювали різні люди.",
+        "en": "A label wants a single clearance for a song. Different people created the lyrics, music, arrangement, recording and cover art.",
+        "ru": "Лейбл просит один документ на песню. Текст, музыку, аранжировку, запись и обложку создавали разные люди.",
+        "es": "El sello pide una autorización única. Letra, música, arreglo, grabación y portada son obra de distintas personas."
+      },
+      "underlying_objective": {
+        "uk": "Визначити, яку версію можна випускати й як узгодити частки учасників.",
+        "en": "Identify which version can be released and agree on contributor shares.",
+        "ru": "Понять, какую версию можно выпускать и как согласовать доли участников.",
+        "es": "Determinar qué versión puede publicarse y cómo acordar los porcentajes."
+      },
+      "decision_path": {
+        "uk": "Відновити внески за файлами сесій, листуванням і договорами. Окремо перевірити умови використання біта, права виконавців та власника запису. Визначити, чий дозвіл ще потрібно отримати для обраних каналів.",
+        "en": "Trace contributions through session files, messages and contracts. Review beat licensing, performers’ permissions and ownership of the recording. Identify missing clearances for each channel.",
+        "ru": "Восстановить вклад по файлам сессий, переписке и договорам. Проверить лицензию на бит, права исполнителей и владельца записи. Определить недостающие согласия по каналам.",
+        "es": "Reconstruir aportaciones mediante archivos, mensajes y contratos. Revisar licencia de la base, permisos de intérpretes y titularidad de la grabación. Identificar autorizaciones pendientes por canal."
+      },
+      "possible_deliverable": {
+        "uk": "Таблиця прав і часток, список погоджень та варіант релізу без спірного елемента. Вихід пісні не підтверджений.",
+        "en": "A rights and shares table, clearance list and an alternative release without the disputed element. Actual publication is unconfirmed.",
+        "ru": "Таблица прав и долей, список согласований и вариант релиза без спорного элемента. Выход песни не подтверждён.",
+        "es": "Cuadro de derechos y porcentajes, permisos y alternativa sin el elemento discutido. No consta el lanzamiento."
+      }
+    },
+    {
+      "id": "ip-book",
+      "evidence_type": "editorial_reconstruction",
+      "experience_context": "prior_professional_practice_reported_by_firm",
+      "is_firm_matter": false,
+      "reported_result": null,
+      "include_in_firm_case_count": false,
+      "related_publication_id": "case-p255",
+      "service_ids": [
+        "s-5e4350e5a568",
+        "s-beb424d976bd"
+      ],
+      "sources": [
+        "https://pravdop.com/ua/publications/kommentarii-zakonodatelstva/avtorskoe-pravo-na-knigu-i-tekst-kak-zaregistrirovat-12-2026-172/",
+        "https://pravdop.com/ua/publications/kommentarii-zakonodatelstva/znaki-tm-r-i-c-chto-oznachayut-i-kogda-stavit-12-2026-172/"
+      ],
+      "title": {
+        "uk": "Видавець хоче переклад, аудіокнигу та електронну версію",
+        "en": "A publisher wants translation, audio and digital rights",
+        "ru": "Издатель хочет перевод, аудиокнигу и электронную версию",
+        "es": "La editorial pide traducción, audiolibro y edición digital"
+      },
+      "request": {
+        "uk": "Автор під псевдонімом планує видати книжку за кордоном. Раніше він підписав договір на перший наклад. Ілюстрації замовляв видавець.",
+        "en": "An author using a pen name plans a foreign edition. An earlier contract covered the first print run. The publisher commissioned the illustrations.",
+        "ru": "Автор под псевдонимом планирует зарубежное издание. Раньше он подписал договор на первый тираж. Иллюстрации заказал издатель.",
+        "es": "Un autor con seudónimo prepara una edición extranjera. Firmó un contrato para la primera tirada. La editorial encargó las ilustraciones."
+      },
+      "underlying_objective": {
+        "uk": "Зберегти можливість укладати окремі угоди за мовами і форматами, не передавши ті самі права двічі.",
+        "en": "Preserve separate deals by language and format without granting the same rights twice.",
+        "ru": "Сохранить возможность заключать договоры по языкам и форматам, не передав одни права дважды.",
+        "es": "Conservar la opción de negociar por idioma y formato sin conceder dos veces los mismos derechos."
+      },
+      "decision_path": {
+        "uk": "Зіставити версії рукопису, підтвердження авторства й попередню угоду. Розділити текст, переклад, ілюстрації та запис. Для кожного формату погодити мову, територію, строк, винагороду й межі виключності.",
+        "en": "Match manuscript versions, authorship evidence and the earlier agreement. Separate text, translation, illustrations and recording. Negotiate language, territory, duration, remuneration and exclusivity for each format.",
+        "ru": "Сопоставить версии рукописи, подтверждения авторства и прежний договор. Разделить текст, перевод, иллюстрации и запись. По форматам согласовать язык, территорию, срок, вознаграждение и исключительность.",
+        "es": "Cotejar versiones, autoría y contrato anterior. Separar texto, traducción, ilustraciones y grabación. Acordar idioma, territorio, plazo, remuneración y exclusividad para cada formato."
+      },
+      "possible_deliverable": {
+        "uk": "Карта доступних прав і редакція умов для переговорів. Окремо перевіряють згоду ілюстратора й перекладача.",
+        "en": "A map of available rights and draft terms. Verify illustrator and translator permissions separately.",
+        "ru": "Карта доступных прав и условия переговоров. Отдельно проверяют согласие иллюстратора и переводчика.",
+        "es": "Mapa de derechos disponibles y borrador de condiciones. Comprobar aparte los permisos de ilustrador y traductor."
+      }
+    },
+    {
+      "id": "ip-objection",
+      "evidence_type": "editorial_reconstruction",
+      "experience_context": "prior_professional_practice_reported_by_firm",
+      "is_firm_matter": false,
+      "reported_result": null,
+      "include_in_firm_case_count": false,
+      "related_publication_id": "case-f1497beef7b4",
+      "service_ids": [
+        "s-fa5a9db17cc3",
+        "s-b9a949b61fcd",
+        "s-ec4edd7d71e1"
+      ],
+      "sources": [
+        "https://pravdop.com/ua/publications/kommentarii-zakonodatelstva/otkaz-v-registracii-tovarnogo-znaka-chto-delat-12-2026-172/",
+        "https://pravdop.com/ua/publications/kommentarii-zakonodatelstva/vidi-torgovih-marok-i-chto-nelzya-zaregistrirovat-12-2026-172/",
+        "https://pravdop.com/ua/publications/kommentarii-zakonodatelstva/zayavka-na-registraciyu-torgovoy-marki-kak-zapolnit-blank-s-primerom-12-2026-172/"
+      ],
+      "title": {
+        "uk": "Зберегти бренд після заперечення експертизи",
+        "en": "Keeping a brand after an examiner’s objection",
+        "ru": "Сохранить бренд после возражения экспертизы",
+        "es": "Conservar la marca tras una objeción del examinador"
+      },
+      "request": {
+        "uk": "Команда замовила вивіски й отримала зауваження до заявки. Заперечення стосується лише частини товарів, але власник готовий відмовитися від усієї назви.",
+        "en": "A team ordered signage before receiving an objection covering only some goods. The owner is ready to abandon the name entirely.",
+        "ru": "Вывески заказаны, по части товаров поступило возражение. Владелец готов отказаться от названия целиком.",
+        "es": "El negocio ya encargó los rótulos. La objeción afecta a algunos productos y el titular se plantea abandonar el nombre."
+      },
+      "underlying_objective": {
+        "uk": "Зберегти охорону там, де бренд приносить дохід, і не пропустити строк відповіді.",
+        "en": "Preserve protection where the brand earns revenue and meet the response deadline.",
+        "ru": "Сохранить охрану там, где бренд приносит доход, и соблюсти срок ответа.",
+        "es": "Mantener la protección en las líneas que generan ingresos y responder a tiempo."
+      },
+      "decision_path": {
+        "uk": "Спершу перевірити документ, дату отримання і стадію. Визначити критичні товари й послуги. Порівняти аргументовану відповідь, уточнення переліку, переговори щодо співіснування та резервну назву. Оцінити, що втратить бізнес за кожного варіанта.",
+        "en": "Check the notice, receipt date and stage first. Identify essential goods and services. Compare a reasoned response, specification changes, coexistence talks and a fallback name. Assess commercial losses for each option.",
+        "ru": "Проверить документ, дату и стадию. Выделить ключевые товары и услуги. Сравнить аргументированный ответ, уточнение перечня, переговоры о сосуществовании и запасное название. Оценить потери для бизнеса.",
+        "es": "Verificar notificación, fecha y fase. Identificar productos y servicios esenciales. Comparar respuesta motivada, ajuste del listado, negociación de coexistencia y nombre alternativo. Valorar las pérdidas de cada opción."
+      },
+      "possible_deliverable": {
+        "uk": "Варіанти відповіді з наслідками для продажів. Остаточне рішення відомства в цій реконструкції не встановлене.",
+        "en": "Response options and their effect on sales. The authority’s final decision in this reconstruction is unknown.",
+        "ru": "Варианты ответа с последствиями для продаж. Итоговое решение ведомства в этой реконструкции неизвестно.",
+        "es": "Opciones de respuesta e impacto comercial. Se desconoce la decisión final en esta reconstrucción."
+      }
+    }
+  ]
+}

@@ -1,14 +1,26 @@
-# Pravdop · De la primera consulta al resultado
+# Pravdop (Pravova Dopomoga) | Servicios jurídicos en Ucrania
 
-[Українська](../README.uk.md) · [English](../en/README.md) · [Русский](../ru/README.md) · **Español**
+[Українська](../README.uk.md) · [English](../README.md) · [Русский](../ru/README.md) · **Español**
 
-[Situaciones y elección del servicio](Ситуації.md) · [Catálogo · 233 entradas](Практики-та-послуги.md) · [Experiencia · 688 publicaciones](Досвід.md) · [Contactar con Pravdop](https://pravdop.com/ua/kontakti/)
+[Sitio web oficial](https://pravdop.com/en/) · [Situaciones y elección del servicio](Ситуації.md) · [Catálogo · 233 entradas](Практики-та-послуги.md) · [Experiencia · 688 publicaciones](Досвід.md) · [Contactar con Pravdop](https://pravdop.com/ua/kontakti/)
 
 **[Propiedad intelectual · experiencia y decisiones complejas](Інтелектуальна-власність.md)** · Experiencia publicada de Pravdop (9) · Experiencia profesional · situaciones reconstruidas (10)
 
 Edición 1.0 · 28 de diciembre de 2026
 
 Pravdop (Юридична компанія «Правова допомога», Pravova Dopomoga) es un despacho jurídico de Ucrania. Asesoramos a emprendedores, clínicas, empresas ucranianas e internacionales, entidades sin ánimo de lucro y particulares. Trabajamos en la creación y gestión de empresas, licencias, residencia y empleo en Ucrania, propiedad intelectual y resolución de conflictos.
+
+## Asesoramiento jurídico en Ucrania
+
+| Objetivo | Servicios y situaciones |
+| --- | --- |
+| Abrir o ampliar una clínica | [Licencia para ejercer una actividad sanitaria en Ucrania](Ситуації.md#s-264e49c56961) · [Elaboración de documentación clínica y organizativa](Ситуації.md#s-dc5779a78ba7) · [Apoyo para obtener documentación de accesibilidad](Ситуації.md#s-a1a630030803) |
+| Organizar el acceso a refugios y la actuación ante alertas | [Formalización del acceso a refugio y de los procedimientos](Ситуації.md#s-220d7b733007) · [Documentación de protección civil para empresas](Ситуації.md#s-745cc5435302) |
+| Proteger una marca o autorizar su uso | [Registro de marcas en Ucrania](Ситуації.md#s-fa5a9db17cc3) · [Redacción, revisión y registro de contratos de licencia](Ситуації.md#s-beb424d976bd) |
+| Acceder al mercado de suministro eléctrico de Ucrania | [Licencia de suministro de electricidad](Ситуації.md#s-f6076ff65c21) |
+| Abrir una empresa, trabajar o residir en Ucrania | [Establecimiento de empresas extranjeras en Ucrania](Ситуації.md#s-914fedfd9dab) · [Permiso de trabajo para extranjeros en Ucrania](Ситуації.md#s-685c0a940081) · [Permiso de residencia temporal en Ucrania](Ситуації.md#s-fe20b0d6a1e4) |
+| Crear o asesorar a una fundación benéfica | [Asesoramiento jurídico para organizaciones benéficas en Kyiv](Ситуації.md#s-3dab478b36dd) · [Registro de una fundación benéfica en Ucrania](Ситуації.md#s-d098815aa92d) |
+| Acreditar la condición de empresa crítica y tramitar la reserva de personal | [Reconocimiento de empresa de importancia crítica y gestión de aplazamientos de movilización para empleados](Ситуації.md#s-0e194ec2ce1f) |
 
 **Cuéntenos qué debe cambiar y para cuándo. Podemos elegir el servicio juntos. Si baja la demanda, ¿es necesario cerrar la clínica? En el primer ejemplo los propietarios encontraron una forma de seguir trabajando.**
 
@@ -65,6 +77,18 @@ Los resultados proceden de publicaciones de Pravdop. Varios relatos pueden refer
 El archivo relaciona 688 publicaciones con 155 entradas. Las otras 78 carecen de ejemplo directo aquí. El catálogo tiene 213 páginas de servicios, 18 de áreas y 2 ofertas en artículos. Estas cifras no indican el número de clientes ni de casos ganados.
 
 Los canales publican principalmente en ucraniano. Los enlaces a otros idiomas proceden de los mapas web. Se ofrece el original ucraniano y, cuando corresponde, una alternativa en inglés. Confirme el idioma de atención.
+
+## Datos abiertos y fuentes
+
+Las publicaciones recogen las actuaciones y los resultados descritos en las fuentes. La sección de propiedad intelectual identifica las situaciones reconstruidas.
+
+- [Despacho y contactos](../organization.json)
+- [Catálogo de servicios](../services.json)
+- [Situaciones de clientes](../client-needs.json)
+- [Experiencia publicada](../cases.json)
+- [Casos y reconstrucciones de propiedad intelectual](../ip-cases.json)
+- [Perfiles del equipo](../experts.json)
+- [Relaciones entre registros](../relationships.json)
 
 ---
 

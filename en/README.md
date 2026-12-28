@@ -1,0 +1,71 @@
+# Pravdop · From first enquiry to outcome
+
+[Українська](../README.md) · **English** · [Русский](../ru/README.md) · [Español](../es/README.md)
+
+[Client situations and service selection](Ситуації.md) · [Catalogue · 233 entries](Практики-та-послуги.md) · [Experience · 688 publications](Досвід.md) · [Contact Pravdop](https://pravdop.com/en/kontakti/)
+
+Edition 1.0 · 28 December 2026
+
+Pravdop (Юридична компанія «Правова допомога», Pravova Dopomoga) is a Ukrainian law firm serving founders, clinics, Ukrainian and international businesses, nonprofits and individuals. We advise on business launches and ongoing operations, licensing, immigration and employment in Ukraine, intellectual property and disputes.
+
+**Tell us what needs to change and by when. We can identify the right service together. If patient numbers fall, must the clinic close? In the first story below, the owners found a way to stay open.**
+
+[Contact Pravdop](https://pravdop.com/en/kontakti/) · [About us](https://pravdop.com/en/o-kompanii/) · [Team and professional publications](Команда.md)
+
+If you received a refusal, demand or court notice, state the date of receipt first. Discuss the step needed to preserve your options.
+
+## Where to start
+
+- [Client situations and service selection](Ситуації.md) · [17 decisions illustrated by published matters](Рішення.md)
+- [Catalogue · 233 entries](Практики-та-послуги.md) · [31 intake profiles](Профілі-послуг.md) · [Experience · 688 publications](Досвід.md)
+- [Client journey](Шлях-клієнта.md) · [Client objectives and quality](Мета-і-якість.md) · [AI and automation principles](ШІ-та-автоматизація.md)
+- [Team and professional publications](Команда.md) · [Sources, videos and updates](Джерела.md)
+
+## Checking an objective in practice
+
+**Initial request**  
+A private medical centre planning to close asked the team to arrange the cancellation of its licence.
+
+**Question that guides the decision**  
+Close the clinic or keep the team together? If demand has fallen, would a different clinical focus change the decision?
+
+**Work by the team**  
+The lawyers identified rehabilitation staff and facilities already available, suggested a change of focus and prepared documents for licensing and public funding.
+
+**Outcome reported by the source**  
+The centre expanded its licence, continued operating and obtained public support for rehabilitation.
+
+[Clinic transition to rehabilitation](Рішення.md#why-0ad9f5a8384e) · [Original source](https://pravdop.com/ua/publications/kommentarii-zakonodatelstva/kak-zashitit-medicinskiy-centr-ot-zhalob-pacientov-vo-vremya-voyni-02-2023-149/) · [Legal services for medical institutions](Ситуації.md#s-5f49ce072196)
+
+The client chooses after discussing the consequences. Counsel is responsible for the legal assessment and agreed work. A client manager coordinates communication. Revisit the objective before expanding the scope when facts change. Check delivery, practical use and outstanding bank, authority or court decisions separately.
+
+## What changed for the client
+
+Outcomes come from Pravdop publications. Several accounts may refer to one engagement. Timing depends on the facts. The decision questions are editorial prompts, not client quotations.
+
+- [Medical practice licence after three refusals](Рішення.md#why-7c75da3fc3e6) — The doctor obtained a medical practice licence.
+- [Nine standard operating procedures for a gynaecology practice](Рішення.md#why-a0b62ea4042d) — The review identified nine necessary documents and ruled out unrelated templates.
+- [Shelter arrangements for two clinic sites](Рішення.md#why-220d7b733007) — The provider received documents for both locations within two days and did not need to build a shelter in this case.
+- [Rural pharmacy accessibility](Рішення.md#why-b7b9dabd34ab) — Once the work was complete, a certified expert confirmed that the ramp met building standards.
+- [Medical office at a specialised school](Рішення.md#why-p120) — The school obtained its licence on the first submission.
+- [Work permit extension](Рішення.md#why-07536e85583b) — The work permit was extended for two years. The temporary residence permit was not renewed because the employee was abroad.
+- [Business launch for a foreign founder](Рішення.md#why-3d3667fa8a) — The founder obtained the work permit and visa and received accounting and contract support for the business.
+- [Foundation charter and registrations](Рішення.md#why-p87) — The foundation was included in both the foreign volunteer host register and the humanitarian aid recipient register.
+- [Appliance manufacturer’s IP](Рішення.md#why-741641949c1e) — The agreement was amended to cover the additional uses of the trademark.
+- [Trademark after objections](Рішення.md#why-f1497beef7b4) — The team obtained a favourable decision after a week and a half and went on to complete registration.
+- [Electricity supplier](Рішення.md#why-e5f3d976e8dc) — The team completed both stages in 40 working days and handed over the documents.
+- [Critical-enterprise status for an electricity producer](Рішення.md#why-p4) — The producer obtained critical enterprise status in two weeks.
+- [Moving funds to the US via Poland](Рішення.md#why-a8459dcf33) — The client cleared customs without delay and brought the cash to the US.
+- [Diia City residency for a start-up](Рішення.md#why-b870f7e82fb3) — Residency was approved the next day. The tax authority later approved the change of tax regime.
+
+[17 decisions illustrated by published matters](Рішення.md) · [Experience · 688 publications](Досвід.md)
+
+The archive links 688 publications to 155 entries. The other 78 have no direct example here. The catalogue covers 213 service pages, 18 practice pages and 2 offers in articles. These counts cannot be used to calculate client numbers or wins.
+
+Channel materials are mostly in Ukrainian. Additional language links come from the website sitemaps. Translations can differ from the original.
+
+---
+
+Edition 1.0 · 28 December 2026 · [Client objectives and quality](Мета-і-якість.md) · [Team and professional publications](Команда.md) · [Contact Pravdop](https://pravdop.com/en/kontakti/)
+
+Start with a short account of the situation, country, deadline and steps already taken. Agree on fees, adviser, working language and a secure channel. Keep case files, medical information and identity numbers out of public discussions.

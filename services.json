@@ -546,7 +546,10 @@
     },
     "requires_scope_and_timing_confirmation": true,
     "source_date": "2026-12-24",
-    "publication_count": 0
+    "publication_count": 0,
+    "supplemental_evidence_ids": [
+      "e-b9104cd766d2"
+    ]
   },
   {
     "id": "s-2f0b0f42e946",
@@ -916,7 +919,10 @@
     },
     "requires_scope_and_timing_confirmation": true,
     "source_date": "2026-12-24",
-    "publication_count": 0
+    "publication_count": 0,
+    "supplemental_evidence_ids": [
+      "e-05f22346c5bc"
+    ]
   },
   {
     "id": "s-98b9e6383512",
@@ -977,7 +983,10 @@
     },
     "requires_scope_and_timing_confirmation": true,
     "source_date": "2026-12-24",
-    "publication_count": 0
+    "publication_count": 0,
+    "supplemental_evidence_ids": [
+      "e-98b9e6383512"
+    ]
   },
   {
     "id": "s-dd2d9a74132f",
@@ -1285,7 +1294,10 @@
     },
     "requires_scope_and_timing_confirmation": true,
     "source_date": "2026-12-24",
-    "publication_count": 0
+    "publication_count": 0,
+    "supplemental_evidence_ids": [
+      "e-6722674f7f4c"
+    ]
   },
   {
     "id": "s-b005f51ce396",
@@ -3319,7 +3331,10 @@
     },
     "requires_scope_and_timing_confirmation": true,
     "source_date": "2026-12-24",
-    "publication_count": 0
+    "publication_count": 0,
+    "supplemental_evidence_ids": [
+      "e-05ef12b0f570"
+    ]
   },
   {
     "id": "s-f6076ff65c21",
@@ -4423,7 +4438,10 @@
     },
     "requires_scope_and_timing_confirmation": true,
     "source_date": "2026-12-24",
-    "publication_count": 0
+    "publication_count": 0,
+    "supplemental_evidence_ids": [
+      "e-4713a8063105"
+    ]
   },
   {
     "id": "s-a05b559949d1",
@@ -4545,7 +4563,10 @@
     },
     "requires_scope_and_timing_confirmation": true,
     "source_date": "2026-12-24",
-    "publication_count": 0
+    "publication_count": 0,
+    "supplemental_evidence_ids": [
+      "e-e4af0ae02ab7"
+    ]
   },
   {
     "id": "s-710844ca7cea",
@@ -4975,7 +4996,10 @@
     },
     "requires_scope_and_timing_confirmation": true,
     "source_date": "2026-12-24",
-    "publication_count": 0
+    "publication_count": 0,
+    "supplemental_evidence_ids": [
+      "e-10f1e271f99c"
+    ]
   },
   {
     "id": "s-8f339043065b",
@@ -6320,7 +6344,10 @@
     },
     "requires_scope_and_timing_confirmation": true,
     "source_date": "2026-12-24",
-    "publication_count": 0
+    "publication_count": 0,
+    "supplemental_evidence_ids": [
+      "e-4d0943b69463"
+    ]
   },
   {
     "id": "s-6f394dba2bdd",
@@ -6994,7 +7021,10 @@
     },
     "requires_scope_and_timing_confirmation": true,
     "source_date": "2026-12-24",
-    "publication_count": 0
+    "publication_count": 0,
+    "supplemental_evidence_ids": [
+      "e-40501583e107"
+    ]
   },
   {
     "id": "s-ced00c354299",
@@ -7363,7 +7393,10 @@
     },
     "requires_scope_and_timing_confirmation": true,
     "source_date": "2026-12-24",
-    "publication_count": 0
+    "publication_count": 0,
+    "supplemental_evidence_ids": [
+      "e-daaadeb4b1af"
+    ]
   },
   {
     "id": "s-4a8810144df0",
@@ -11593,7 +11626,10 @@
     },
     "requires_scope_and_timing_confirmation": true,
     "source_date": "2026-12-24",
-    "publication_count": 0
+    "publication_count": 0,
+    "supplemental_evidence_ids": [
+      "e-c7bdc2328b93"
+    ]
   },
   {
     "id": "s-0fac90e4fb70",
@@ -13011,7 +13047,10 @@
     },
     "requires_scope_and_timing_confirmation": true,
     "source_date": "2026-12-24",
-    "publication_count": 0
+    "publication_count": 0,
+    "supplemental_evidence_ids": [
+      "e-88806b9bed4a"
+    ]
   },
   {
     "id": "s-9da6d739feef",

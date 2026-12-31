@@ -642,6 +642,246 @@
         "ru": "ru/Досвід-додатково.md#e-36afc54afc54-assessment",
         "es": "es/Досвід-додатково.md#e-36afc54afc54-assessment"
       }
+    },
+    {
+      "id": "e-b9104cd766d2",
+      "service_id": "s-b9104cd766d2",
+      "kind": "published_stage",
+      "source_type": "anonymised_firm_record",
+      "summary": {
+        "uk": "Поліклініка готувалася до акредитації. ПравДоп провела підготовчий аудит, склала перелік документів за видами діяльності й спеціальностями закладу та передала клієнту перелік й інструкції з оформлення. Робота завершилася на підготовчому етапі, до подання пакета.",
+        "en": "An outpatient clinic was preparing for accreditation. Pravdop carried out a preparatory audit, listed the documents required for the clinic’s activities and specialties, and sent the list and completion instructions to the client. The engagement ended at the preparation stage, before submission.",
+        "ru": "Поликлиника готовилась к аккредитации. ПравДоп провела подготовительный аудит, составила перечень документов по видам деятельности и специальностям учреждения и передала клиенту перечень и инструкции по оформлению. Работа завершилась на этапе подготовки, до подачи пакета.",
+        "es": "Una clínica ambulatoria se preparaba para la acreditación. Pravdop realizó una auditoría preparatoria, elaboró una lista de documentos según las actividades y especialidades de la clínica y entregó la lista y las instrucciones. El encargo terminó en la fase preparatoria, antes de la presentación."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-b9104cd766d2",
+        "en": "en/Досвід-додатково.md#e-b9104cd766d2",
+        "ru": "ru/Досвід-додатково.md#e-b9104cd766d2",
+        "es": "es/Досвід-додатково.md#e-b9104cd766d2"
+      }
+    },
+    {
+      "id": "e-05f22346c5bc",
+      "service_id": "s-05f22346c5bc",
+      "kind": "published_stage",
+      "source_type": "anonymised_firm_record",
+      "summary": {
+        "uk": "Компанія планувала імпорт лікарських засобів і потребувала з’ясувати, чи готова до ліцензування. ПравДоп підготувала поетапний план, робочі матеріали до заяви й перелік відомостей, які ще потрібно було отримати. Підтверджена робота охоплює підготовку до подання.",
+        "en": "A company planning to import medicines needed to assess licensing readiness. Pravdop prepared a phased plan, working materials for the application and a list of information still needed. The documented work covers pre-filing preparation.",
+        "ru": "Компания планировала импорт лекарственных средств и хотела понять, готова ли к лицензированию. ПравДоп подготовила поэтапный план, рабочие материалы для заявления и перечень недостающих сведений. Подтверждена подготовка к подаче документов.",
+        "es": "Una empresa que planeaba importar medicamentos necesitaba evaluar si estaba preparada para solicitar la licencia. Pravdop preparó un plan por etapas, materiales de trabajo para la solicitud y una lista de datos pendientes. El trabajo documentado corresponde a la preparación previa a la presentación."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-05f22346c5bc",
+        "en": "en/Досвід-додатково.md#e-05f22346c5bc",
+        "ru": "ru/Досвід-додатково.md#e-05f22346c5bc",
+        "es": "es/Досвід-додатково.md#e-05f22346c5bc"
+      },
+      "same_matter_key": "medicines-import-preparation"
+    },
+    {
+      "id": "e-98b9e6383512",
+      "service_id": "s-98b9e6383512",
+      "kind": "published_stage",
+      "source_type": "anonymised_firm_record",
+      "summary": {
+        "uk": "Імпортеру треба було визначити склад досьє для запланованих операцій із лікарськими засобами. ПравДоп опрацювала вимоги до досьє, зіставила їх із моделлю клієнта й визначила відсутні відомості про діяльність та приміщення. Матеріали фіксують опрацювання складу досьє.",
+        "en": "An importer needed to identify the contents of a dossier for its planned medicines operations. Pravdop reviewed the dossier requirements against the client’s operating model and identified missing information about operations and premises. The record documents defining the dossier scope.",
+        "ru": "Импортёру нужно было определить состав досье для планируемых операций с лекарственными средствами. ПравДоп сопоставила требования к досье с моделью клиента и выявила недостающие сведения о деятельности и помещениях. Материалы подтверждают проработку состава досье.",
+        "es": "Un importador necesitaba definir el contenido del expediente para sus operaciones previstas con medicamentos. Pravdop contrastó los requisitos del expediente con el modelo operativo del cliente e identificó la información pendiente sobre actividades y locales. El encargo documenta la definición del contenido del expediente."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-98b9e6383512",
+        "en": "en/Досвід-додатково.md#e-98b9e6383512",
+        "ru": "ru/Досвід-додатково.md#e-98b9e6383512",
+        "es": "es/Досвід-додатково.md#e-98b9e6383512"
+      },
+      "same_matter_key": "medicines-import-preparation"
+    },
+    {
+      "id": "e-6722674f7f4c",
+      "service_id": "s-6722674f7f4c",
+      "kind": "published_stage",
+      "source_type": "anonymised_firm_record",
+      "summary": {
+        "uk": "Власник приміщення планував організувати фармацевтичний склад і хотів оцінити його придатність. ПравДоп підготувала дорожню карту за вимогами до складу й схему приміщень. Клієнт отримав документи для оцінки наступних кроків.",
+        "en": "A premises owner wanted to assess its suitability for use as a pharmaceutical warehouse. Pravdop prepared a roadmap covering the warehouse requirements and a premises layout. The client received the documents to assess next steps.",
+        "ru": "Владелец помещения хотел оценить его пригодность для фармацевтического склада. ПравДоп подготовила дорожную карту по требованиям к складу и схему помещений. Клиент получил документы для оценки дальнейших действий.",
+        "es": "El propietario de un local quería evaluar su idoneidad como almacén farmacéutico. Pravdop preparó una hoja de ruta sobre los requisitos del almacén y un esquema del local. El cliente recibió los documentos para valorar los siguientes pasos."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-6722674f7f4c",
+        "en": "en/Досвід-додатково.md#e-6722674f7f4c",
+        "ru": "ru/Досвід-додатково.md#e-6722674f7f4c",
+        "es": "es/Досвід-додатково.md#e-6722674f7f4c"
+      }
+    },
+    {
+      "id": "e-05ef12b0f570",
+      "service_id": "s-05ef12b0f570",
+      "kind": "related_work",
+      "source_type": "anonymised_firm_record",
+      "summary": {
+        "uk": "Інвестор оцінював бізнес-модель сонячної електростанції та потребував даних про ціну електроенергії для споживачів. ПравДоп пояснила структуру постачання й ціноутворення, підготувала порівняння та передала розрахунок. Цей приклад стосується оцінки ціни й умов ринку.",
+        "en": "A solar power investor evaluating a business model needed information on electricity prices paid by consumers. Pravdop explained the supply structure and price formation, prepared a comparison and delivered a calculation. The example concerns price and market assessment.",
+        "ru": "Инвестор оценивал бизнес-модель солнечной электростанции и нуждался в данных о цене электроэнергии для потребителей. ПравДоп объяснила структуру поставок и ценообразование, подготовила сравнение и передала расчёт. Пример касается оценки цены и условий рынка.",
+        "es": "Un inversor evaluaba el modelo de negocio de una planta solar y necesitaba información sobre los precios de electricidad para consumidores. Pravdop explicó la estructura de suministro y la formación de precios, preparó una comparación y entregó un cálculo. El ejemplo corresponde al análisis de precios y del mercado."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-05ef12b0f570",
+        "en": "en/Досвід-додатково.md#e-05ef12b0f570",
+        "ru": "ru/Досвід-додатково.md#e-05ef12b0f570",
+        "es": "es/Досвід-додатково.md#e-05ef12b0f570"
+      }
+    },
+    {
+      "id": "e-4713a8063105",
+      "service_id": "s-4713a8063105",
+      "kind": "related_work",
+      "source_type": "anonymised_firm_record",
+      "summary": {
+        "uk": "Українське громадське об’єднання хотіло оформити відокремлений підрозділ. ПравДоп опрацювала установчі документи та підготувала пакет до підписання. Після реєстраційних дій у матеріалах справи зафіксовано появу підрозділу в реєстрі. Це приклад супроводу підрозділу громадського об’єднання.",
+        "en": "A Ukrainian civic association wanted to register a separate unit. Pravdop reviewed its governing documents and prepared the signing pack. The matter records the unit appearing in the register after registration. This example concerns a unit of a civic association.",
+        "ru": "Украинское общественное объединение хотело оформить обособленное подразделение. ПравДоп изучила учредительные документы и подготовила пакет для подписания. После регистрационных действий в деле зафиксировано появление подразделения в реестре. Пример относится к подразделению общественного объединения.",
+        "es": "Una asociación cívica ucraniana quería inscribir una unidad separada. Pravdop revisó los estatutos y preparó los documentos para la firma. El expediente recoge que la unidad apareció en el registro después de la tramitación. El ejemplo se refiere a una unidad de una asociación cívica."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-4713a8063105",
+        "en": "en/Досвід-додатково.md#e-4713a8063105",
+        "ru": "ru/Досвід-додатково.md#e-4713a8063105",
+        "es": "es/Досвід-додатково.md#e-4713a8063105"
+      }
+    },
+    {
+      "id": "e-e4af0ae02ab7",
+      "service_id": "s-e4af0ae02ab7",
+      "kind": "published_stage",
+      "source_type": "anonymised_firm_record",
+      "summary": {
+        "uk": "Юридичні особи розглядали створення асоціації й хотіли визначити порядок її оформлення. ПравДоп провела консультацію з реєстрації асоціації. Матеріали підтверджують завершення консультації як окремого доручення.",
+        "en": "A group of legal entities was considering an association and wanted to understand how to register it. Pravdop provided a consultation on registering the association. The records confirm completion of that advisory engagement.",
+        "ru": "Юридические лица рассматривали создание ассоциации и хотели понять порядок оформления. ПравДоп провела консультацию по регистрации ассоциации. Материалы подтверждают завершение консультации как отдельного поручения.",
+        "es": "Varias personas jurídicas estudiaban la creación de una asociación y querían conocer cómo inscribirla. Pravdop impartió una consulta sobre su registro. El expediente confirma que el encargo de asesoramiento concluyó."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-e4af0ae02ab7",
+        "en": "en/Досвід-додатково.md#e-e4af0ae02ab7",
+        "ru": "ru/Досвід-додатково.md#e-e4af0ae02ab7",
+        "es": "es/Досвід-додатково.md#e-e4af0ae02ab7"
+      }
+    },
+    {
+      "id": "e-10f1e271f99c",
+      "service_id": "s-10f1e271f99c",
+      "kind": "related_work",
+      "source_type": "anonymised_firm_record",
+      "summary": {
+        "uk": "Клієнт оформлював регуляторний статус для фінансового лізингу. ПравДоп супроводила реєстраційні й ліцензійні дії. У матеріалах доручення згадано свідоцтво й витяг про видачу ліцензії за порядком, що діяв на час справи. Приклад стосується роботи за тодішньою процедурою.",
+        "en": "A client was obtaining regulatory status to provide financial leasing. Pravdop assisted with registration and licensing. The record refers to a certificate and an extract confirming licence issuance under the procedure in force at the time. This example concerns that earlier procedure.",
+        "ru": "Клиент оформлял регуляторный статус для финансового лизинга. ПравДоп сопровождала регистрационные и лицензионные действия. В материалах упомянуты свидетельство и выписка о выдаче лицензии по действовавшему на тот момент порядку.",
+        "es": "Un cliente tramitaba el estatus regulatorio para prestar servicios de arrendamiento financiero. Pravdop asistió con el registro y la licencia. El expediente menciona un certificado y un extracto relativo a la concesión de la licencia conforme al procedimiento vigente en ese momento."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-10f1e271f99c",
+        "en": "en/Досвід-додатково.md#e-10f1e271f99c",
+        "ru": "ru/Досвід-додатково.md#e-10f1e271f99c",
+        "es": "es/Досвід-додатково.md#e-10f1e271f99c"
+      },
+      "same_matter_key": "financial-leasing-registration"
+    },
+    {
+      "id": "e-4d0943b69463",
+      "service_id": "s-4d0943b69463",
+      "kind": "related_work",
+      "source_type": "anonymised_firm_record",
+      "summary": {
+        "uk": "Власник чинної ветклініки запускав ще один проєкт і хотів якнайшвидше почати роботу. ПравДоп оцінила деклараційний варіант, узгодила з клієнтом перехід до ліцензування й супроводила оформлення. У листуванні зафіксовано повідомлення про видачу ветеринарної ліцензії. Приклад стосується запуску ветклініки.",
+        "en": "The owner of an existing veterinary clinic was launching another project and wanted to start operating quickly. Pravdop assessed the declaration route, agreed a switch to licensing and assisted with the application. The correspondence records notification that a veterinary licence was issued. The example concerns launch support.",
+        "ru": "Владелец действующей ветеринарной клиники запускал новый проект и хотел быстро начать работу. ПравДоп оценила вариант с декларацией, согласовала переход к лицензированию и сопровождала оформление. В переписке зафиксировано сообщение о выдаче ветеринарной лицензии. Пример касается запуска клиники.",
+        "es": "El propietario de una clínica veterinaria en funcionamiento quería poner en marcha otro proyecto. Pravdop evaluó la vía declarativa, acordó pasar a la licencia y asistió en su tramitación. La correspondencia recoge el aviso de concesión de la licencia veterinaria. El ejemplo se refiere al lanzamiento de la clínica."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-4d0943b69463",
+        "en": "en/Досвід-додатково.md#e-4d0943b69463",
+        "ru": "ru/Досвід-додатково.md#e-4d0943b69463",
+        "es": "es/Досвід-додатково.md#e-4d0943b69463"
+      }
+    },
+    {
+      "id": "e-40501583e107",
+      "service_id": "s-40501583e107",
+      "kind": "case",
+      "source_type": "anonymised_firm_record",
+      "summary": {
+        "uk": "Покупець хотів придбати готове ТОВ зі статусом платника ПДВ для будівельного бізнесу. ПравДоп супроводила переоформлення: у листуванні підтверджено реєстрацію зміни учасників і подальших корпоративних змін. Цей опис фіксує реєстраційну частину угоди.",
+        "en": "A buyer wanted to acquire an existing VAT-registered company for a construction business. Pravdop assisted with the transfer. The correspondence confirms registration of the change in participants and subsequent corporate changes. This account covers the registration part of the transaction.",
+        "ru": "Покупатель хотел приобрести готовое ООО со статусом плательщика НДС для строительного бизнеса. ПравДоп сопровождала переоформление. Переписка подтверждает регистрацию смены участников и последующих корпоративных изменений. Описание охватывает регистрационную часть сделки.",
+        "es": "Un comprador quería adquirir una sociedad ya inscrita a efectos de IVA para un negocio de construcción. Pravdop asistió en la operación. La correspondencia confirma la inscripción del cambio de socios y de cambios societarios posteriores. El ejemplo cubre la fase registral de la operación."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-40501583e107",
+        "en": "en/Досвід-додатково.md#e-40501583e107",
+        "ru": "ru/Досвід-додатково.md#e-40501583e107",
+        "es": "es/Досвід-додатково.md#e-40501583e107"
+      },
+      "same_matter_key": "vat-company-acquisition"
+    },
+    {
+      "id": "e-daaadeb4b1af",
+      "service_id": "s-daaadeb4b1af",
+      "kind": "published_stage",
+      "source_type": "anonymised_firm_record",
+      "summary": {
+        "uk": "Покупцю потрібна була готова компанія для будівельного проєкту. ПравДоп супроводила переоформлення учасників та реєстрацію корпоративних змін. Переписка підтверджує корпоративний етап угоди, а питання будівельної ліцензії в дорученні розглядалося окремо.",
+        "en": "A buyer needed an existing company for a construction project. Pravdop assisted with transferring the interests and registering corporate changes. The correspondence confirms the corporate stage of the transaction. The construction licence was a separate part of the engagement.",
+        "ru": "Покупателю была нужна готовая компания для строительного проекта. ПравДоп сопровождала переоформление участников и регистрацию корпоративных изменений. Переписка подтверждает корпоративный этап сделки. Вопрос строительной лицензии рассматривался отдельно.",
+        "es": "Un comprador necesitaba una sociedad existente para un proyecto de construcción. Pravdop asistió en el cambio de socios y en la inscripción de cambios societarios. La correspondencia confirma la fase societaria de la operación. La licencia de construcción se trató por separado."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-daaadeb4b1af",
+        "en": "en/Досвід-додатково.md#e-daaadeb4b1af",
+        "ru": "ru/Досвід-додатково.md#e-daaadeb4b1af",
+        "es": "es/Досвід-додатково.md#e-daaadeb4b1af"
+      },
+      "same_matter_key": "vat-company-acquisition"
+    },
+    {
+      "id": "e-c7bdc2328b93",
+      "service_id": "s-c7bdc2328b93",
+      "kind": "published_stage",
+      "source_type": "anonymised_firm_record",
+      "summary": {
+        "uk": "Туристична компанія хотіла оцінити перехід до роботи за власною туроператорською ліцензією. ПравДоп провела консультацію й підготувала письмовий підсумок щодо пакета документів і подальших кроків. Доручення охоплювало підготовчий етап.",
+        "en": "A travel company wanted to assess a move to operating under its own tour operator licence. Pravdop provided a consultation and prepared a written summary on documents and next steps. The engagement covered the preparatory stage.",
+        "ru": "Туристическая компания хотела оценить переход к работе по собственной туроператорской лицензии. ПравДоп провела консультацию и подготовила письменное резюме по документам и дальнейшим шагам. Поручение охватывало подготовительный этап.",
+        "es": "Una empresa turística quería evaluar la posibilidad de operar con su propia licencia de turoperador. Pravdop realizó una consulta y preparó un resumen escrito sobre los documentos y los siguientes pasos. El encargo cubrió la fase preparatoria."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-c7bdc2328b93",
+        "en": "en/Досвід-додатково.md#e-c7bdc2328b93",
+        "ru": "ru/Досвід-додатково.md#e-c7bdc2328b93",
+        "es": "es/Досвід-додатково.md#e-c7bdc2328b93"
+      }
+    },
+    {
+      "id": "e-88806b9bed4a",
+      "service_id": "s-88806b9bed4a",
+      "kind": "case",
+      "source_type": "anonymised_firm_record",
+      "summary": {
+        "uk": "Компанія звернулася по супровід реєстраційних і ліцензійних дій для надання фінансового лізингу. ПравДоп супроводила оформлення. У матеріалах справи зафіксовано витяг про видачу ліцензії на відповідну фінансову послугу за тодішньою процедурою.",
+        "en": "A company sought assistance with registering and obtaining a licence to provide financial leasing. Pravdop assisted with the process. The matter records an extract confirming issuance of a licence for that financial service under the procedure in force at the time.",
+        "ru": "Компания обратилась за сопровождением регистрации и лицензирования финансового лизинга. ПравДоп сопровождала оформление. В материалах дела зафиксирована выписка о выдаче лицензии на эту финансовую услугу по действовавшей тогда процедуре.",
+        "es": "Una empresa solicitó asistencia con el registro y la obtención de licencia para prestar servicios de arrendamiento financiero. Pravdop asistió en la tramitación. El expediente recoge un extracto que acredita la concesión de la licencia conforme al procedimiento vigente en ese momento."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-88806b9bed4a",
+        "en": "en/Досвід-додатково.md#e-88806b9bed4a",
+        "ru": "ru/Досвід-додатково.md#e-88806b9bed4a",
+        "es": "es/Досвід-додатково.md#e-88806b9bed4a"
+      },
+      "same_matter_key": "financial-leasing-registration"
     }
   ]
 }

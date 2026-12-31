@@ -98,5 +98,387 @@
         "source_url": "https://pravdop.com/ua/publications/kommentarii-zakonodatelstva/kak-zaregistrirovat-brend-na-amazon-v-brand-registry-12-2026-172/"
       }
     ]
-  }
+  },
+  "prior_practitioner_matters": [
+    {
+      "id": "ip-01",
+      "reference_code": "ІВ-01",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "prior_experience_of_lawyer_responsible_for_ip_practice",
+      "descriptions": {
+        "uk": {
+          "title": "Перевірка розробки інвестором",
+          "client_objective": "Засновник хотів, щоб інвестор перевірив, чи працює пристрій на незалежно вибраних зразках, без передання коду й креслень на демонстрації.",
+          "actions": "Команда уточнила мету перевірки з інвестором, звірила договори з розробниками, оформила на компанію права на креслення та склала перелік належних їй матеріалів.",
+          "result": "Інвестор випробував пристрій на власних зразках. Код згодом відкрили лише експертові, якого обрали обидві сторони."
+        },
+        "en": {
+          "title": "Investor verification of a device",
+          "client_objective": "The founder wanted the investor to test the device on independently selected samples without handing over the source code or drawings at the demonstration.",
+          "actions": "The team clarified the purpose of the test with the investor, reviewed developer agreements, documented the company’s rights to the drawings and listed the materials it owned.",
+          "result": "The investor tested the device using samples of their own choosing. Access to the code was later limited to an expert chosen by both parties."
+        },
+        "ru": {
+          "title": "Проверка разработки инвестором",
+          "client_objective": "Основатель хотел, чтобы инвестор проверил работу прибора на самостоятельно выбранных образцах без передачи кода и чертежей на демонстрации.",
+          "actions": "Команда уточнила цель проверки у инвестора, сверила договоры с разработчиками, оформила права компании на чертежи и составила перечень принадлежащих ей материалов.",
+          "result": "Инвестор испытал прибор на своих образцах. Позднее доступ к коду получил только эксперт, выбранный обеими сторонами."
+        },
+        "es": {
+          "title": "Verificación de un dispositivo por un inversor",
+          "client_objective": "El fundador quería que el inversor probara el dispositivo con muestras elegidas de forma independiente, sin entregar el código fuente ni los planos en la demostración.",
+          "actions": "El equipo aclaró con el inversor el objetivo de la prueba, revisó los contratos de desarrollo, documentó los derechos de la empresa sobre los planos e inventarió los materiales de su propiedad.",
+          "result": "El inversor probó el dispositivo con muestras elegidas por él. Después, solo tuvo acceso al código un experto elegido por ambas partes."
+        }
+      },
+      "pages": {
+        "uk": "Інтелектуальна-власність.md#ip-01",
+        "en": "en/Інтелектуальна-власність.md#ip-01",
+        "ru": "ru/Інтелектуальна-власність.md#ip-01",
+        "es": "es/Інтелектуальна-власність.md#ip-01"
+      }
+    },
+    {
+      "id": "ip-02",
+      "reference_code": "ІВ-02",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "prior_experience_of_lawyer_responsible_for_ip_practice",
+      "descriptions": {
+        "uk": {
+          "title": "Контроль над маркою на новому ринку",
+          "client_objective": "Український виробник хотів продавати в Туреччині під власною маркою й зберегти контроль над нею після можливого припинення співпраці з дистриб’ютором.",
+          "actions": "Місцевий колега перевірив назву. Команда з’ясувала потреби дистриб’ютора й узгодила обмежену в часі ексклюзивність за умови мінімальної закупівлі та строк розпродажу залишків.",
+          "result": "Заявку подали від імені української компанії. Виробник відправив пробну партію до Туреччини."
+        },
+        "en": {
+          "title": "Trademark control in a new market",
+          "client_objective": "A Ukrainian manufacturer wanted to sell in Türkiye under its own mark and retain control of the brand if the distribution relationship ended.",
+          "actions": "Local counsel checked the name. The team clarified the distributor’s needs and agreed time-limited exclusivity tied to minimum purchases and a period to sell remaining stock.",
+          "result": "The application was filed in the Ukrainian company’s name. The manufacturer shipped a trial order to Türkiye."
+        },
+        "ru": {
+          "title": "Контроль над товарным знаком на новом рынке",
+          "client_objective": "Украинский производитель хотел продавать в Турции под своим знаком и сохранить контроль над ним при возможном прекращении сотрудничества с дистрибьютором.",
+          "actions": "Местный коллега проверил название. Команда выяснила потребности дистрибьютора и согласовала ограниченную по сроку эксклюзивность при условии минимальной закупки и срок распродажи остатков.",
+          "result": "Заявку подали от имени украинской компании. Производитель отправил пробную партию в Турцию."
+        },
+        "es": {
+          "title": "Control de la marca en un nuevo mercado",
+          "client_objective": "Un fabricante ucraniano quería vender en Turquía con su propia marca y conservar el control sobre ella si terminaba la relación con el distribuidor.",
+          "actions": "Un abogado local comprobó la denominación. El equipo aclaró las necesidades del distribuidor y acordó una exclusividad temporal sujeta a compras mínimas y un plazo para vender las existencias.",
+          "result": "La solicitud se presentó a nombre de la empresa ucraniana. El fabricante envió un lote de prueba a Turquía."
+        }
+      },
+      "pages": {
+        "uk": "Інтелектуальна-власність.md#ip-02",
+        "en": "en/Інтелектуальна-власність.md#ip-02",
+        "ru": "ru/Інтелектуальна-власність.md#ip-02",
+        "es": "es/Інтелектуальна-власність.md#ip-02"
+      }
+    },
+    {
+      "id": "ip-03",
+      "reference_code": "ІВ-03",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "prior_experience_of_lawyer_responsible_for_ip_practice",
+      "descriptions": {
+        "uk": {
+          "title": "Перевірка дизайну упаковки перед друком",
+          "client_objective": "Виробник хотів уникнути витрат на тираж етикеток, візуально схожих на упаковку конкурента.",
+          "actions": "Команда допомогла відкласти друк спірного дизайну та перевірила права на ілюстрацію. З’ясувалося, що обидві студії придбали ту саму ілюстрацію.",
+          "result": "Дизайнер переробив композицію та створив новий малюнок. Друкарня надрукувала етикетки з новим дизайном і виставила рахунок за зміну черговості друку."
+        },
+        "en": {
+          "title": "Packaging design review before printing",
+          "client_objective": "A manufacturer wanted to avoid the cost of printing a run of labels visually similar to a competitor’s packaging.",
+          "actions": "The team helped defer printing of the design in question and checked rights in the illustration. Both design studios had bought the same image.",
+          "result": "The designer changed the layout and created a new illustration. The labels were printed in the new design, and the printer charged for rescheduling."
+        },
+        "ru": {
+          "title": "Проверка дизайна упаковки перед печатью",
+          "client_objective": "Производитель хотел избежать расходов на тираж этикеток, визуально похожих на упаковку конкурента.",
+          "actions": "Команда помогла отложить печать спорного дизайна и проверила права на иллюстрацию. Выяснилось, что обе студии приобрели одну и ту же иллюстрацию.",
+          "result": "Дизайнер переработал композицию и создал новый рисунок. Типография напечатала этикетки с новым дизайном и выставила счёт за изменение очередности печати."
+        },
+        "es": {
+          "title": "Revisión del diseño de envases antes de la impresión",
+          "client_objective": "Un fabricante quería evitar el coste de imprimir una tirada de etiquetas visualmente similares al envase de un competidor.",
+          "actions": "El equipo ayudó a aplazar la tirada y revisó los derechos sobre la ilustración. Comprobó que ambos estudios habían comprado la misma imagen.",
+          "result": "El diseñador cambió la composición y creó una ilustración nueva. La imprenta produjo las etiquetas con el nuevo diseño y cobró el cambio de turno de impresión."
+        }
+      },
+      "pages": {
+        "uk": "Інтелектуальна-власність.md#ip-03",
+        "en": "en/Інтелектуальна-власність.md#ip-03",
+        "ru": "ru/Інтелектуальна-власність.md#ip-03",
+        "es": "es/Інтелектуальна-власність.md#ip-03"
+      }
+    },
+    {
+      "id": "ip-04",
+      "reference_code": "ІВ-04",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "prior_experience_of_lawyer_responsible_for_ip_practice",
+      "descriptions": {
+        "uk": {
+          "title": "Права на програму під час купівлі продукту",
+          "client_objective": "Покупець програми хотів мати змогу самостійно підтримувати й змінювати ключовий модуль навіть після припинення роботи з підрядником.",
+          "actions": "Команда відокремила раніше створений модуль підрядника від доопрацювань, перевірила договори з працівниками й умови сторонніх бібліотек та зафіксувала винятки з передання прав.",
+          "result": "Підрядник надав ліцензію з правом змінювати код модуля. Сторони підписали угоду за погодженою ціною."
+        },
+        "en": {
+          "title": "Software rights in a product acquisition",
+          "client_objective": "The software buyer wanted to maintain and modify a key module independently if its relationship with the contractor ended.",
+          "actions": "The team separated the contractor’s pre-existing module from product-specific changes, reviewed employee agreements and third-party library terms, and documented exceptions to the rights transfer.",
+          "result": "The contractor granted a licence permitting modification of the module’s code. The parties signed the deal at the agreed price."
+        },
+        "ru": {
+          "title": "Права на программу при покупке продукта",
+          "client_objective": "Покупатель программы хотел самостоятельно поддерживать и изменять ключевой модуль даже после прекращения работы с подрядчиком.",
+          "actions": "Команда отделила ранее созданный модуль подрядчика от доработок, проверила договоры с работниками и условия сторонних библиотек и зафиксировала исключения из передачи прав.",
+          "result": "Подрядчик выдал лицензию с правом изменять код модуля. Стороны подписали сделку по согласованной цене."
+        },
+        "es": {
+          "title": "Derechos sobre el software al adquirir un producto",
+          "client_objective": "El comprador del programa quería poder mantener y modificar un módulo clave si dejaba de trabajar con el contratista.",
+          "actions": "El equipo separó el módulo preexistente del contratista de las mejoras del producto, revisó los contratos laborales y las condiciones de las bibliotecas de terceros, y documentó las excepciones a la cesión.",
+          "result": "El contratista concedió una licencia para modificar el código del módulo. Las partes firmaron la operación al precio acordado."
+        }
+      },
+      "pages": {
+        "uk": "Інтелектуальна-власність.md#ip-04",
+        "en": "en/Інтелектуальна-власність.md#ip-04",
+        "ru": "ru/Інтелектуальна-власність.md#ip-04",
+        "es": "es/Інтелектуальна-власність.md#ip-04"
+      }
+    },
+    {
+      "id": "ip-05",
+      "reference_code": "ІВ-05",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "prior_experience_of_lawyer_responsible_for_ip_practice",
+      "descriptions": {
+        "uk": {
+          "title": "Демонстрація розробки зі збереженням конфіденційності",
+          "client_objective": "Винахідник хотів показати роботу пристрою на виставці, не розкриваючи його внутрішню конструкцію до патентної перевірки.",
+          "actions": "Команда встановила, кому вже надіслали презентацію, замінила її до публікації й разом із повіреним визначила обсяг патентного пошуку. Окремо описала форму корпусу та перевірила назву.",
+          "result": "Пристрій продемонстрували без розкриття креслень. Виробник отримав запрошення на заводські випробування."
+        },
+        "en": {
+          "title": "Demonstrating a device while protecting confidentiality",
+          "client_objective": "An inventor wanted to show the device working at a trade fair without disclosing its internal design before patent review.",
+          "actions": "The team identified who had received the presentation, replaced it before publication and scoped the patent search with a patent attorney. It separately documented the casing shape and checked the name.",
+          "result": "The device was demonstrated without releasing the drawings. The manufacturer received invitations for factory trials."
+        },
+        "ru": {
+          "title": "Демонстрация разработки с сохранением конфиденциальности",
+          "client_objective": "Изобретатель хотел показать работу устройства на выставке, не раскрывая его конструкцию до патентной проверки.",
+          "actions": "Команда уточнила, кому уже направили презентацию, заменила её до публикации и вместе с поверенным определила объём патентного поиска. Отдельно описала форму корпуса и проверила название.",
+          "result": "Устройство продемонстрировали без раскрытия чертежей. Производитель получил приглашения на заводские испытания."
+        },
+        "es": {
+          "title": "Demostración de un dispositivo con protección de la confidencialidad",
+          "client_objective": "Un inventor quería demostrar el funcionamiento de un dispositivo en una feria sin divulgar su diseño interno antes de la revisión de patentes.",
+          "actions": "El equipo identificó a los destinatarios de la presentación, la sustituyó antes de su publicación y delimitó la búsqueda con un agente de patentes. También documentó la forma de la carcasa y comprobó el nombre.",
+          "result": "El dispositivo se mostró sin divulgar los planos. El fabricante recibió invitaciones para realizar pruebas en fábrica."
+        }
+      },
+      "pages": {
+        "uk": "Інтелектуальна-власність.md#ip-05",
+        "en": "en/Інтелектуальна-власність.md#ip-05",
+        "ru": "ru/Інтелектуальна-власність.md#ip-05",
+        "es": "es/Інтелектуальна-власність.md#ip-05"
+      }
+    },
+    {
+      "id": "ip-06",
+      "reference_code": "ІВ-06",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "prior_experience_of_lawyer_responsible_for_ip_practice",
+      "descriptions": {
+        "uk": {
+          "title": "Оформлення бренду в Amazon Brand Registry",
+          "client_objective": "Власник марки хотів зареєструвати бренд на платформі, оформити право компанії користуватися маркою та зберегти контроль над доступом команди.",
+          "actions": "Команда звірила назву на новій упаковці зі свідоцтвом, підготувала ліцензійний договір і допомогла підготувати матеріали до заявки.",
+          "result": "Amazon підтвердив оформлення бренду. Власник надав учасникам команди окремі доступи й перевірив, що може змінювати адміністраторів."
+        },
+        "en": {
+          "title": "Enrolment in Amazon Brand Registry",
+          "client_objective": "The mark owner wanted to enrol the brand, document the company’s right to use the mark and retain control over team access.",
+          "actions": "The team checked the name on the new packaging against the certificate, prepared a licence agreement and helped assemble the application materials.",
+          "result": "Amazon confirmed enrolment. The owner granted individual team access and checked that administrators could be replaced."
+        },
+        "ru": {
+          "title": "Регистрация бренда в Amazon Brand Registry",
+          "client_objective": "Владелец знака хотел зарегистрировать бренд на платформе, оформить право компании использовать знак и сохранить контроль над доступом команды.",
+          "actions": "Команда сверила название на новой упаковке со свидетельством, подготовила лицензионный договор и помогла собрать материалы для заявки.",
+          "result": "Amazon подтвердил регистрацию бренда. Владелец предоставил участникам команды отдельные доступы и проверил возможность смены администраторов."
+        },
+        "es": {
+          "title": "Inscripción de una marca en Amazon Brand Registry",
+          "client_objective": "El titular quería inscribir la marca, documentar el derecho de la empresa a usarla y conservar el control sobre los accesos del equipo.",
+          "actions": "El equipo cotejó el nombre en el nuevo envase con el certificado, preparó un contrato de licencia y ayudó a reunir la documentación de la solicitud.",
+          "result": "Amazon confirmó la inscripción. El titular asignó accesos individuales al equipo y comprobó que podía cambiar a los administradores."
+        }
+      },
+      "pages": {
+        "uk": "Інтелектуальна-власність.md#ip-06",
+        "en": "en/Інтелектуальна-власність.md#ip-06",
+        "ru": "ru/Інтелектуальна-власність.md#ip-06",
+        "es": "es/Інтелектуальна-власність.md#ip-06"
+      }
+    },
+    {
+      "id": "ip-07",
+      "reference_code": "ІВ-07",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "prior_experience_of_lawyer_responsible_for_ip_practice",
+      "descriptions": {
+        "uk": {
+          "title": "Захист фотографій і описів інтернет-магазину",
+          "client_objective": "Власниця магазину хотіла припинити використання скопійованого контенту на сайті продавця й торговельному майданчику, де сторінки залишалися доступними після вилучення з пошуку.",
+          "actions": "Команда зафіксувала сторінки, зібрала оригінали зйомки й договори, відокремила зображення з фотобанку та звернулася до продавця, майданчика й пошукової служби.",
+          "result": "Майданчик зняв відповідні оголошення, а продавець замінив фотографії й переписав описи на своєму сайті."
+        },
+        "en": {
+          "title": "Protecting an online store’s photographs and descriptions",
+          "client_objective": "A shop owner wanted to stop use of copied content on a seller’s site and marketplace, where pages remained accessible after removal from search results.",
+          "actions": "The team documented the pages, gathered the original photographs and agreements, separated out stock images and contacted the seller, marketplace and search service.",
+          "result": "The marketplace removed the affected listings. The seller replaced the photographs and rewrote the descriptions on its own website."
+        },
+        "ru": {
+          "title": "Защита фотографий и описаний интернет-магазина",
+          "client_objective": "Владелица магазина хотела прекратить использование скопированного контента на сайте продавца и торговой площадке, где страницы оставались доступны после исключения из поиска.",
+          "actions": "Команда зафиксировала страницы, собрала оригиналы съёмки и договоры, выделила изображения из фотобанка и обратилась к продавцу, площадке и поисковой службе.",
+          "result": "Площадка сняла соответствующие объявления, а продавец заменил фотографии и переписал описания на своём сайте."
+        },
+        "es": {
+          "title": "Protección de fotografías y descripciones de una tienda en línea",
+          "client_objective": "La propietaria quería detener el uso de contenidos copiados en la web del vendedor y en una plataforma, donde las páginas seguían accesibles tras desaparecer del buscador.",
+          "actions": "El equipo documentó las páginas, reunió las fotografías originales y los contratos, separó las imágenes de archivo y se dirigió al vendedor, a la plataforma y al buscador.",
+          "result": "La plataforma retiró los anuncios afectados y el vendedor sustituyó las fotografías y reescribió las descripciones de su web."
+        }
+      },
+      "pages": {
+        "uk": "Інтелектуальна-власність.md#ip-07",
+        "en": "en/Інтелектуальна-власність.md#ip-07",
+        "ru": "ru/Інтелектуальна-власність.md#ip-07",
+        "es": "es/Інтелектуальна-власність.md#ip-07"
+      }
+    },
+    {
+      "id": "ip-08",
+      "reference_code": "ІВ-08",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "prior_experience_of_lawyer_responsible_for_ip_practice",
+      "descriptions": {
+        "uk": {
+          "title": "Узгодження прав на музичний реліз",
+          "client_objective": "Продюсер хотів випустити запис із погодженими правами. Для колишнього учасника гурту важливим було зазначення співавторства.",
+          "actions": "Команда звірила чернетки й записи репетицій, допомогла погодити частки, винагороду й зазначення співавторів та виявила, що ліцензія на ритмічну партію не охоплювала запланованого тиражу.",
+          "result": "Гурт записав нову ритмічну партію і випустив платівку із зазначенням обох співавторів."
+        },
+        "en": {
+          "title": "Rights clearance for a music release",
+          "client_objective": "A producer wanted to release a recording with the necessary rights agreed. A former band member wanted proper co-author credit.",
+          "actions": "The team checked drafts and rehearsal recordings, helped agree shares, remuneration and credits, and identified that the licence for a rhythm part did not cover the planned pressing.",
+          "result": "The band recorded a new rhythm part and released the record with credit for both co-authors."
+        },
+        "ru": {
+          "title": "Согласование прав на музыкальный релиз",
+          "client_objective": "Продюсер хотел выпустить запись с согласованными правами. Для бывшего участника группы было важно указание соавторства.",
+          "actions": "Команда сверила черновики и записи репетиций, помогла согласовать доли, вознаграждение и указание соавторов и выявила, что лицензия на ритмическую партию не охватывала планируемый тираж.",
+          "result": "Группа записала новую ритмическую партию и выпустила пластинку с указанием обоих соавторов."
+        },
+        "es": {
+          "title": "Autorizaciones para un lanzamiento musical",
+          "client_objective": "Un productor quería publicar una grabación con los derechos acordados. Un antiguo integrante de la banda quería que se reconociera su coautoría.",
+          "actions": "El equipo revisó borradores y grabaciones de ensayos, ayudó a acordar participaciones, remuneración y créditos, y detectó que la licencia de una pista rítmica no cubría la tirada prevista.",
+          "result": "La banda grabó una nueva pista rítmica y publicó el disco acreditando a ambos coautores."
+        }
+      },
+      "pages": {
+        "uk": "Інтелектуальна-власність.md#ip-08",
+        "en": "en/Інтелектуальна-власність.md#ip-08",
+        "ru": "ru/Інтелектуальна-власність.md#ip-08",
+        "es": "es/Інтелектуальна-власність.md#ip-08"
+      }
+    },
+    {
+      "id": "ip-09",
+      "reference_code": "ІВ-09",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "prior_experience_of_lawyer_responsible_for_ip_practice",
+      "descriptions": {
+        "uk": {
+          "title": "Права на переклад, аудіокнижку й інші видання",
+          "client_objective": "Авторка й видавець хотіли видати твір іншою мовою в кількох форматах із належно оформленими правами на текст та ілюстрації.",
+          "actions": "Команда перевірила попередній видавничий договір за мовами, територіями й форматами, виділила права на ілюстрації та допомогла розділити випуск на два етапи.",
+          "result": "Польськомовна аудіокнижка вийшла першою з обкладинкою без попередніх ілюстрацій. Для друкованої й електронної версій видавець замовив нові ілюстрації."
+        },
+        "en": {
+          "title": "Rights for a translation, audiobook and other editions",
+          "client_objective": "An author and publisher wanted to release a work in another language and several formats while clearing rights to the text and illustrations.",
+          "actions": "The team reviewed the earlier publishing agreement by language, territory and format, distinguished the illustration rights and helped stage the release in two phases.",
+          "result": "The Polish-language audiobook came out first with a cover that omitted the earlier illustrations. The publisher commissioned new illustrations for the print and digital editions."
+        },
+        "ru": {
+          "title": "Права на перевод, аудиокнигу и другие издания",
+          "client_objective": "Автор и издатель хотели выпустить произведение на другом языке в нескольких форматах с оформленными правами на текст и иллюстрации.",
+          "actions": "Команда проверила прежний издательский договор по языкам, территориям и форматам, выделила права на иллюстрации и помогла разбить выпуск на два этапа.",
+          "result": "Аудиокнига на польском языке вышла первой, с обложкой без прежних иллюстраций. Для печатной и электронной версий издатель заказал новые иллюстрации."
+        },
+        "es": {
+          "title": "Derechos de traducción, audiolibro y otras ediciones",
+          "client_objective": "Una autora y una editorial querían publicar la obra en otro idioma y en varios formatos con los derechos sobre el texto y las ilustraciones resueltos.",
+          "actions": "El equipo revisó el contrato editorial anterior por idioma, territorio y formato, distinguió los derechos sobre las ilustraciones y ayudó a dividir la publicación en dos fases.",
+          "result": "El audiolibro en polaco salió primero con una portada sin las ilustraciones anteriores. La editorial encargó nuevas ilustraciones para las ediciones impresa y digital."
+        }
+      },
+      "pages": {
+        "uk": "Інтелектуальна-власність.md#ip-09",
+        "en": "en/Інтелектуальна-власність.md#ip-09",
+        "ru": "ru/Інтелектуальна-власність.md#ip-09",
+        "es": "es/Інтелектуальна-власність.md#ip-09"
+      }
+    },
+    {
+      "id": "ip-10",
+      "reference_code": "ІВ-10",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "prior_experience_of_lawyer_responsible_for_ip_practice",
+      "descriptions": {
+        "uk": {
+          "title": "Відповідь на попередню відмову щодо торговельної марки",
+          "client_objective": "Мережа кав’ярень хотіла зберегти назву й вивіски та отримати охорону марки для основних товарів і послуг.",
+          "actions": "Команда перевірила строк відповіді, зіставила перелік товарів і послуг з продажами та планами мережі й погодила його звуження. Повірений подав пояснення та уточнений перелік.",
+          "result": "Марку зареєстрували для кави та послуг кав’ярень. Мережа зберегла наявні вивіски."
+        },
+        "en": {
+          "title": "Response to a preliminary trademark refusal",
+          "client_objective": "A café chain wanted to keep its name and signage and protect the mark for its core goods and services.",
+          "actions": "The team checked the response deadline, compared the specification with actual sales and business plans, and agreed a narrower scope. Trademark counsel submitted the response and revised specification.",
+          "result": "The mark was registered for coffee and café services. The chain retained its existing signage."
+        },
+        "ru": {
+          "title": "Ответ на предварительный отказ по товарному знаку",
+          "client_objective": "Сеть кофеен хотела сохранить название и вывески и получить охрану знака для основных товаров и услуг.",
+          "actions": "Команда проверила срок ответа, сопоставила перечень товаров и услуг с продажами и планами сети и согласовала его сужение. Поверенный подал пояснения и уточнённый перечень.",
+          "result": "Знак зарегистрировали для кофе и услуг кофеен. Сеть сохранила прежние вывески."
+        },
+        "es": {
+          "title": "Respuesta a una denegación preliminar de marca",
+          "client_objective": "Una cadena de cafeterías quería conservar su nombre y sus rótulos y proteger la marca para sus productos y servicios principales.",
+          "actions": "El equipo comprobó el plazo de respuesta, contrastó la lista de productos y servicios con las ventas y los planes de la cadena y acordó reducirla. Un agente de marcas presentó las alegaciones y la lista revisada.",
+          "result": "La marca quedó registrada para café y servicios de cafetería. La cadena mantuvo sus rótulos."
+        }
+      },
+      "pages": {
+        "uk": "Інтелектуальна-власність.md#ip-10",
+        "en": "en/Інтелектуальна-власність.md#ip-10",
+        "ru": "ru/Інтелектуальна-власність.md#ip-10",
+        "es": "es/Інтелектуальна-власність.md#ip-10"
+      }
+    }
+  ]
 }

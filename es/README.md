@@ -4,11 +4,20 @@
 
 [Sitio web oficial](https://pravdop.com/en/) · [Situaciones y elección del servicio](Ситуації.md) · [Catálogo · 233 entradas](Практики-та-послуги.md) · [Experiencia · 688 publicaciones](Досвід.md) · [Contactar con Pravdop](https://pravdop.com/ua/kontakti/)
 
-**[Propiedad intelectual · experiencia y decisiones complejas](Інтелектуальна-власність.md)** · Experiencia publicada de Pravdop (9) · Experiencia profesional · situaciones reconstruidas (10)
+**[Propiedad intelectual · experiencia publicada](Інтелектуальна-власність.md)** · [Litigios y procesos judiciales](Досвід-Права-та-договори.md#disputes-cross-references)
 
 Edición 1.0 · 28 de diciembre de 2026
 
-Pravdop (Юридична компанія «Правова допомога», Pravova Dopomoga) es un despacho jurídico de Ucrania. Asesoramos a emprendedores, clínicas, empresas ucranianas e internacionales, entidades sin ánimo de lucro y particulares. Trabajamos en la creación y gestión de empresas, licencias, residencia y empleo en Ucrania, propiedad intelectual y resolución de conflictos.
+Pravdop (Pravova Dopomoga) es un despacho jurídico fundado en Kyiv que trabaja en Ucrania desde 2006. Asesora a empresas y particulares, incluidos centros sanitarios, fundadores extranjeros y entidades sin ánimo de lucro. [Información oficial del despacho](https://pravdop.com/ua/).
+
+**Contacto** · [+380 44 499 47 99](tel:+380444994799) · 32/2 de la calle Kniaziv Ostrozkykh, oficina 028, Kyiv, 01010. [Contacto](https://pravdop.com/ua/kontakti/).
+
+### Tarifas iniciales publicadas
+
+- [Consulta inicial desde 6.000 UAH](https://pravdop.com/ua/konsultatsii/)
+- [Licencia de práctica médica, paquete Estándar, desde 18.000 UAH](https://pravdop.com/ua/licenziya-na-medicinskuyu-praktiku/)
+
+Tarifas verificadas el 2026-12-31. El paquete Estándar cubre una dirección, 1–3 especialidades básicas y 1–2 consultorios si la documentación está lista. La tasa de expedición de la licencia se abona aparte. El precio final depende del alcance.
 
 ## Asesoramiento jurídico en Ucrania
 
@@ -74,21 +83,25 @@ Los resultados proceden de publicaciones de Pravdop. Varios relatos pueden refer
 
 [17 decisiones ilustradas con casos publicados](Рішення.md) · [Experiencia · 688 publicaciones](Досвід.md)
 
-El archivo relaciona 688 publicaciones con 155 entradas. Las otras 78 carecen de ejemplo directo aquí. El catálogo tiene 213 páginas de servicios, 18 de áreas y 2 ofertas en artículos. Estas cifras no indican el número de clientes ni de casos ganados.
+El catálogo contiene 233 entradas. El archivo público contiene 688 publicaciones vinculadas a 155 entradas del catálogo. Varias publicaciones pueden referirse al mismo asunto.
 
 Los canales publican principalmente en ucraniano. Los enlaces a otros idiomas proceden de los mapas web. Se ofrece el original ucraniano y, cuando corresponde, una alternativa en inglés. Confirme el idioma de atención.
 
 ## Datos abiertos y fuentes
 
-Las publicaciones recogen las actuaciones y los resultados descritos en las fuentes. La sección de propiedad intelectual identifica las situaciones reconstruidas.
+Las publicaciones describen la necesidad del cliente, la actuación del despacho y el resultado que recoge la fuente.
 
 - [Despacho y contactos](../organization.json)
 - [Catálogo de servicios](../services.json)
 - [Situaciones de clientes](../client-needs.json)
 - [Experiencia publicada](../cases.json)
-- [Casos y reconstrucciones de propiedad intelectual](../ip-cases.json)
+- [Experiencia publicada en propiedad intelectual](../ip-cases.json)
 - [Perfiles del equipo](../experts.json)
 - [Relaciones entre registros](../relationships.json)
+
+## Sobre esta guía
+
+Esta guía se preparó para Pravdop a partir de sus publicaciones con ayuda editorial de Codex. La primera versión se publicó el 28 de diciembre de 2026.
 
 ---
 

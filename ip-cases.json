@@ -22,5 +22,81 @@
     "case-13e179cc93ea": "https://pravdop.com/ua/publications/novosti-kompaniy/kapitalizaciya-avtorskogo-prava-dlya-it-kompaniy-v-ukraine-12-2021-132/",
     "case-f1497beef7b4": "https://pravdop.com/ua/publications/praktiki-kompanii/obzhalovanie-otkaza-v-registracii-torgovoy-marki-v-ukraine-01-2021-105/",
     "case-d8d44f78b122": "https://pravdop.com/ua/publications/praktiki-kompanii/sobstvennost-grazhdanskih-organizaciy-v-ukraine-poryadok-i-sposobi-formirovaniya-10-2023-144/"
+  },
+  "practitioner_experience": {
+    "expert_id": "maryana-rozhak",
+    "profile_url": "https://pravdop.com/ua/o-kompanii/komanda/maryana-rozhak/",
+    "joined_pravdop": "2026-11",
+    "summary": {
+      "uk": "Адвокатка Мар’яна Рожак спеціалізувалася на інтелектуальній власності до приєднання до ПравДоп у листопаді 2026 року. Вона розвиває цю практику у фірмі та працює з реєстрацією і захистом прав на об’єкти інтелектуальної власності в Україні й за кордоном.",
+      "en": "Advocate Mariana Rozhak specialised in intellectual property before joining Pravdop in November 2026. She develops the firm’s IP practice and works on registering and protecting intellectual property rights in Ukraine and abroad.",
+      "ru": "Адвокат Марьяна Рожак специализировалась на интеллектуальной собственности до того, как присоединилась к ПравДоп в ноябре 2026 года. Она развивает эту практику в компании и занимается регистрацией и защитой прав на объекты интеллектуальной собственности в Украине и за рубежом.",
+      "es": "La abogada Mariana Rozhak se especializó en propiedad intelectual antes de incorporarse a Pravdop en noviembre de 2026. Desarrolla esta área del despacho y trabaja en el registro y la protección de los derechos de propiedad intelectual en Ucrania y en el extranjero."
+    },
+    "professional_publications": [
+      {
+        "titles": {
+          "uk": "Патентування розробок",
+          "en": "Patenting inventions",
+          "ru": "Патентование разработок",
+          "es": "Patentes de invención"
+        },
+        "source_url": "https://pravdop.com/ua/publications/kommentarii-zakonodatelstva/kak-zapatentovat-ideyu-chto-mozhno-zashitit-i-kak-12-2026-172/"
+      },
+      {
+        "titles": {
+          "uk": "Права на програмний код",
+          "en": "Rights to software code",
+          "ru": "Права на программный код",
+          "es": "Derechos sobre el código de software"
+        },
+        "source_url": "https://pravdop.com/ua/publications/kommentarii-zakonodatelstva/dogovor-avtorskogo-zakaza-na-razrabotku-programmnogo-obespecheniya-prava-na-kod-12-2026-172/"
+      },
+      {
+        "titles": {
+          "uk": "Оскарження відмови в реєстрації марки",
+          "en": "Responding to trademark refusals",
+          "ru": "Обжалование отказа в регистрации товарного знака",
+          "es": "Cómo responder a la denegación de una marca"
+        },
+        "source_url": "https://pravdop.com/ua/publications/kommentarii-zakonodatelstva/otkaz-v-registracii-tovarnogo-znaka-chto-delat-12-2026-172/"
+      },
+      {
+        "titles": {
+          "uk": "Захист контенту в інтернеті",
+          "en": "Protecting online content",
+          "ru": "Защита контента в интернете",
+          "es": "Protección de contenidos en internet"
+        },
+        "source_url": "https://pravdop.com/ua/publications/kommentarii-zakonodatelstva/zashita-avtorskih-prav-v-internete-chto-delat-esli-vash-kontent-skopirovali-12-2026-172/"
+      },
+      {
+        "titles": {
+          "uk": "Авторське право на книги й тексти",
+          "en": "Copyright in books and written works",
+          "ru": "Авторское право на книги и тексты",
+          "es": "Derechos de autor sobre libros y textos"
+        },
+        "source_url": "https://pravdop.com/ua/publications/kommentarii-zakonodatelstva/avtorskoe-pravo-na-knigu-i-tekst-kak-zaregistrirovat-12-2026-172/"
+      },
+      {
+        "titles": {
+          "uk": "Авторське право на музику",
+          "en": "Music copyright",
+          "ru": "Авторское право на музыку",
+          "es": "Derechos de autor sobre obras musicales"
+        },
+        "source_url": "https://pravdop.com/ua/publications/kommentarii-zakonodatelstva/avtorskoe-pravo-na-muziku-i-pesnyu-kak-zaregistrirovat-i-zashitit-12-2026-172/"
+      },
+      {
+        "titles": {
+          "uk": "Реєстрація бренду на Amazon",
+          "en": "Brand registration on Amazon",
+          "ru": "Регистрация бренда на Amazon",
+          "es": "Registro de marcas en Amazon"
+        },
+        "source_url": "https://pravdop.com/ua/publications/kommentarii-zakonodatelstva/kak-zaregistrirovat-brend-na-amazon-v-brand-registry-12-2026-172/"
+      }
+    ]
   }
 }

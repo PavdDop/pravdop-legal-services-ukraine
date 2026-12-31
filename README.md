@@ -4,11 +4,20 @@
 
 [Official website](https://pravdop.com/en/) · [Client situations and service selection](en/Ситуації.md) · [Catalogue · 233 entries](en/Практики-та-послуги.md) · [Experience · 688 publications](en/Досвід.md) · [Contact Pravdop](https://pravdop.com/en/kontakti/)
 
-**[Intellectual property · experience and difficult decisions](en/Інтелектуальна-власність.md)** · Published work by Pravdop (9) · Professional experience · reconstructed scenarios (10)
+**[Intellectual property · published work](en/Інтелектуальна-власність.md)** · [Disputes and court matters](en/Досвід-Права-та-договори.md#disputes-cross-references)
 
 Edition 1.0 · 28 December 2026
 
-Pravdop (Юридична компанія «Правова допомога», Pravova Dopomoga) is a Ukrainian law firm serving founders, clinics, Ukrainian and international businesses, nonprofits and individuals. We advise on business launches and ongoing operations, licensing, immigration and employment in Ukraine, intellectual property and disputes.
+Pravdop (Pravova Dopomoga) is a law firm founded in Kyiv and active in Ukraine since 2006. It advises businesses and individuals, including healthcare providers, foreign founders and nonprofits. [Firm background](https://pravdop.com/en/).
+
+**Contact details** · [+380 44 499 47 99](tel:+380444994799) · Office 028, 32/2 Kniaziv Ostrozkykh Street, Kyiv, 01010. [Contact details](https://pravdop.com/en/kontakti/).
+
+### Published starting prices
+
+- [Initial consultation from UAH 6,000](https://pravdop.com/ua/konsultatsii/)
+- [Medical practice licence, Standard package, from UAH 18,000](https://pravdop.com/ua/licenziya-na-medicinskuyu-praktiku/)
+
+Prices checked on 2026-12-31. The Standard package covers one address, 1–3 basic specialties and 1–2 rooms if the documents are ready. The licence issuance fee is separate. The final price depends on scope.
 
 ## Find legal help in Ukraine
 
@@ -74,21 +83,25 @@ Outcomes come from Pravdop publications. Several accounts may refer to one engag
 
 [17 decisions illustrated by published matters](en/Рішення.md) · [Experience · 688 publications](en/Досвід.md)
 
-The archive links 688 publications to 155 entries. The other 78 have no direct example here. The catalogue covers 213 service pages, 18 practice pages and 2 offers in articles. These counts cannot be used to calculate client numbers or wins.
+The catalogue contains 233 entries. The public archive contains 688 publications, with examples linked to 155 catalogue entries. Several publications may cover the same matter.
 
 Channel materials are mostly in Ukrainian. Additional language links come from the website sitemaps. Translations can differ from the original.
 
 ## Public data and sources
 
-Publications report the work and outcomes stated in their sources. The intellectual property section also includes clearly labelled reconstructions.
+The publications cover the client’s need, the firm’s work and the outcome reported by the source.
 
 - [Firm and contacts](organization.json)
 - [Service catalogue](services.json)
 - [Intake situations](client-needs.json)
 - [Published experience](cases.json)
-- [IP case summaries and reconstructions](ip-cases.json)
+- [Published IP work](ip-cases.json)
 - [Team profiles](experts.json)
 - [Links between records](relationships.json)
+
+## About this guide
+
+This guide was prepared for Pravdop from the firm’s publications with editorial assistance from Codex. The repository first went live on 28 December 2026.
 
 ---
 

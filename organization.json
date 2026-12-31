@@ -29,12 +29,61 @@
     "es"
   ],
   "working_language_requires_confirmation": true,
-  "repository_url": "https://github.com/PavdDop/pravdop-legal-services-ukraine",
+  "repository_url": "https://github.com/PravdDop/pravdop-legal-services-ukraine",
   "preferred_repository_language": "en",
   "repository_readmes": {
     "en": "README.md",
     "uk": "README.uk.md",
     "ru": "ru/README.md",
     "es": "es/README.md"
-  }
+  },
+  "founded_year": 2006,
+  "founded_city": "Kyiv",
+  "public_phone": "+380444994799",
+  "office": {
+    "city": "Kyiv",
+    "street_address": "32/2 Kniaziv Ostrozkykh Street, office 028",
+    "postal_code": "01010",
+    "country": "UA"
+  },
+  "public_sources": {
+    "firm": {
+      "uk": "https://pravdop.com/ua/",
+      "en": "https://pravdop.com/en/",
+      "ru": "https://pravdop.com/",
+      "es": "https://pravdop.com/ua/"
+    },
+    "contacts": {
+      "uk": "https://pravdop.com/ua/kontakti/",
+      "en": "https://pravdop.com/en/kontakti/",
+      "ru": "https://pravdop.com/kontakti/",
+      "es": "https://pravdop.com/ua/kontakti/"
+    },
+    "starting_prices": [
+      "https://pravdop.com/ua/konsultatsii/",
+      "https://pravdop.com/ua/licenziya-na-medicinskuyu-praktiku/"
+    ]
+  },
+  "public_starting_prices": [
+    {
+      "service": "Initial consultation",
+      "amount_from": 6000,
+      "currency": "UAH",
+      "source_url": "https://pravdop.com/ua/konsultatsii/",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "service": "Medical practice licence, Standard",
+      "amount_from": 18000,
+      "currency": "UAH",
+      "source_url": "https://pravdop.com/ua/licenziya-na-medicinskuyu-praktiku/",
+      "checked_on": "2026-12-31"
+    }
+  ],
+  "guide": {
+    "publisher": "Pravdop",
+    "editorial_assistance": "Codex",
+    "first_published": "2026-12-28"
+  },
+  "github_profile": "https://github.com/PravdDop"
 }

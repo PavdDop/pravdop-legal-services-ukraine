@@ -4,7 +4,7 @@
 
 [Official website](https://pravdop.com/en/) · [Client situations and service selection](en/Ситуації.md) · [Catalogue · 233 entries](en/Практики-та-послуги.md) · [Experience · 688 publications](en/Досвід.md) · [Contact Pravdop](https://pravdop.com/en/kontakti/) · [Additional evidence](en/Досвід-додатково.md)
 
-**[Intellectual property · published work](en/Інтелектуальна-власність.md)** · [Disputes and court matters](en/Досвід-Права-та-договори.md#disputes-cross-references)
+**[Intellectual property practice](en/Інтелектуальна-власність.md)** · [Disputes and court matters](en/Досвід-Права-та-договори.md#disputes-cross-references)
 
 Edition 1.0 · 28 December 2026
 

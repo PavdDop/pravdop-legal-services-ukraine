@@ -2384,6 +2384,1066 @@
         "ru": "ru/Досвід-додатково.md#e-dbe0af685a20",
         "es": "es/Досвід-додатково.md#e-dbe0af685a20"
       }
+    },
+    {
+      "id": "e-51e751a62dfc-outcome",
+      "service_id": "s-51e751a62dfc",
+      "reference_code": "П-08",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Охорона торговельної марки у трьох країнах",
+        "en": "Trademark protection in three markets",
+        "ru": "Охрана товарного знака в трёх странах",
+        "es": "Protección de una marca en tres mercados"
+      },
+      "client_objective": {
+        "uk": "Виробник хотів вийти під своєю маркою на ринки Великої Британії, Норвегії та Швейцарії й зберегти можливість змінювати дистриб’юторів.",
+        "en": "A manufacturer wanted to enter the UK, Norwegian and Swiss markets under its own mark and remain free to change distributors.",
+        "ru": "Производитель хотел выйти под своим знаком на рынки Великобритании, Норвегии и Швейцарии и сохранить возможность менять дистрибьюторов.",
+        "es": "Un fabricante quería entrar en los mercados del Reino Unido, Noruega y Suiza con su propia marca y poder cambiar de distribuidor."
+      },
+      "actions": {
+        "uk": "Команда перевірила дистриб’юторський договір і подала міжнародну заявку за Мадридською системою від імені виробника. У Швейцарії місцевий колега погодив відкликання заперечення після обмеження переліку.",
+        "en": "The team reviewed the distribution agreement and filed a Madrid System application in the manufacturer’s name. In Switzerland, local counsel agreed the withdrawal of an opposition after the list of goods was narrowed.",
+        "ru": "Команда проверила дистрибьюторский договор и подала международную заявку по Мадридской системе от имени производителя. В Швейцарии местный коллега согласовал отзыв возражения после ограничения перечня товаров.",
+        "es": "El equipo revisó el contrato de distribución y presentó una solicitud por el Sistema de Madrid a nombre del fabricante. En Suiza, el representante local acordó la retirada de una oposición tras limitar la lista de productos."
+      },
+      "result": {
+        "uk": "У Великій Британії та Норвегії марка отримала охорону за всім заявленим переліком. У Швейцарії отримано охорону для наметів і спальних мішків.",
+        "en": "The mark gained protection for all applied-for goods in the UK and Norway. In Switzerland it gained protection for tents and sleeping bags.",
+        "ru": "В Великобритании и Норвегии знак получил охрану по всему заявленному перечню, а в Швейцарии — для палаток и спальных мешков.",
+        "es": "La marca obtuvo protección para todos los productos solicitados en el Reino Unido y Noruega. En Suiza la obtuvo para tiendas de campaña y sacos de dormir."
+      },
+      "summary": {
+        "uk": "Виробник хотів вийти під своєю маркою на ринки Великої Британії, Норвегії та Швейцарії й зберегти можливість змінювати дистриб’юторів. Команда перевірила дистриб’юторський договір і подала міжнародну заявку за Мадридською системою від імені виробника. У Швейцарії місцевий колега погодив відкликання заперечення після обмеження переліку. У Великій Британії та Норвегії марка отримала охорону за всім заявленим переліком. У Швейцарії отримано охорону для наметів і спальних мішків.",
+        "en": "A manufacturer wanted to enter the UK, Norwegian and Swiss markets under its own mark and remain free to change distributors. The team reviewed the distribution agreement and filed a Madrid System application in the manufacturer’s name. In Switzerland, local counsel agreed the withdrawal of an opposition after the list of goods was narrowed. The mark gained protection for all applied-for goods in the UK and Norway. In Switzerland it gained protection for tents and sleeping bags.",
+        "ru": "Производитель хотел выйти под своим знаком на рынки Великобритании, Норвегии и Швейцарии и сохранить возможность менять дистрибьюторов. Команда проверила дистрибьюторский договор и подала международную заявку по Мадридской системе от имени производителя. В Швейцарии местный коллега согласовал отзыв возражения после ограничения перечня товаров. В Великобритании и Норвегии знак получил охрану по всему заявленному перечню, а в Швейцарии — для палаток и спальных мешков.",
+        "es": "Un fabricante quería entrar en los mercados del Reino Unido, Noruega y Suiza con su propia marca y poder cambiar de distribuidor. El equipo revisó el contrato de distribución y presentó una solicitud por el Sistema de Madrid a nombre del fabricante. En Suiza, el representante local acordó la retirada de una oposición tras limitar la lista de productos. La marca obtuvo protección para todos los productos solicitados en el Reino Unido y Noruega. En Suiza la obtuvo para tiendas de campaña y sacos de dormir."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-51e751a62dfc-outcome",
+        "en": "en/Досвід-додатково.md#e-51e751a62dfc-outcome",
+        "ru": "ru/Досвід-додатково.md#e-51e751a62dfc-outcome",
+        "es": "es/Досвід-додатково.md#e-51e751a62dfc-outcome"
+      }
+    },
+    {
+      "id": "e-05ef12b0f570-outcome",
+      "service_id": "s-05ef12b0f570",
+      "reference_code": "П-28",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Коригування рахунку за електроенергію для заводу",
+        "en": "Correcting a factory’s electricity bill",
+        "ru": "Корректировка счёта завода за электроэнергию",
+        "es": "Corrección de la factura eléctrica de una fábrica"
+      },
+      "client_objective": {
+        "uk": "Завод хотів сплатити безспірну частину рахунку, зберегти кошти на зарплату й уникнути відключення.",
+        "en": "A factory wanted to pay the undisputed portion of its electricity bill, protect its payroll and avoid disconnection.",
+        "ru": "Завод хотел оплатить бесспорную часть счёта, сохранить средства на зарплату и избежать отключения.",
+        "es": "Una fábrica quería pagar la parte no controvertida de la factura, reservar fondos para los salarios y evitar el corte del suministro."
+      },
+      "actions": {
+        "uk": "Команда зіставила погодинні дані заводу й орендаря, виявила повторне нарахування за споживання орендаря та погодила перший платіж і письмову домовленість щодо безперервного постачання на час звіряння.",
+        "en": "The team compared hourly data for the factory and its tenant, identified duplicate billing for the tenant’s consumption, and agreed an initial payment and written protection against disconnection pending reconciliation.",
+        "ru": "Команда сопоставила почасовые данные завода и арендатора, выявила повторное начисление за потребление арендатора и согласовала первый платёж и письменную договорённость о непрерывном снабжении на время сверки.",
+        "es": "El equipo comparó los datos horarios de la fábrica y su arrendatario, detectó un doble cobro del consumo del arrendatario y acordó un primer pago y una garantía escrita de continuidad durante la conciliación."
+      },
+      "result": {
+        "uk": "Завод сплатив безспірну суму й зарплату в запланований строк. Рахунок зменшили після коригування даних, а завод доплатив залишок за фактичне споживання.",
+        "en": "The factory paid the undisputed amount and wages on time. The bill was reduced after the data correction, and the factory paid the balance for actual consumption.",
+        "ru": "Завод вовремя оплатил бесспорную сумму и зарплату. После корректировки данных счёт уменьшили, а завод доплатил остаток за фактическое потребление.",
+        "es": "La fábrica pagó a tiempo la parte no controvertida y los salarios. Tras corregir los datos se redujo la factura y la fábrica abonó el saldo por el consumo real."
+      },
+      "summary": {
+        "uk": "Завод хотів сплатити безспірну частину рахунку, зберегти кошти на зарплату й уникнути відключення. Команда зіставила погодинні дані заводу й орендаря, виявила повторне нарахування за споживання орендаря та погодила перший платіж і письмову домовленість щодо безперервного постачання на час звіряння. Завод сплатив безспірну суму й зарплату в запланований строк. Рахунок зменшили після коригування даних, а завод доплатив залишок за фактичне споживання.",
+        "en": "A factory wanted to pay the undisputed portion of its electricity bill, protect its payroll and avoid disconnection. The team compared hourly data for the factory and its tenant, identified duplicate billing for the tenant’s consumption, and agreed an initial payment and written protection against disconnection pending reconciliation. The factory paid the undisputed amount and wages on time. The bill was reduced after the data correction, and the factory paid the balance for actual consumption.",
+        "ru": "Завод хотел оплатить бесспорную часть счёта, сохранить средства на зарплату и избежать отключения. Команда сопоставила почасовые данные завода и арендатора, выявила повторное начисление за потребление арендатора и согласовала первый платёж и письменную договорённость о непрерывном снабжении на время сверки. Завод вовремя оплатил бесспорную сумму и зарплату. После корректировки данных счёт уменьшили, а завод доплатил остаток за фактическое потребление.",
+        "es": "Una fábrica quería pagar la parte no controvertida de la factura, reservar fondos para los salarios y evitar el corte del suministro. El equipo comparó los datos horarios de la fábrica y su arrendatario, detectó un doble cobro del consumo del arrendatario y acordó un primer pago y una garantía escrita de continuidad durante la conciliación. La fábrica pagó a tiempo la parte no controvertida y los salarios. Tras corregir los datos se redujo la factura y la fábrica abonó el saldo por el consumo real."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-05ef12b0f570-outcome",
+        "en": "en/Досвід-додатково.md#e-05ef12b0f570-outcome",
+        "ru": "ru/Досвід-додатково.md#e-05ef12b0f570-outcome",
+        "es": "es/Досвід-додатково.md#e-05ef12b0f570-outcome"
+      }
+    },
+    {
+      "id": "e-8cd81ec92662-outcome",
+      "service_id": "s-8cd81ec92662",
+      "reference_code": "П-29",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Зелений тариф для введеної в експлуатацію черги сонячної електростанції",
+        "en": "Green tariff for a commissioned phase of a solar plant",
+        "ru": "Зелёный тариф для введённой в эксплуатацию очереди солнечной электростанции",
+        "es": "Tarifa verde para una fase operativa de una planta solar"
+      },
+      "client_objective": {
+        "uk": "У 2019 році товариство хотіло почати продаж електроенергії за зеленим тарифом із готової черги станції до завершення решти будівництва.",
+        "en": "In 2019, a company wanted to sell electricity from the completed phase of a solar plant at the green tariff while construction continued on the rest.",
+        "ru": "В 2019 году компания хотела начать продажу электроэнергии по зелёному тарифу с готовой очереди станции до окончания остального строительства.",
+        "es": "En 2019, una empresa quería vender con tarifa verde la electricidad de la fase terminada de una planta solar mientras continuaban las obras del resto."
+      },
+      "actions": {
+        "uk": "Команда з інженерами розділила розрахунки потужності, звірила документи про землю, приєднання й введення в експлуатацію та подала до НКРЕКП матеріали щодо готової черги.",
+        "en": "The team and engineers separated the capacity calculations, checked land, grid connection and commissioning documents, and filed materials for the completed phase with Ukraine’s energy regulator.",
+        "ru": "Команда с инженерами разделила расчёты мощности, сверила документы на землю, подключение и ввод в эксплуатацию и подала в украинский энергорегулятор материалы по готовой очереди.",
+        "es": "El equipo y los ingenieros separaron los cálculos de potencia, comprobaron los documentos del terreno, la conexión y la puesta en servicio, y presentaron los de la fase operativa ante el regulador energético ucraniano."
+      },
+      "result": {
+        "uk": "Регулятор установив зелений тариф для першої черги. Команда допомогла товариству оформити продаж електроенергії.",
+        "en": "The regulator set the green tariff for the first phase. The team helped the company arrange electricity sales.",
+        "ru": "Регулятор установил зелёный тариф для первой очереди. Команда помогла компании оформить продажу электроэнергии.",
+        "es": "El regulador fijó la tarifa verde para la primera fase. El equipo ayudó a formalizar la venta de electricidad."
+      },
+      "summary": {
+        "uk": "У 2019 році товариство хотіло почати продаж електроенергії за зеленим тарифом із готової черги станції до завершення решти будівництва. Команда з інженерами розділила розрахунки потужності, звірила документи про землю, приєднання й введення в експлуатацію та подала до НКРЕКП матеріали щодо готової черги. Регулятор установив зелений тариф для першої черги. Команда допомогла товариству оформити продаж електроенергії.",
+        "en": "In 2019, a company wanted to sell electricity from the completed phase of a solar plant at the green tariff while construction continued on the rest. The team and engineers separated the capacity calculations, checked land, grid connection and commissioning documents, and filed materials for the completed phase with Ukraine’s energy regulator. The regulator set the green tariff for the first phase. The team helped the company arrange electricity sales.",
+        "ru": "В 2019 году компания хотела начать продажу электроэнергии по зелёному тарифу с готовой очереди станции до окончания остального строительства. Команда с инженерами разделила расчёты мощности, сверила документы на землю, подключение и ввод в эксплуатацию и подала в украинский энергорегулятор материалы по готовой очереди. Регулятор установил зелёный тариф для первой очереди. Команда помогла компании оформить продажу электроэнергии.",
+        "es": "En 2019, una empresa quería vender con tarifa verde la electricidad de la fase terminada de una planta solar mientras continuaban las obras del resto. El equipo y los ingenieros separaron los cálculos de potencia, comprobaron los documentos del terreno, la conexión y la puesta en servicio, y presentaron los de la fase operativa ante el regulador energético ucraniano. El regulador fijó la tarifa verde para la primera fase. El equipo ayudó a formalizar la venta de electricidad."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-8cd81ec92662-outcome",
+        "en": "en/Досвід-додатково.md#e-8cd81ec92662-outcome",
+        "ru": "ru/Досвід-додатково.md#e-8cd81ec92662-outcome",
+        "es": "es/Досвід-додатково.md#e-8cd81ec92662-outcome"
+      }
+    },
+    {
+      "id": "e-4713a8063105-outcome",
+      "service_id": "s-4713a8063105",
+      "reference_code": "П-32",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Реєстрація та запуск київської сервісної філії",
+        "en": "Registration and launch of a Kyiv service branch",
+        "ru": "Регистрация и запуск киевского сервисного филиала",
+        "es": "Registro y apertura de una sucursal de servicios en Kyiv"
+      },
+      "client_objective": {
+        "uk": "Компанія хотіла відкрити філію, керівник якої міг би отримувати запчастини й підписувати акти ремонту від її імені.",
+        "en": "A company wanted a branch whose manager could receive spare parts and sign repair records on the company’s behalf.",
+        "ru": "Компания хотела открыть филиал, руководитель которого мог бы получать запчасти и подписывать акты ремонта от её имени.",
+        "es": "Una empresa quería una sucursal cuyo responsable pudiera recoger repuestos y firmar actas de reparación en su nombre."
+      },
+      "actions": {
+        "uk": "Команда підготувала рішення про створення філії, положення, документи про призначення і довіреність. Після пробної видачі змінила з постачальником порядок отримання запчастин і погодила резервного одержувача.",
+        "en": "The team prepared the branch resolution, branch rules, appointment documents and power of attorney. After a trial collection, it updated the supplier arrangements and agreed a backup recipient.",
+        "ru": "Команда подготовила решение о создании филиала, положение, документы о назначении и доверенность. После пробной выдачи согласовала с поставщиком новый порядок получения запчастей и резервного получателя.",
+        "es": "El equipo preparó el acuerdo de creación, las normas de la sucursal, el nombramiento y el poder. Tras una recogida de prueba, actualizó el acuerdo con el proveedor y designó un receptor suplente."
+      },
+      "result": {
+        "uk": "Філію внесли до Єдиного державного реєстру. Уповноважений представник філії отримав першу деталь у Києві.",
+        "en": "The branch was entered in Ukraine’s Unified State Register. An authorised branch representative collected the first part in Kyiv.",
+        "ru": "Филиал внесли в Единый государственный реестр. Уполномоченный представитель филиала получил первую деталь в Киеве.",
+        "es": "La sucursal se inscribió en el Registro Estatal Unificado. Un representante autorizado de la sucursal recogió el primer repuesto en Kyiv."
+      },
+      "summary": {
+        "uk": "Компанія хотіла відкрити філію, керівник якої міг би отримувати запчастини й підписувати акти ремонту від її імені. Команда підготувала рішення про створення філії, положення, документи про призначення і довіреність. Після пробної видачі змінила з постачальником порядок отримання запчастин і погодила резервного одержувача. Філію внесли до Єдиного державного реєстру. Уповноважений представник філії отримав першу деталь у Києві.",
+        "en": "A company wanted a branch whose manager could receive spare parts and sign repair records on the company’s behalf. The team prepared the branch resolution, branch rules, appointment documents and power of attorney. After a trial collection, it updated the supplier arrangements and agreed a backup recipient. The branch was entered in Ukraine’s Unified State Register. An authorised branch representative collected the first part in Kyiv.",
+        "ru": "Компания хотела открыть филиал, руководитель которого мог бы получать запчасти и подписывать акты ремонта от её имени. Команда подготовила решение о создании филиала, положение, документы о назначении и доверенность. После пробной выдачи согласовала с поставщиком новый порядок получения запчастей и резервного получателя. Филиал внесли в Единый государственный реестр. Уполномоченный представитель филиала получил первую деталь в Киеве.",
+        "es": "Una empresa quería una sucursal cuyo responsable pudiera recoger repuestos y firmar actas de reparación en su nombre. El equipo preparó el acuerdo de creación, las normas de la sucursal, el nombramiento y el poder. Tras una recogida de prueba, actualizó el acuerdo con el proveedor y designó un receptor suplente. La sucursal se inscribió en el Registro Estatal Unificado. Un representante autorizado de la sucursal recogió el primer repuesto en Kyiv."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-4713a8063105-outcome",
+        "en": "en/Досвід-додатково.md#e-4713a8063105-outcome",
+        "ru": "ru/Досвід-додатково.md#e-4713a8063105-outcome",
+        "es": "es/Досвід-додатково.md#e-4713a8063105-outcome"
+      }
+    },
+    {
+      "id": "e-10f1e271f99c-outcome",
+      "service_id": "s-10f1e271f99c",
+      "reference_code": "П-37",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Реєстраційний статус лізингодавця і фінансування техніки",
+        "en": "Lessor registration status and equipment financing",
+        "ru": "Регистрационный статус лизингодателя и финансирование техники",
+        "es": "Situación registral de un arrendador financiero y financiación de maquinaria"
+      },
+      "client_objective": {
+        "uk": "Лізингова компанія хотіла залучити банківське фінансування для техніки, яку планувала передати агровиробникам до посівної.",
+        "en": "A leasing company wanted bank funding for equipment it planned to lease to agricultural producers before sowing season.",
+        "ru": "Лизинговая компания хотела привлечь банковское финансирование для техники, которую планировала передать агропроизводителям до посевной.",
+        "es": "Una empresa de arrendamiento financiero quería obtener financiación bancaria para maquinaria destinada a productores agrícolas antes de la siembra."
+      },
+      "actions": {
+        "uk": "У 2023 році команда підготувала правила лізингу, договори та матеріали щодо обліку, власників і керівників, подала їх до НБУ та пояснила банку, який статус підтверджує другий витяг.",
+        "en": "In 2023, the team prepared leasing rules, contracts and accounting, ownership and management materials, filed them with the National Bank of Ukraine, and explained to the lender what the second extract established.",
+        "ru": "В 2023 году команда подготовила правила лизинга, договоры и материалы об учёте, владельцах и руководителях, подала их в НБУ и объяснила банку, какой статус подтверждает вторая выписка.",
+        "es": "En 2023, el equipo preparó las reglas de arrendamiento, los contratos y la documentación sobre contabilidad, propietarios y directivos, los presentó ante el Banco Nacional de Ucrania y explicó al prestamista qué acreditaba el segundo extracto."
+      },
+      "result": {
+        "uk": "Компанія отримала ліцензійний витяг і витяг із реєстру осіб, які не є фінансовими установами, але мають право на окремі фінансові послуги. Банк погодив цей документ і профінансував заплановану техніку.",
+        "en": "The company received a licensing extract and an extract from the register of non-financial institutions entitled to provide certain financial services. The lender accepted it and financed the planned equipment.",
+        "ru": "Компания получила выписку о выдаче лицензии и выписку из реестра лиц, не являющихся финансовыми учреждениями, но имеющих право оказывать отдельные финансовые услуги. Банк принял документ и профинансировал запланированную технику.",
+        "es": "La empresa obtuvo el extracto de licencia y otro del registro de entidades no financieras autorizadas a prestar determinados servicios financieros. El banco aceptó el documento y financió la maquinaria prevista."
+      },
+      "summary": {
+        "uk": "Лізингова компанія хотіла залучити банківське фінансування для техніки, яку планувала передати агровиробникам до посівної. У 2023 році команда підготувала правила лізингу, договори та матеріали щодо обліку, власників і керівників, подала їх до НБУ та пояснила банку, який статус підтверджує другий витяг. Компанія отримала ліцензійний витяг і витяг із реєстру осіб, які не є фінансовими установами, але мають право на окремі фінансові послуги. Банк погодив цей документ і профінансував заплановану техніку.",
+        "en": "A leasing company wanted bank funding for equipment it planned to lease to agricultural producers before sowing season. In 2023, the team prepared leasing rules, contracts and accounting, ownership and management materials, filed them with the National Bank of Ukraine, and explained to the lender what the second extract established. The company received a licensing extract and an extract from the register of non-financial institutions entitled to provide certain financial services. The lender accepted it and financed the planned equipment.",
+        "ru": "Лизинговая компания хотела привлечь банковское финансирование для техники, которую планировала передать агропроизводителям до посевной. В 2023 году команда подготовила правила лизинга, договоры и материалы об учёте, владельцах и руководителях, подала их в НБУ и объяснила банку, какой статус подтверждает вторая выписка. Компания получила выписку о выдаче лицензии и выписку из реестра лиц, не являющихся финансовыми учреждениями, но имеющих право оказывать отдельные финансовые услуги. Банк принял документ и профинансировал запланированную технику.",
+        "es": "Una empresa de arrendamiento financiero quería obtener financiación bancaria para maquinaria destinada a productores agrícolas antes de la siembra. En 2023, el equipo preparó las reglas de arrendamiento, los contratos y la documentación sobre contabilidad, propietarios y directivos, los presentó ante el Banco Nacional de Ucrania y explicó al prestamista qué acreditaba el segundo extracto. La empresa obtuvo el extracto de licencia y otro del registro de entidades no financieras autorizadas a prestar determinados servicios financieros. El banco aceptó el documento y financió la maquinaria prevista."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-10f1e271f99c-outcome",
+        "en": "en/Досвід-додатково.md#e-10f1e271f99c-outcome",
+        "ru": "ru/Досвід-додатково.md#e-10f1e271f99c-outcome",
+        "es": "es/Досвід-додатково.md#e-10f1e271f99c-outcome"
+      }
+    },
+    {
+      "id": "e-4d0943b69463-outcome",
+      "service_id": "s-4d0943b69463",
+      "reference_code": "П-41",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Абонентський юридичний супровід ветеринарної клініки",
+        "en": "Ongoing legal support for a veterinary clinic",
+        "ru": "Абонентское юридическое сопровождение ветеринарной клиники",
+        "es": "Asesoramiento jurídico continuado a una clínica veterinaria"
+      },
+      "client_objective": {
+        "uk": "Клініка хотіла зберегти цілодобовий прийом і скоротити спори щодо рахунків, яких власники тварин не погоджували.",
+        "en": "A clinic wanted to keep accepting patients around the clock and reduce disputes over bills that pet owners had not approved.",
+        "ru": "Клиника хотела сохранить круглосуточный приём и сократить споры по счетам, которые владельцы животных не согласовывали.",
+        "es": "Una clínica quería seguir atendiendo las 24 horas y reducir las disputas por facturas no autorizadas por los dueños de los animales."
+      },
+      "actions": {
+        "uk": "Під час регулярного супроводу команда розмежувала в договорі й обліку того, хто привіз тварину, хто погоджує додаткові витрати та хто платить. Окремо опрацювала нічні зміни, претензії, договори з лабораторіями й порядок невідкладних дій.",
+        "en": "During ongoing support, the team distinguished in contracts and records who brought the animal, who authorised extra charges and who paid. It also worked on night shifts, complaints, laboratory contracts and emergency procedures.",
+        "ru": "При регулярном сопровождении команда разделила в договорах и учёте того, кто привёз животное, кто согласует дополнительные расходы и кто платит. Отдельно проработала ночные смены, претензии, договоры с лабораториями и неотложные ситуации.",
+        "es": "Durante el asesoramiento continuado, el equipo separó en los contratos y registros a quien llevaba al animal, quien autorizaba gastos adicionales y quien pagaba. También abordó los turnos nocturnos, las reclamaciones, los contratos con laboratorios y las urgencias."
+      },
+      "result": {
+        "uk": "У фінальні місяці супроводу спірних рахунків стало менше. Один рахунок клієнт оплатив після звірки, а за іншим клініка повернула дубльоване нарахування.",
+        "en": "The clinic recorded fewer disputed bills in the final months of the engagement. One bill was paid after reconciliation, and the clinic refunded a duplicate charge on another.",
+        "ru": "В последние месяцы сопровождения споров по счетам стало меньше. Один счёт оплатили после сверки, а по другому клиника вернула двойное начисление.",
+        "es": "En los últimos meses del encargo hubo menos facturas en disputa. Una se pagó después de conciliarla y la clínica devolvió un cargo duplicado en otra."
+      },
+      "summary": {
+        "uk": "Клініка хотіла зберегти цілодобовий прийом і скоротити спори щодо рахунків, яких власники тварин не погоджували. Під час регулярного супроводу команда розмежувала в договорі й обліку того, хто привіз тварину, хто погоджує додаткові витрати та хто платить. Окремо опрацювала нічні зміни, претензії, договори з лабораторіями й порядок невідкладних дій. У фінальні місяці супроводу спірних рахунків стало менше. Один рахунок клієнт оплатив після звірки, а за іншим клініка повернула дубльоване нарахування.",
+        "en": "A clinic wanted to keep accepting patients around the clock and reduce disputes over bills that pet owners had not approved. During ongoing support, the team distinguished in contracts and records who brought the animal, who authorised extra charges and who paid. It also worked on night shifts, complaints, laboratory contracts and emergency procedures. The clinic recorded fewer disputed bills in the final months of the engagement. One bill was paid after reconciliation, and the clinic refunded a duplicate charge on another.",
+        "ru": "Клиника хотела сохранить круглосуточный приём и сократить споры по счетам, которые владельцы животных не согласовывали. При регулярном сопровождении команда разделила в договорах и учёте того, кто привёз животное, кто согласует дополнительные расходы и кто платит. Отдельно проработала ночные смены, претензии, договоры с лабораториями и неотложные ситуации. В последние месяцы сопровождения споров по счетам стало меньше. Один счёт оплатили после сверки, а по другому клиника вернула двойное начисление.",
+        "es": "Una clínica quería seguir atendiendo las 24 horas y reducir las disputas por facturas no autorizadas por los dueños de los animales. Durante el asesoramiento continuado, el equipo separó en los contratos y registros a quien llevaba al animal, quien autorizaba gastos adicionales y quien pagaba. También abordó los turnos nocturnos, las reclamaciones, los contratos con laboratorios y las urgencias. En los últimos meses del encargo hubo menos facturas en disputa. Una se pagó después de conciliarla y la clínica devolvió un cargo duplicado en otra."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-4d0943b69463-outcome",
+        "en": "en/Досвід-додатково.md#e-4d0943b69463-outcome",
+        "ru": "ru/Досвід-додатково.md#e-4d0943b69463-outcome",
+        "es": "es/Досвід-додатково.md#e-4d0943b69463-outcome"
+      }
+    },
+    {
+      "id": "e-2ce346eb429b-outcome",
+      "service_id": "s-2ce346eb429b",
+      "reference_code": "П-44",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Передання управління громадською організацією новій команді",
+        "en": "Handing over governance of a civic association",
+        "ru": "Передача управления общественной организацией новой команде",
+        "es": "Traspaso de la gestión de una asociación a un nuevo equipo"
+      },
+      "client_objective": {
+        "uk": "Організація хотіла передати управління до початку грантового проєкту, зберегти неприбутковий статус і доступ до фінансування.",
+        "en": "An association wanted to transfer control before a grant project started while keeping its nonprofit status and access to funding.",
+        "ru": "Организация хотела передать управление к началу грантового проекта, сохранить неприбыльный статус и доступ к финансированию.",
+        "es": "Una asociación quería transferir la gestión antes de iniciar un proyecto subvencionado y conservar su condición no lucrativa y el acceso a la financiación."
+      },
+      "actions": {
+        "uk": "Команда допомогла оформити вступ нових членів через чинне правління, провести збори, зареєструвати зміни й завчасно узгодити з донором зміну підписанта.",
+        "en": "The team helped admit new members through the existing board, hold the general meeting, register the changes and agree the signatory change with the donor in advance.",
+        "ru": "Команда помогла оформить приём новых членов действующим правлением, провести собрание, зарегистрировать изменения и заранее согласовать с донором смену подписанта.",
+        "es": "El equipo ayudó a admitir a los nuevos miembros a través de la junta vigente, celebrar la asamblea, registrar los cambios y acordar previamente con el donante el cambio de firmante."
+      },
+      "result": {
+        "uk": "Зареєстровано нове керівництво й редакцію статуту, оновлено відомості в реєстрі неприбуткових організацій. Перший платіж за проєктом підписала нова керівниця.",
+        "en": "The new leadership and charter revision were registered, and the nonprofit register was updated. The new head signed the first project payment.",
+        "ru": "Новое руководство и редакцию устава зарегистрировали, данные в реестре неприбыльных организаций обновили. Первый платёж по проекту подписала новая руководительница.",
+        "es": "Se registraron la nueva dirección y los estatutos revisados y se actualizó el registro de entidades sin ánimo de lucro. La nueva directora firmó el primer pago del proyecto."
+      },
+      "summary": {
+        "uk": "Організація хотіла передати управління до початку грантового проєкту, зберегти неприбутковий статус і доступ до фінансування. Команда допомогла оформити вступ нових членів через чинне правління, провести збори, зареєструвати зміни й завчасно узгодити з донором зміну підписанта. Зареєстровано нове керівництво й редакцію статуту, оновлено відомості в реєстрі неприбуткових організацій. Перший платіж за проєктом підписала нова керівниця.",
+        "en": "An association wanted to transfer control before a grant project started while keeping its nonprofit status and access to funding. The team helped admit new members through the existing board, hold the general meeting, register the changes and agree the signatory change with the donor in advance. The new leadership and charter revision were registered, and the nonprofit register was updated. The new head signed the first project payment.",
+        "ru": "Организация хотела передать управление к началу грантового проекта, сохранить неприбыльный статус и доступ к финансированию. Команда помогла оформить приём новых членов действующим правлением, провести собрание, зарегистрировать изменения и заранее согласовать с донором смену подписанта. Новое руководство и редакцию устава зарегистрировали, данные в реестре неприбыльных организаций обновили. Первый платёж по проекту подписала новая руководительница.",
+        "es": "Una asociación quería transferir la gestión antes de iniciar un proyecto subvencionado y conservar su condición no lucrativa y el acceso a la financiación. El equipo ayudó a admitir a los nuevos miembros a través de la junta vigente, celebrar la asamblea, registrar los cambios y acordar previamente con el donante el cambio de firmante. Se registraron la nueva dirección y los estatutos revisados y se actualizó el registro de entidades sin ánimo de lucro. La nueva directora firmó el primer pago del proyecto."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-2ce346eb429b-outcome",
+        "en": "en/Досвід-додатково.md#e-2ce346eb429b-outcome",
+        "ru": "ru/Досвід-додатково.md#e-2ce346eb429b-outcome",
+        "es": "es/Досвід-додатково.md#e-2ce346eb429b-outcome"
+      }
+    },
+    {
+      "id": "e-4a8810144df0-outcome",
+      "service_id": "s-4a8810144df0",
+      "reference_code": "П-48",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Придбання контрольного пакета страхової компанії",
+        "en": "Acquisition of a controlling stake in an insurer",
+        "ru": "Приобретение контрольного пакета страховой компании",
+        "es": "Adquisición de una participación de control en una aseguradora"
+      },
+      "client_objective": {
+        "uk": "Покупець хотів придбати контрольний пакет за ціною, яка враховувала майбутні виплати за відомими страховими випадками.",
+        "en": "The buyer wanted a controlling stake at a price that reflected future payments on known insurance claims.",
+        "ru": "Покупатель хотел приобрести контрольный пакет по цене, учитывающей будущие выплаты по известным страховым случаям.",
+        "es": "El comprador quería adquirir el control a un precio que reflejara los pagos futuros por siniestros conocidos."
+      },
+      "actions": {
+        "uk": "Команда з актуарієм зіставила заяви про збитки, резерви й фактичні виплати, погодила відстрочену частину ціни з формулою коригування та підготувала пакет на погодження істотної участі.",
+        "en": "The team and an actuary compared claims, reserves and actual payments, agreed a deferred price component with an adjustment formula, and prepared the substantial-holding approval package.",
+        "ru": "Команда с актуарием сопоставила заявления об убытках, резервы и фактические выплаты, согласовала отсроченную часть цены с формулой корректировки и подготовила пакет для согласования существенного участия.",
+        "es": "El equipo y un actuario compararon las reclamaciones, las reservas y los pagos reales, acordaron una parte aplazada del precio con una fórmula de ajuste y prepararon la documentación de autorización de la participación significativa."
+      },
+      "result": {
+        "uk": "Після погодження НБУ покупцеві зарахували контрольний пакет акцій. Відстрочену частину ціни скоригували за погодженим механізмом.",
+        "en": "After National Bank of Ukraine approval, the controlling shareholding was credited to the buyer. The deferred component was adjusted under the agreed mechanism.",
+        "ru": "После согласования НБУ покупателю зачислили контрольный пакет акций. Отсроченную часть цены скорректировали по согласованному механизму.",
+        "es": "Tras la aprobación del Banco Nacional de Ucrania, se transfirió al comprador la participación de control. La parte aplazada del precio se ajustó con arreglo al mecanismo acordado."
+      },
+      "summary": {
+        "uk": "Покупець хотів придбати контрольний пакет за ціною, яка враховувала майбутні виплати за відомими страховими випадками. Команда з актуарієм зіставила заяви про збитки, резерви й фактичні виплати, погодила відстрочену частину ціни з формулою коригування та підготувала пакет на погодження істотної участі. Після погодження НБУ покупцеві зарахували контрольний пакет акцій. Відстрочену частину ціни скоригували за погодженим механізмом.",
+        "en": "The buyer wanted a controlling stake at a price that reflected future payments on known insurance claims. The team and an actuary compared claims, reserves and actual payments, agreed a deferred price component with an adjustment formula, and prepared the substantial-holding approval package. After National Bank of Ukraine approval, the controlling shareholding was credited to the buyer. The deferred component was adjusted under the agreed mechanism.",
+        "ru": "Покупатель хотел приобрести контрольный пакет по цене, учитывающей будущие выплаты по известным страховым случаям. Команда с актуарием сопоставила заявления об убытках, резервы и фактические выплаты, согласовала отсроченную часть цены с формулой корректировки и подготовила пакет для согласования существенного участия. После согласования НБУ покупателю зачислили контрольный пакет акций. Отсроченную часть цены скорректировали по согласованному механизму.",
+        "es": "El comprador quería adquirir el control a un precio que reflejara los pagos futuros por siniestros conocidos. El equipo y un actuario compararon las reclamaciones, las reservas y los pagos reales, acordaron una parte aplazada del precio con una fórmula de ajuste y prepararon la documentación de autorización de la participación significativa. Tras la aprobación del Banco Nacional de Ucrania, se transfirió al comprador la participación de control. La parte aplazada del precio se ajustó con arreglo al mecanismo acordado."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-4a8810144df0-outcome",
+        "en": "en/Досвід-додатково.md#e-4a8810144df0-outcome",
+        "ru": "ru/Досвід-додатково.md#e-4a8810144df0-outcome",
+        "es": "es/Досвід-додатково.md#e-4a8810144df0-outcome"
+      }
+    },
+    {
+      "id": "e-b9a949b61fcd-outcome",
+      "service_id": "s-b9a949b61fcd",
+      "reference_code": "П-14",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Перевірка марки перед постачанням товару в мережу",
+        "en": "Trademark clearance before retail distribution",
+        "ru": "Проверка товарного знака перед поставкой в торговую сеть",
+        "es": "Comprobación de marca antes de distribuir en una cadena"
+      },
+      "client_objective": {
+        "uk": "Виробник хотів вийти в національну мережу під власним брендом і зберегти партію, на якій назву вже нанесли.",
+        "en": "A manufacturer wanted to enter a national retail chain under its own brand and preserve a batch that already carried the name.",
+        "ru": "Производитель хотел выйти в национальную сеть под своим брендом и сохранить партию, на которую уже нанесли название.",
+        "es": "Un fabricante quería entrar en una cadena nacional con su propia marca y conservar un lote que ya llevaba el nombre."
+      },
+      "actions": {
+        "uk": "Команда виявила схожу зареєстровану марку, перевірила правовласника, погодила письмовий дозвіл на продаж визначеної партії та перевірила нове позначення.",
+        "en": "The team found a similar registered mark, checked ownership, agreed written permission to sell a defined batch and cleared a new sign.",
+        "ru": "Команда выявила сходный зарегистрированный знак, проверила правообладателя, согласовала письменное разрешение на продажу определённой партии и проверила новое обозначение.",
+        "es": "El equipo detectó una marca similar registrada, comprobó la titularidad, acordó un permiso escrito para vender un lote concreto y revisó un nuevo signo."
+      },
+      "result": {
+        "uk": "Правовласник дозволив продаж конкретної партії в погодженій мережі. Для наступної партії подано заявку на нову марку.",
+        "en": "The rights holder permitted sale of the specified batch through the agreed chain. A new trademark application was filed for the next batch.",
+        "ru": "Правообладатель разрешил продажу конкретной партии в согласованной сети. Для следующей партии подали заявку на новый знак.",
+        "es": "El titular autorizó la venta del lote indicado en la cadena acordada. Se presentó una solicitud de marca nueva para el siguiente lote."
+      },
+      "summary": {
+        "uk": "Виробник хотів вийти в національну мережу під власним брендом і зберегти партію, на якій назву вже нанесли. Команда виявила схожу зареєстровану марку, перевірила правовласника, погодила письмовий дозвіл на продаж визначеної партії та перевірила нове позначення. Правовласник дозволив продаж конкретної партії в погодженій мережі. Для наступної партії подано заявку на нову марку.",
+        "en": "A manufacturer wanted to enter a national retail chain under its own brand and preserve a batch that already carried the name. The team found a similar registered mark, checked ownership, agreed written permission to sell a defined batch and cleared a new sign. The rights holder permitted sale of the specified batch through the agreed chain. A new trademark application was filed for the next batch.",
+        "ru": "Производитель хотел выйти в национальную сеть под своим брендом и сохранить партию, на которую уже нанесли название. Команда выявила сходный зарегистрированный знак, проверила правообладателя, согласовала письменное разрешение на продажу определённой партии и проверила новое обозначение. Правообладатель разрешил продажу конкретной партии в согласованной сети. Для следующей партии подали заявку на новый знак.",
+        "es": "Un fabricante quería entrar en una cadena nacional con su propia marca y conservar un lote que ya llevaba el nombre. El equipo detectó una marca similar registrada, comprobó la titularidad, acordó un permiso escrito para vender un lote concreto y revisó un nuevo signo. El titular autorizó la venta del lote indicado en la cadena acordada. Se presentó una solicitud de marca nueva para el siguiente lote."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-b9a949b61fcd-outcome",
+        "en": "en/Досвід-додатково.md#e-b9a949b61fcd-outcome",
+        "ru": "ru/Досвід-додатково.md#e-b9a949b61fcd-outcome",
+        "es": "es/Досвід-додатково.md#e-b9a949b61fcd-outcome"
+      }
+    },
+    {
+      "id": "e-16abedafc49e-outcome",
+      "service_id": "s-16abedafc49e",
+      "reference_code": "П-36",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Реєстрація та ліцензування факторингової компанії",
+        "en": "Registration and licensing of a factoring company",
+        "ru": "Регистрация и лицензирование факторинговой компании",
+        "es": "Registro y licencia de una empresa de factoraje"
+      },
+      "client_objective": {
+        "uk": "Інвестори хотіли фінансувати малих постачальників торговельної мережі до оплати поставок самою мережею.",
+        "en": "Investors wanted to fund small suppliers of a retail chain before the chain paid for their deliveries.",
+        "ru": "Инвесторы хотели финансировать небольших поставщиков торговой сети до оплаты поставок самой сетью.",
+        "es": "Los inversores querían financiar a pequeños proveedores de una cadena comercial antes de que esta pagara los suministros."
+      },
+      "actions": {
+        "uk": "Команда узгодила, які поставки фінансуватимуть після підтвердження приймання, оформила договір факторингу й підготувала програму діяльності та матеріали щодо капіталу, власників і керівників. Супроводила розгляд заяви в НБУ.",
+        "en": "The team agreed which deliveries would be financed after acceptance, documented the factoring agreement and prepared the business programme and capital, ownership and management materials. It assisted with the National Bank of Ukraine’s review.",
+        "ru": "Команда согласовала, какие поставки финансируются после подтверждения приёмки, оформила договор факторинга и подготовила программу деятельности и материалы о капитале, владельцах и руководителях. Сопроводила рассмотрение заявления в НБУ.",
+        "es": "El equipo acordó qué entregas se financiarían una vez aceptadas, formalizó el contrato de factoraje y preparó el programa de actividad y la documentación sobre capital, propietarios y directivos. Acompañó la revisión ante el Banco Nacional de Ucrania."
+      },
+      "result": {
+        "uk": "Компанію внесли до Державного реєстру фінансових установ. Вона отримала ліцензію з правом надавати факторинг і почала фінансувати погоджені поставки.",
+        "en": "The company entered the State Register of Financial Institutions, received a licence covering factoring and began financing eligible deliveries.",
+        "ru": "Компанию внесли в Государственный реестр финансовых учреждений. Она получила лицензию с правом предоставлять факторинг и начала финансировать согласованные поставки.",
+        "es": "La empresa se inscribió en el Registro Estatal de Entidades Financieras, obtuvo una licencia que incluía el factoraje y empezó a financiar las entregas convenidas."
+      },
+      "summary": {
+        "uk": "Інвестори хотіли фінансувати малих постачальників торговельної мережі до оплати поставок самою мережею. Команда узгодила, які поставки фінансуватимуть після підтвердження приймання, оформила договір факторингу й підготувала програму діяльності та матеріали щодо капіталу, власників і керівників. Супроводила розгляд заяви в НБУ. Компанію внесли до Державного реєстру фінансових установ. Вона отримала ліцензію з правом надавати факторинг і почала фінансувати погоджені поставки.",
+        "en": "Investors wanted to fund small suppliers of a retail chain before the chain paid for their deliveries. The team agreed which deliveries would be financed after acceptance, documented the factoring agreement and prepared the business programme and capital, ownership and management materials. It assisted with the National Bank of Ukraine’s review. The company entered the State Register of Financial Institutions, received a licence covering factoring and began financing eligible deliveries.",
+        "ru": "Инвесторы хотели финансировать небольших поставщиков торговой сети до оплаты поставок самой сетью. Команда согласовала, какие поставки финансируются после подтверждения приёмки, оформила договор факторинга и подготовила программу деятельности и материалы о капитале, владельцах и руководителях. Сопроводила рассмотрение заявления в НБУ. Компанию внесли в Государственный реестр финансовых учреждений. Она получила лицензию с правом предоставлять факторинг и начала финансировать согласованные поставки.",
+        "es": "Los inversores querían financiar a pequeños proveedores de una cadena comercial antes de que esta pagara los suministros. El equipo acordó qué entregas se financiarían una vez aceptadas, formalizó el contrato de factoraje y preparó el programa de actividad y la documentación sobre capital, propietarios y directivos. Acompañó la revisión ante el Banco Nacional de Ucrania. La empresa se inscribió en el Registro Estatal de Entidades Financieras, obtuvo una licencia que incluía el factoraje y empezó a financiar las entregas convenidas."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-16abedafc49e-outcome",
+        "en": "en/Досвід-додатково.md#e-16abedafc49e-outcome",
+        "ru": "ru/Досвід-додатково.md#e-16abedafc49e-outcome",
+        "es": "es/Досвід-додатково.md#e-16abedafc49e-outcome"
+      }
+    },
+    {
+      "id": "e-1be5634d3c20-outcome",
+      "service_id": "s-1be5634d3c20",
+      "reference_code": "П-77",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Онлайн-консультація перед внесенням орендного авансу",
+        "en": "Online consultation before paying a lease advance",
+        "ru": "Онлайн-консультация перед внесением аванса за аренду",
+        "es": "Consulta en línea antes de anticipar el alquiler"
+      },
+      "client_objective": {
+        "uk": "Лікарка хотіла вирішити, чи вносити аванс за кабінет, де планувала приймати пацієнтів і проводити УЗД.",
+        "en": "A physician wanted to decide whether to pay an advance for premises intended for consultations and ultrasound examinations.",
+        "ru": "Врач хотела решить, вносить ли аванс за кабинет для приёма пациентов и проведения УЗИ.",
+        "es": "Una médica quería decidir si anticipar el alquiler de una consulta para atender a pacientes y realizar ecografías."
+      },
+      "actions": {
+        "uk": "Під час відеоконсультації команда звірила показане приміщення з планом, виявила обмеження доступу до санвузла та передала позначений план, перелік обладнання й умову для договору оренди.",
+        "en": "During a video consultation, the team compared the premises with the floor plan, identified restricted access to the restroom, and delivered an annotated plan, an equipment list and a lease clause.",
+        "ru": "На видеоконсультации команда сопоставила помещение с планом, выявила ограничение доступа к санузлу и передала план с отметками, перечень оборудования и условие для договора аренды.",
+        "es": "Durante una videollamada, el equipo cotejó el local con el plano, identificó la restricción de acceso al aseo y entregó un plano anotado, una lista de equipos y una cláusula de arrendamiento."
+      },
+      "result": {
+        "uk": "Орендодавець погодив доступ до спільних приміщень у години прийому. Лікарка перерахувала аванс після підписання договору з цією умовою.",
+        "en": "The landlord agreed to access to the shared facilities during consulting hours. The physician paid the advance after signing the lease with that clause.",
+        "ru": "Арендодатель согласился обеспечить доступ к общим помещениям в часы приёма. Врач перечислила аванс после подписания договора с этим условием.",
+        "es": "El arrendador aceptó garantizar el acceso a las zonas comunes durante las horas de consulta. La médica pagó el anticipo tras firmar el contrato con esa cláusula."
+      },
+      "summary": {
+        "uk": "Лікарка хотіла вирішити, чи вносити аванс за кабінет, де планувала приймати пацієнтів і проводити УЗД. Під час відеоконсультації команда звірила показане приміщення з планом, виявила обмеження доступу до санвузла та передала позначений план, перелік обладнання й умову для договору оренди. Орендодавець погодив доступ до спільних приміщень у години прийому. Лікарка перерахувала аванс після підписання договору з цією умовою.",
+        "en": "A physician wanted to decide whether to pay an advance for premises intended for consultations and ultrasound examinations. During a video consultation, the team compared the premises with the floor plan, identified restricted access to the restroom, and delivered an annotated plan, an equipment list and a lease clause. The landlord agreed to access to the shared facilities during consulting hours. The physician paid the advance after signing the lease with that clause.",
+        "ru": "Врач хотела решить, вносить ли аванс за кабинет для приёма пациентов и проведения УЗИ. На видеоконсультации команда сопоставила помещение с планом, выявила ограничение доступа к санузлу и передала план с отметками, перечень оборудования и условие для договора аренды. Арендодатель согласился обеспечить доступ к общим помещениям в часы приёма. Врач перечислила аванс после подписания договора с этим условием.",
+        "es": "Una médica quería decidir si anticipar el alquiler de una consulta para atender a pacientes y realizar ecografías. Durante una videollamada, el equipo cotejó el local con el plano, identificó la restricción de acceso al aseo y entregó un plano anotado, una lista de equipos y una cláusula de arrendamiento. El arrendador aceptó garantizar el acceso a las zonas comunes durante las horas de consulta. La médica pagó el anticipo tras firmar el contrato con esa cláusula."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-1be5634d3c20-outcome",
+        "en": "en/Досвід-додатково.md#e-1be5634d3c20-outcome",
+        "ru": "ru/Досвід-додатково.md#e-1be5634d3c20-outcome",
+        "es": "es/Досвід-додатково.md#e-1be5634d3c20-outcome"
+      }
+    },
+    {
+      "id": "e-b9104cd766d2-outcome",
+      "service_id": "s-b9104cd766d2",
+      "reference_code": "П-01",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Акредитація поліклініки та збереження договору з роботодавцем",
+        "en": "Clinic accreditation and renewal of an employer contract",
+        "ru": "Аккредитация поликлиники и сохранение договора с работодателем",
+        "es": "Acreditación de una clínica y renovación de un contrato con un empleador"
+      },
+      "client_objective": {
+        "uk": "Поліклініка хотіла пройти чергову акредитацію й зберегти договір на обслуговування працівників клієнта.",
+        "en": "An outpatient clinic wanted to renew its accreditation and retain a contract to provide medical services to a client’s employees.",
+        "ru": "Поликлиника хотела пройти очередную аккредитацию и сохранить договор на обслуживание сотрудников клиента.",
+        "es": "Una clínica ambulatoria necesitaba renovar su acreditación y conservar un contrato para atender al personal de un cliente."
+      },
+      "actions": {
+        "uk": "Команда перевірила, як розглядають скарги пацієнтів, допомогла впорядкувати внутрішній контроль і розподілити відповідальність, зібрала пакет та супроводила подання й експертну оцінку.",
+        "en": "The team reviewed complaint handling, helped organise internal controls and allocate responsibilities, prepared the file, and assisted with filing and expert assessment.",
+        "ru": "Команда проверила работу с жалобами пациентов, помогла упорядочить внутренний контроль и распределить ответственность, собрала пакет и сопроводила подачу и экспертную оценку.",
+        "es": "El equipo revisó la gestión de reclamaciones, organizó el control interno y el reparto de responsabilidades, preparó el expediente y acompañó su presentación y evaluación experta."
+      },
+      "result": {
+        "uk": "Поліклініка отримала акредитаційний сертифікат першої категорії. Роботодавець продовжив договір медичного обслуговування.",
+        "en": "The clinic received a first-category accreditation certificate. The employer renewed the medical services contract.",
+        "ru": "Поликлиника получила аккредитационный сертификат первой категории. Работодатель продлил договор медицинского обслуживания.",
+        "es": "La clínica obtuvo un certificado de acreditación de primera categoría. El empleador renovó el contrato de asistencia médica."
+      },
+      "summary": {
+        "uk": "Поліклініка хотіла пройти чергову акредитацію й зберегти договір на обслуговування працівників клієнта. Команда перевірила, як розглядають скарги пацієнтів, допомогла впорядкувати внутрішній контроль і розподілити відповідальність, зібрала пакет та супроводила подання й експертну оцінку. Поліклініка отримала акредитаційний сертифікат першої категорії. Роботодавець продовжив договір медичного обслуговування.",
+        "en": "An outpatient clinic wanted to renew its accreditation and retain a contract to provide medical services to a client’s employees. The team reviewed complaint handling, helped organise internal controls and allocate responsibilities, prepared the file, and assisted with filing and expert assessment. The clinic received a first-category accreditation certificate. The employer renewed the medical services contract.",
+        "ru": "Поликлиника хотела пройти очередную аккредитацию и сохранить договор на обслуживание сотрудников клиента. Команда проверила работу с жалобами пациентов, помогла упорядочить внутренний контроль и распределить ответственность, собрала пакет и сопроводила подачу и экспертную оценку. Поликлиника получила аккредитационный сертификат первой категории. Работодатель продлил договор медицинского обслуживания.",
+        "es": "Una clínica ambulatoria necesitaba renovar su acreditación y conservar un contrato para atender al personal de un cliente. El equipo revisó la gestión de reclamaciones, organizó el control interno y el reparto de responsabilidades, preparó el expediente y acompañó su presentación y evaluación experta. La clínica obtuvo un certificado de acreditación de primera categoría. El empleador renovó el contrato de asistencia médica."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-b9104cd766d2-outcome",
+        "en": "en/Досвід-додатково.md#e-b9104cd766d2-outcome",
+        "ru": "ru/Досвід-додатково.md#e-b9104cd766d2-outcome",
+        "es": "es/Досвід-додатково.md#e-b9104cd766d2-outcome"
+      }
+    },
+    {
+      "id": "e-36afc54afc54-outcome",
+      "service_id": "s-36afc54afc54",
+      "reference_code": "П-02",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Оцінка відповідності контактних лінз для першої поставки",
+        "en": "Contact lens conformity assessment for a first delivery",
+        "ru": "Оценка соответствия контактных линз для первой поставки",
+        "es": "Evaluación de conformidad de lentes de contacto para la primera entrega"
+      },
+      "client_objective": {
+        "uk": "Імпортер хотів виконати першу поставку для мережі оптик і зберегти наступне замовлення.",
+        "en": "An importer wanted to complete its first delivery to an optician chain and retain the next order.",
+        "ru": "Импортёр хотел выполнить первую поставку в сеть оптик и сохранить следующий заказ.",
+        "es": "Un importador quería completar su primera entrega a una cadena de ópticas y conservar el siguiente pedido."
+      },
+      "actions": {
+        "uk": "Команда зіставила коди комплектів із маркуванням і виявила окремі моделі з іншим матеріалом. З представником виробника підготувала таблицю та документи для органу з оцінки відповідності.",
+        "en": "The team matched bundle codes against product labels and identified models made from a different material. With the manufacturer’s representative, it prepared a mapping table and documents for the conformity assessment body.",
+        "ru": "Команда сопоставила коды комплектов с маркировкой и выявила модели из другого материала. С представителем производителя подготовила таблицу и документы для органа по оценке соответствия.",
+        "es": "El equipo cotejó los códigos de los conjuntos con el etiquetado e identificó modelos de un material distinto. Con el representante del fabricante preparó una tabla de correspondencias y los documentos para el organismo evaluador."
+      },
+      "result": {
+        "uk": "Виробник отримав сертифікат на моделі погодженої частини поставки. Мережа погодилася прийняти її без штрафу, а для решти позицій узгодили заміну.",
+        "en": "The manufacturer received a certificate for the agreed portion of the delivery. The chain accepted that portion without a penalty, and the parties agreed replacements for the remaining items.",
+        "ru": "Производитель получил сертификат на модели согласованной части поставки. Сеть согласилась принять её без штрафа, а для оставшихся позиций согласовали замену.",
+        "es": "El fabricante obtuvo un certificado para los modelos de la parte acordada del envío. La cadena aceptó esa parte sin penalización y se acordaron sustitutos para el resto."
+      },
+      "summary": {
+        "uk": "Імпортер хотів виконати першу поставку для мережі оптик і зберегти наступне замовлення. Команда зіставила коди комплектів із маркуванням і виявила окремі моделі з іншим матеріалом. З представником виробника підготувала таблицю та документи для органу з оцінки відповідності. Виробник отримав сертифікат на моделі погодженої частини поставки. Мережа погодилася прийняти її без штрафу, а для решти позицій узгодили заміну.",
+        "en": "An importer wanted to complete its first delivery to an optician chain and retain the next order. The team matched bundle codes against product labels and identified models made from a different material. With the manufacturer’s representative, it prepared a mapping table and documents for the conformity assessment body. The manufacturer received a certificate for the agreed portion of the delivery. The chain accepted that portion without a penalty, and the parties agreed replacements for the remaining items.",
+        "ru": "Импортёр хотел выполнить первую поставку в сеть оптик и сохранить следующий заказ. Команда сопоставила коды комплектов с маркировкой и выявила модели из другого материала. С представителем производителя подготовила таблицу и документы для органа по оценке соответствия. Производитель получил сертификат на модели согласованной части поставки. Сеть согласилась принять её без штрафа, а для оставшихся позиций согласовали замену.",
+        "es": "Un importador quería completar su primera entrega a una cadena de ópticas y conservar el siguiente pedido. El equipo cotejó los códigos de los conjuntos con el etiquetado e identificó modelos de un material distinto. Con el representante del fabricante preparó una tabla de correspondencias y los documentos para el organismo evaluador. El fabricante obtuvo un certificado para los modelos de la parte acordada del envío. La cadena aceptó esa parte sin penalización y se acordaron sustitutos para el resto."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-36afc54afc54-outcome",
+        "en": "en/Досвід-додатково.md#e-36afc54afc54-outcome",
+        "ru": "ru/Досвід-додатково.md#e-36afc54afc54-outcome",
+        "es": "es/Досвід-додатково.md#e-36afc54afc54-outcome"
+      },
+      "same_matter_key": "contact-lens-conformity-and-market-entry"
+    },
+    {
+      "id": "e-05f22346c5bc-outcome",
+      "service_id": "s-05f22346c5bc",
+      "reference_code": "П-03",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Ліцензія на імпорт ліків до першої поставки",
+        "en": "Medicines import licence before the first shipment",
+        "ru": "Лицензия на импорт лекарств до первой поставки",
+        "es": "Licencia de importación de medicamentos antes del primer envío"
+      },
+      "client_objective": {
+        "uk": "Імпортер хотів отримати ліцензію до першої поставки й не втратити зарезервовану у виробника партію.",
+        "en": "An importer wanted a licence before its first shipment without losing the batch reserved at the manufacturer.",
+        "ru": "Импортёр хотел получить лицензию до первой поставки и сохранить зарезервированную у производителя партию.",
+        "es": "Un importador quería obtener la licencia antes del primer envío y conservar el lote reservado en fábrica."
+      },
+      "actions": {
+        "uk": "Команда погодила тимчасове зберігання у виробника, уточнила із складським оператором приміщення, відповідальних осіб і розподіл робіт. Після затвердження досьє подала заяву та супроводила перевірку готовності.",
+        "en": "The team agreed temporary storage at the manufacturer and settled the premises, responsible staff and division of work with the warehouse operator. After dossier approval, it filed the application and assisted with the readiness inspection.",
+        "ru": "Команда согласовала временное хранение у производителя, уточнила со складским оператором помещения, ответственных лиц и распределение работ. После утверждения досье подала заявление и сопроводила проверку готовности.",
+        "es": "El equipo acordó un almacenamiento temporal con el fabricante y concretó con el operador de almacén los locales, responsables y funciones. Tras aprobarse el expediente, presentó la solicitud y acompañó la inspección de preparación."
+      },
+      "result": {
+        "uk": "Компанія отримала рішення про видачу ліцензії на імпорт лікарських засобів. Виробник відвантажив зарезервовану партію пізніше за початковий строк.",
+        "en": "The company received a decision granting a medicines import licence. The manufacturer shipped the reserved batch later than initially planned.",
+        "ru": "Компания получила решение о выдаче лицензии на импорт лекарственных средств. Производитель отгрузил зарезервированную партию позже первоначального срока.",
+        "es": "La empresa obtuvo la resolución de concesión de la licencia de importación de medicamentos. El fabricante despachó el lote reservado más tarde de lo previsto inicialmente."
+      },
+      "summary": {
+        "uk": "Імпортер хотів отримати ліцензію до першої поставки й не втратити зарезервовану у виробника партію. Команда погодила тимчасове зберігання у виробника, уточнила із складським оператором приміщення, відповідальних осіб і розподіл робіт. Після затвердження досьє подала заяву та супроводила перевірку готовності. Компанія отримала рішення про видачу ліцензії на імпорт лікарських засобів. Виробник відвантажив зарезервовану партію пізніше за початковий строк.",
+        "en": "An importer wanted a licence before its first shipment without losing the batch reserved at the manufacturer. The team agreed temporary storage at the manufacturer and settled the premises, responsible staff and division of work with the warehouse operator. After dossier approval, it filed the application and assisted with the readiness inspection. The company received a decision granting a medicines import licence. The manufacturer shipped the reserved batch later than initially planned.",
+        "ru": "Импортёр хотел получить лицензию до первой поставки и сохранить зарезервированную у производителя партию. Команда согласовала временное хранение у производителя, уточнила со складским оператором помещения, ответственных лиц и распределение работ. После утверждения досье подала заявление и сопроводила проверку готовности. Компания получила решение о выдаче лицензии на импорт лекарственных средств. Производитель отгрузил зарезервированную партию позже первоначального срока.",
+        "es": "Un importador quería obtener la licencia antes del primer envío y conservar el lote reservado en fábrica. El equipo acordó un almacenamiento temporal con el fabricante y concretó con el operador de almacén los locales, responsables y funciones. Tras aprobarse el expediente, presentó la solicitud y acompañó la inspección de preparación. La empresa obtuvo la resolución de concesión de la licencia de importación de medicamentos. El fabricante despachó el lote reservado más tarde de lo previsto inicialmente."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-05f22346c5bc-outcome",
+        "en": "en/Досвід-додатково.md#e-05f22346c5bc-outcome",
+        "ru": "ru/Досвід-додатково.md#e-05f22346c5bc-outcome",
+        "es": "es/Досвід-додатково.md#e-05f22346c5bc-outcome"
+      },
+      "same_matter_key": "medicines-import-licence-and-dossier"
+    },
+    {
+      "id": "e-98b9e6383512-outcome",
+      "service_id": "s-98b9e6383512",
+      "reference_code": "П-04",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Досьє імпортера з контролем відвантаження на сторонньому складі",
+        "en": "Importer dossier with shipment controls at a third-party warehouse",
+        "ru": "Досье импортёра с контролем отгрузок со стороннего склада",
+        "es": "Expediente del importador con control de expediciones en un almacén externo"
+      },
+      "client_objective": {
+        "uk": "Імпортер хотів працювати без власного складу й мати можливість негайно зупинити відвантаження партії ліків.",
+        "en": "An importer wanted to use an external warehouse while being able to halt dispatch of a medicines batch immediately.",
+        "ru": "Импортёр хотел работать без собственного склада и иметь возможность немедленно остановить отгрузку партии лекарств.",
+        "es": "Un importador quería trabajar con un almacén externo y poder detener inmediatamente la expedición de un lote de medicamentos."
+      },
+      "actions": {
+        "uk": "Команда перевірила порядок реагування складського оператора, погодила чергові контакти, резервний канал повідомлення й підтвердження виконання. Описала ці правила, приміщення, персонал і контроль якості в остаточному досьє.",
+        "en": "The team tested how the warehouse operator responded, agreed on-call contacts, a backup notification channel and confirmation of execution, and documented the controls, premises, staff and quality management in the final dossier.",
+        "ru": "Команда проверила реакцию складского оператора, согласовала дежурные контакты, резервный канал уведомления и подтверждение выполнения. Описала эти правила, помещения, персонал и контроль качества в итоговом досье.",
+        "es": "El equipo probó la respuesta del operador, acordó contactos de guardia, un canal de aviso alternativo y la confirmación de ejecución. Documentó esos controles, los locales, el personal y el control de calidad en el expediente final."
+      },
+      "result": {
+        "uk": "Під час повторної перевірки оператор підтвердив зупинення відвантаження в межах навчального сценарію. Клієнт затвердив досьє, і його копію подали з ліцензійною заявою.",
+        "en": "In a repeat exercise, the operator confirmed the hold on the simulated shipment. The client approved the dossier, and a copy was filed with the licence application.",
+        "ru": "При повторной учебной проверке оператор подтвердил остановку отгрузки. Клиент утвердил досье, копию которого подали вместе с лицензионным заявлением.",
+        "es": "En una segunda prueba el operador confirmó la detención del envío simulado. El cliente aprobó el expediente y se presentó una copia con la solicitud de licencia."
+      },
+      "summary": {
+        "uk": "Імпортер хотів працювати без власного складу й мати можливість негайно зупинити відвантаження партії ліків. Команда перевірила порядок реагування складського оператора, погодила чергові контакти, резервний канал повідомлення й підтвердження виконання. Описала ці правила, приміщення, персонал і контроль якості в остаточному досьє. Під час повторної перевірки оператор підтвердив зупинення відвантаження в межах навчального сценарію. Клієнт затвердив досьє, і його копію подали з ліцензійною заявою.",
+        "en": "An importer wanted to use an external warehouse while being able to halt dispatch of a medicines batch immediately. The team tested how the warehouse operator responded, agreed on-call contacts, a backup notification channel and confirmation of execution, and documented the controls, premises, staff and quality management in the final dossier. In a repeat exercise, the operator confirmed the hold on the simulated shipment. The client approved the dossier, and a copy was filed with the licence application.",
+        "ru": "Импортёр хотел работать без собственного склада и иметь возможность немедленно остановить отгрузку партии лекарств. Команда проверила реакцию складского оператора, согласовала дежурные контакты, резервный канал уведомления и подтверждение выполнения. Описала эти правила, помещения, персонал и контроль качества в итоговом досье. При повторной учебной проверке оператор подтвердил остановку отгрузки. Клиент утвердил досье, копию которого подали вместе с лицензионным заявлением.",
+        "es": "Un importador quería trabajar con un almacén externo y poder detener inmediatamente la expedición de un lote de medicamentos. El equipo probó la respuesta del operador, acordó contactos de guardia, un canal de aviso alternativo y la confirmación de ejecución. Documentó esos controles, los locales, el personal y el control de calidad en el expediente final. En una segunda prueba el operador confirmó la detención del envío simulado. El cliente aprobó el expediente y se presentó una copia con la solicitud de licencia."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-98b9e6383512-outcome",
+        "en": "en/Досвід-додатково.md#e-98b9e6383512-outcome",
+        "ru": "ru/Досвід-додатково.md#e-98b9e6383512-outcome",
+        "es": "es/Досвід-додатково.md#e-98b9e6383512-outcome"
+      },
+      "same_matter_key": "medicines-import-licence-and-dossier"
+    },
+    {
+      "id": "e-170b5e054c43-outcome",
+      "service_id": "s-170b5e054c43",
+      "reference_code": "П-05",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Декларація відповідності й введення контактних лінз в обіг",
+        "en": "Declaration of conformity and placing contact lenses on the market",
+        "ru": "Декларация соответствия и введение контактных линз в оборот",
+        "es": "Declaración de conformidad y comercialización de lentes de contacto"
+      },
+      "client_objective": {
+        "uk": "Імпортер хотів вчасно поставити погоджені моделі лінз і не допустити продажу моделей, оцінку яких ще не завершили.",
+        "en": "An importer wanted to supply the agreed lens models on time and keep models still under assessment out of sale.",
+        "ru": "Импортёр хотел вовремя поставить согласованные модели линз и не допустить продажи моделей, оценку которых ещё не завершили.",
+        "es": "Un importador quería entregar a tiempo los modelos acordados y evitar la venta de los que seguían en evaluación."
+      },
+      "actions": {
+        "uk": "Команда перевірила відповідність комплектів кодам декларації та виявила повторно використане позначення. Виробник з органом оцінки відповідності звірив код із сертифікатом, а команда перевірила маркування та документи поставки.",
+        "en": "The team checked the bundles against the declaration codes and found a reused identifier. The manufacturer and conformity assessment body checked the code against the certificate, and the team reviewed shipment labels and records.",
+        "ru": "Команда сверила коды комплектов с декларацией и выявила повторно использованное обозначение. Производитель с органом по оценке соответствия сверил код с сертификатом, а команда проверила маркировку и документы поставки.",
+        "es": "El equipo cotejó los conjuntos con los códigos de la declaración y detectó un identificador reutilizado. El fabricante y el organismo evaluador cotejaron el código con el certificado y el equipo revisó el etiquetado y los documentos del envío."
+      },
+      "result": {
+        "uk": "Виробник підписав виправлену декларацію з однозначним переліком моделей. Імпортер ввів погоджені позиції в обіг, а мережа підтвердила наступне замовлення.",
+        "en": "The manufacturer signed a corrected declaration with a clear list of models. The importer placed the agreed items on the market, and the chain confirmed its next order.",
+        "ru": "Производитель подписал исправленную декларацию с однозначным перечнем моделей. Импортёр ввёл согласованные позиции в оборот, а сеть подтвердила следующий заказ.",
+        "es": "El fabricante firmó una declaración corregida con una lista inequívoca de modelos. El importador comercializó los artículos acordados y la cadena confirmó el siguiente pedido."
+      },
+      "summary": {
+        "uk": "Імпортер хотів вчасно поставити погоджені моделі лінз і не допустити продажу моделей, оцінку яких ще не завершили. Команда перевірила відповідність комплектів кодам декларації та виявила повторно використане позначення. Виробник з органом оцінки відповідності звірив код із сертифікатом, а команда перевірила маркування та документи поставки. Виробник підписав виправлену декларацію з однозначним переліком моделей. Імпортер ввів погоджені позиції в обіг, а мережа підтвердила наступне замовлення.",
+        "en": "An importer wanted to supply the agreed lens models on time and keep models still under assessment out of sale. The team checked the bundles against the declaration codes and found a reused identifier. The manufacturer and conformity assessment body checked the code against the certificate, and the team reviewed shipment labels and records. The manufacturer signed a corrected declaration with a clear list of models. The importer placed the agreed items on the market, and the chain confirmed its next order.",
+        "ru": "Импортёр хотел вовремя поставить согласованные модели линз и не допустить продажи моделей, оценку которых ещё не завершили. Команда сверила коды комплектов с декларацией и выявила повторно использованное обозначение. Производитель с органом по оценке соответствия сверил код с сертификатом, а команда проверила маркировку и документы поставки. Производитель подписал исправленную декларацию с однозначным перечнем моделей. Импортёр ввёл согласованные позиции в оборот, а сеть подтвердила следующий заказ.",
+        "es": "Un importador quería entregar a tiempo los modelos acordados y evitar la venta de los que seguían en evaluación. El equipo cotejó los conjuntos con los códigos de la declaración y detectó un identificador reutilizado. El fabricante y el organismo evaluador cotejaron el código con el certificado y el equipo revisó el etiquetado y los documentos del envío. El fabricante firmó una declaración corregida con una lista inequívoca de modelos. El importador comercializó los artículos acordados y la cadena confirmó el siguiente pedido."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-170b5e054c43-outcome",
+        "en": "en/Досвід-додатково.md#e-170b5e054c43-outcome",
+        "ru": "ru/Досвід-додатково.md#e-170b5e054c43-outcome",
+        "es": "es/Досвід-додатково.md#e-170b5e054c43-outcome"
+      },
+      "same_matter_key": "contact-lens-conformity-and-market-entry"
+    },
+    {
+      "id": "e-6722674f7f4c-outcome",
+      "service_id": "s-6722674f7f4c",
+      "reference_code": "П-06",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Ліцензія на оптову торгівлю ліками та перехід на власний склад",
+        "en": "Wholesale medicines licence and transition to an in-house warehouse",
+        "ru": "Лицензия на оптовую торговлю лекарствами и переход на собственный склад",
+        "es": "Licencia de distribución mayorista de medicamentos y traslado a un almacén propio"
+      },
+      "client_objective": {
+        "uk": "Клієнт хотів почати оптову торгівлю з власного складу й забезпечити безперервні поставки аптекам під час переходу від дистриб’ютора.",
+        "en": "The client wanted to start selling medicines wholesale from its own warehouse and keep supplying pharmacies throughout the transition from a distributor.",
+        "ru": "Клиент хотел начать оптовую торговлю лекарствами с собственного склада и обеспечить непрерывные поставки аптекам при переходе от дистрибьютора.",
+        "es": "El cliente quería iniciar la distribución mayorista desde su propio almacén y mantener el suministro a las farmacias durante la transición desde un distribuidor."
+      },
+      "actions": {
+        "uk": "Команда узгодила, що дистриб’ютор завершить прийняті замовлення зі своїх запасів, а відвантаження окремої партії для клієнта прив’язала до отримання ліцензії. Вона перевірила документи на приміщення, оснащення й персонал, підготувала та подала заяву.",
+        "en": "The team agreed that the distributor would fulfil existing orders from its own stock and arranged for a separate batch to be shipped for the client once the licence was in place. It reviewed the premises, equipment and staffing records, prepared the application and filed it.",
+        "ru": "Команда согласовала выполнение принятых заказов из запасов дистрибьютора и привязала отгрузку отдельной партии для клиента к получению лицензии. Она проверила документы на помещение, оснащение и персонал, подготовила и подала заявление.",
+        "es": "El equipo acordó que el distribuidor completara los pedidos pendientes con sus existencias y vinculó el envío de un lote separado para el cliente a la concesión de la licencia. Revisó la documentación del local, del equipamiento y del personal, y preparó y presentó la solicitud."
+      },
+      "result": {
+        "uk": "Підприємство отримало ліцензію на оптову торгівлю лікарськими засобами, а аптеки отримували поставки без перерви під час переходу.",
+        "en": "The company obtained its wholesale medicines licence, and deliveries to pharmacies continued without interruption during the transition.",
+        "ru": "Предприятие получило лицензию на оптовую торговлю лекарственными средствами, а поставки аптекам продолжались без перерыва в течение переходного периода.",
+        "es": "La empresa obtuvo la licencia de distribución mayorista de medicamentos. El suministro a las farmacias se mantuvo sin interrupciones durante la transición."
+      },
+      "summary": {
+        "uk": "Клієнт хотів почати оптову торгівлю з власного складу й забезпечити безперервні поставки аптекам під час переходу від дистриб’ютора. Команда узгодила, що дистриб’ютор завершить прийняті замовлення зі своїх запасів, а відвантаження окремої партії для клієнта прив’язала до отримання ліцензії. Вона перевірила документи на приміщення, оснащення й персонал, підготувала та подала заяву. Підприємство отримало ліцензію на оптову торгівлю лікарськими засобами, а аптеки отримували поставки без перерви під час переходу.",
+        "en": "The client wanted to start selling medicines wholesale from its own warehouse and keep supplying pharmacies throughout the transition from a distributor. The team agreed that the distributor would fulfil existing orders from its own stock and arranged for a separate batch to be shipped for the client once the licence was in place. It reviewed the premises, equipment and staffing records, prepared the application and filed it. The company obtained its wholesale medicines licence, and deliveries to pharmacies continued without interruption during the transition.",
+        "ru": "Клиент хотел начать оптовую торговлю лекарствами с собственного склада и обеспечить непрерывные поставки аптекам при переходе от дистрибьютора. Команда согласовала выполнение принятых заказов из запасов дистрибьютора и привязала отгрузку отдельной партии для клиента к получению лицензии. Она проверила документы на помещение, оснащение и персонал, подготовила и подала заявление. Предприятие получило лицензию на оптовую торговлю лекарственными средствами, а поставки аптекам продолжались без перерыва в течение переходного периода.",
+        "es": "El cliente quería iniciar la distribución mayorista desde su propio almacén y mantener el suministro a las farmacias durante la transición desde un distribuidor. El equipo acordó que el distribuidor completara los pedidos pendientes con sus existencias y vinculó el envío de un lote separado para el cliente a la concesión de la licencia. Revisó la documentación del local, del equipamiento y del personal, y preparó y presentó la solicitud. La empresa obtuvo la licencia de distribución mayorista de medicamentos. El suministro a las farmacias se mantuvo sin interrupciones durante la transición."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-6722674f7f4c-outcome",
+        "en": "en/Досвід-додатково.md#e-6722674f7f4c-outcome",
+        "ru": "ru/Досвід-додатково.md#e-6722674f7f4c-outcome",
+        "es": "es/Досвід-додатково.md#e-6722674f7f4c-outcome"
+      }
+    },
+    {
+      "id": "e-cd041de4725d-outcome",
+      "service_id": "s-cd041de4725d",
+      "reference_code": "П-12",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Реєстрація домену .UA для громадської організації",
+        "en": "Registration of a .UA domain for a civic association",
+        "ru": "Регистрация домена .UA для общественной организации",
+        "es": "Registro de un dominio .UA para una asociación civil"
+      },
+      "client_objective": {
+        "uk": "Організація хотіла отримати коротку адресу для благодійної кампанії та зареєструвати домен на себе.",
+        "en": "The association wanted a short address for a fundraising campaign and a domain registered in its own name.",
+        "ru": "Организация хотела получить короткий адрес для благотворительной кампании и зарегистрировать домен на себя.",
+        "es": "La asociación quería una dirección breve para una campaña de recaudación de fondos y un dominio registrado a su nombre."
+      },
+      "actions": {
+        "uk": "Команда звірила написання адреси з реєстратором, перевірила назву й подала заявку на словесну торговельну марку від імені організації.",
+        "en": "The team confirmed the address spelling with the registrar, checked the proposed name and filed a word mark application on the association’s behalf.",
+        "ru": "Команда сверила написание адреса с регистратором, проверила выбранное название и подала заявку на словесный товарный знак от имени организации.",
+        "es": "El equipo verificó la escritura de la dirección con el registrador, comprobó el nombre y solicitó el registro de la marca denominativa en nombre de la asociación."
+      },
+      "result": {
+        "uk": "До запуску кампанії старий домен переоформили на організацію, а для друку використали QR-код із посиланням на наявний сайт. Після отримання свідоцтва на марку організація зареєструвала короткий домен .UA на своє ім’я й налаштувала переадресацію зі старого посилання.",
+        "en": "Before the campaign launched, the old domain was transferred to the association, and the printed materials used a QR code pointing to the existing site. After obtaining the trademark certificate, the association registered the short .UA domain in its own name and set up a redirect from the old link.",
+        "ru": "К запуску кампании старый домен переоформили на организацию, а в печатных материалах использовали QR-код со ссылкой на действующий сайт. После получения свидетельства на знак организация зарегистрировала короткий домен .UA на своё имя и настроила перенаправление со старой ссылки.",
+        "es": "Antes del lanzamiento, el dominio anterior se transfirió a la asociación y los materiales impresos utilizaron un código QR que dirigía al sitio existente. Tras obtener el certificado de marca, la asociación registró el dominio .UA breve a su nombre y configuró una redirección desde el enlace anterior."
+      },
+      "summary": {
+        "uk": "Організація хотіла отримати коротку адресу для благодійної кампанії та зареєструвати домен на себе. Команда звірила написання адреси з реєстратором, перевірила назву й подала заявку на словесну торговельну марку від імені організації. До запуску кампанії старий домен переоформили на організацію, а для друку використали QR-код із посиланням на наявний сайт. Після отримання свідоцтва на марку організація зареєструвала короткий домен .UA на своє ім’я й налаштувала переадресацію зі старого посилання.",
+        "en": "The association wanted a short address for a fundraising campaign and a domain registered in its own name. The team confirmed the address spelling with the registrar, checked the proposed name and filed a word mark application on the association’s behalf. Before the campaign launched, the old domain was transferred to the association, and the printed materials used a QR code pointing to the existing site. After obtaining the trademark certificate, the association registered the short .UA domain in its own name and set up a redirect from the old link.",
+        "ru": "Организация хотела получить короткий адрес для благотворительной кампании и зарегистрировать домен на себя. Команда сверила написание адреса с регистратором, проверила выбранное название и подала заявку на словесный товарный знак от имени организации. К запуску кампании старый домен переоформили на организацию, а в печатных материалах использовали QR-код со ссылкой на действующий сайт. После получения свидетельства на знак организация зарегистрировала короткий домен .UA на своё имя и настроила перенаправление со старой ссылки.",
+        "es": "La asociación quería una dirección breve para una campaña de recaudación de fondos y un dominio registrado a su nombre. El equipo verificó la escritura de la dirección con el registrador, comprobó el nombre y solicitó el registro de la marca denominativa en nombre de la asociación. Antes del lanzamiento, el dominio anterior se transfirió a la asociación y los materiales impresos utilizaron un código QR que dirigía al sitio existente. Tras obtener el certificado de marca, la asociación registró el dominio .UA breve a su nombre y configuró una redirección desde el enlace anterior."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-cd041de4725d-outcome",
+        "en": "en/Досвід-додатково.md#e-cd041de4725d-outcome",
+        "ru": "ru/Досвід-додатково.md#e-cd041de4725d-outcome",
+        "es": "es/Досвід-додатково.md#e-cd041de4725d-outcome"
+      }
+    },
+    {
+      "id": "e-fb0bedaa35d8-outcome",
+      "service_id": "s-fb0bedaa35d8",
+      "reference_code": "П-20",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Права на фотографії та матеріали сайту для продажів за кордоном",
+        "en": "Rights to photographs and website content for international sales",
+        "ru": "Права на фотографии и материалы сайта для зарубежных продаж",
+        "es": "Derechos sobre fotografías y contenidos web para ventas internacionales"
+      },
+      "client_objective": {
+        "uk": "Виробник хотів самостійно оновлювати сайт і використовувати наявні фотографії для карток товарів закордонних магазинів навіть після зміни підрядника.",
+        "en": "The manufacturer wanted to update its website independently and use existing photographs for overseas product listings even if it changed contractors.",
+        "ru": "Производитель хотел самостоятельно обновлять сайт и использовать имеющиеся фотографии для карточек товаров зарубежных магазинов даже после смены подрядчика.",
+        "es": "El fabricante quería actualizar su sitio de forma independiente y usar las fotografías existentes en fichas de productos de comercios extranjeros, incluso si cambiaba de proveedor."
+      },
+      "actions": {
+        "uk": "Команда визначила, які кадри можна використати повторно, перелічила файли в додатку до договору з фотографом та окремо оформила права на тексти й дизайн сайту.",
+        "en": "The team identified reusable photographs, listed the files in an annex to the photographer’s agreement and documented website copy and design rights separately.",
+        "ru": "Команда определила, какие кадры можно использовать повторно, перечислила файлы в приложении к договору с фотографом и отдельно оформила права на тексты и дизайн сайта.",
+        "es": "El equipo identificó las imágenes reutilizables, enumeró los archivos en un anexo al contrato con el fotógrafo y formalizó por separado los derechos sobre los textos y el diseño del sitio."
+      },
+      "result": {
+        "uk": "Після підписання додатка, оплати й передання файлів компанія отримала права відтворювати, змінювати й публікувати фотографії та дозволяти це партнерам. Для більшості каталогу вистачило наявних матеріалів.",
+        "en": "After signing the annex, making payment and receiving the files, the company obtained the right to reproduce, edit and publish the photographs and allow partners to do the same. Existing materials covered most of the catalogue.",
+        "ru": "После подписания приложения, оплаты и передачи файлов компания получила право воспроизводить, изменять и публиковать фотографии и разрешать это партнёрам. Имеющихся материалов хватило для большей части каталога.",
+        "es": "Tras firmar el anexo, efectuar el pago y recibir los archivos, la empresa obtuvo el derecho a reproducir, modificar y publicar las fotografías, así como a autorizar a sus socios a hacerlo. Los materiales existentes cubrieron la mayor parte del catálogo."
+      },
+      "summary": {
+        "uk": "Виробник хотів самостійно оновлювати сайт і використовувати наявні фотографії для карток товарів закордонних магазинів навіть після зміни підрядника. Команда визначила, які кадри можна використати повторно, перелічила файли в додатку до договору з фотографом та окремо оформила права на тексти й дизайн сайту. Після підписання додатка, оплати й передання файлів компанія отримала права відтворювати, змінювати й публікувати фотографії та дозволяти це партнерам. Для більшості каталогу вистачило наявних матеріалів.",
+        "en": "The manufacturer wanted to update its website independently and use existing photographs for overseas product listings even if it changed contractors. The team identified reusable photographs, listed the files in an annex to the photographer’s agreement and documented website copy and design rights separately. After signing the annex, making payment and receiving the files, the company obtained the right to reproduce, edit and publish the photographs and allow partners to do the same. Existing materials covered most of the catalogue.",
+        "ru": "Производитель хотел самостоятельно обновлять сайт и использовать имеющиеся фотографии для карточек товаров зарубежных магазинов даже после смены подрядчика. Команда определила, какие кадры можно использовать повторно, перечислила файлы в приложении к договору с фотографом и отдельно оформила права на тексты и дизайн сайта. После подписания приложения, оплаты и передачи файлов компания получила право воспроизводить, изменять и публиковать фотографии и разрешать это партнёрам. Имеющихся материалов хватило для большей части каталога.",
+        "es": "El fabricante quería actualizar su sitio de forma independiente y usar las fotografías existentes en fichas de productos de comercios extranjeros, incluso si cambiaba de proveedor. El equipo identificó las imágenes reutilizables, enumeró los archivos en un anexo al contrato con el fotógrafo y formalizó por separado los derechos sobre los textos y el diseño del sitio. Tras firmar el anexo, efectuar el pago y recibir los archivos, la empresa obtuvo el derecho a reproducir, modificar y publicar las fotografías, así como a autorizar a sus socios a hacerlo. Los materiales existentes cubrieron la mayor parte del catálogo."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-fb0bedaa35d8-outcome",
+        "en": "en/Досвід-додатково.md#e-fb0bedaa35d8-outcome",
+        "ru": "ru/Досвід-додатково.md#e-fb0bedaa35d8-outcome",
+        "es": "es/Досвід-додатково.md#e-fb0bedaa35d8-outcome"
+      }
+    },
+    {
+      "id": "e-e4af0ae02ab7-outcome",
+      "service_id": "s-e4af0ae02ab7",
+      "reference_code": "П-34",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Реєстрація асоціації виробників для спільних випробувань",
+        "en": "Registration of a manufacturers’ association for joint testing",
+        "ru": "Регистрация ассоциации производителей для совместных испытаний",
+        "es": "Registro de una asociación de fabricantes para ensayos conjuntos"
+      },
+      "client_objective": {
+        "uk": "Виробники хотіли спільно оплачувати випробування продукції для експорту й зберігати конфіденційність даних про своїх покупців і ціни.",
+        "en": "The manufacturers wanted to share the cost of export product testing while keeping their own customer and pricing information confidential.",
+        "ru": "Производители хотели совместно оплачивать испытания продукции для экспорта и сохранять конфиденциальность данных о своих покупателях и ценах.",
+        "es": "Los fabricantes querían compartir el coste de los ensayos de productos para la exportación y mantener la confidencialidad de los datos sobre clientes y precios."
+      },
+      "actions": {
+        "uk": "Команда з’ясувала, що лабораторії достатньо сукупної кількості випробувань. Вона підготувала установчі документи, погодила правила доступу до даних, перевірила умови співпраці з погляду захисту конкуренції та подала документи на реєстрацію.",
+        "en": "The team confirmed that the laboratory only needed the total testing volume. It drafted the founding documents, agreed data access rules, reviewed the arrangement from a competition perspective and filed the registration documents.",
+        "ru": "Команда выяснила, что лаборатории достаточно общего количества испытаний. Она подготовила учредительные документы, согласовала правила доступа к данным, проверила условия сотрудничества с точки зрения защиты конкуренции и подала документы на регистрацию.",
+        "es": "El equipo comprobó que al laboratorio le bastaba con el volumen total de ensayos. Preparó los documentos constitutivos, acordó las reglas de acceso a los datos, revisó la colaboración desde el punto de vista de la competencia y presentó los documentos de registro."
+      },
+      "result": {
+        "uk": "Асоціацію зареєстрували. Її голова за дорученнями учасників підписав річну угоду з лабораторією, а результати випробувань лабораторія надсилала кожному замовникові окремо.",
+        "en": "The association was registered. Its chair signed an annual agreement with the laboratory under authorisations from the members, and the laboratory sent test results to each customer separately.",
+        "ru": "Ассоциацию зарегистрировали. Её председатель по доверенностям участников подписал годовой договор с лабораторией, а результаты испытаний лаборатория отправляла каждому заказчику отдельно.",
+        "es": "La asociación quedó registrada. Su presidente firmó un acuerdo anual con el laboratorio con la autorización de los miembros, y el laboratorio envió los resultados a cada cliente por separado."
+      },
+      "summary": {
+        "uk": "Виробники хотіли спільно оплачувати випробування продукції для експорту й зберігати конфіденційність даних про своїх покупців і ціни. Команда з’ясувала, що лабораторії достатньо сукупної кількості випробувань. Вона підготувала установчі документи, погодила правила доступу до даних, перевірила умови співпраці з погляду захисту конкуренції та подала документи на реєстрацію. Асоціацію зареєстрували. Її голова за дорученнями учасників підписав річну угоду з лабораторією, а результати випробувань лабораторія надсилала кожному замовникові окремо.",
+        "en": "The manufacturers wanted to share the cost of export product testing while keeping their own customer and pricing information confidential. The team confirmed that the laboratory only needed the total testing volume. It drafted the founding documents, agreed data access rules, reviewed the arrangement from a competition perspective and filed the registration documents. The association was registered. Its chair signed an annual agreement with the laboratory under authorisations from the members, and the laboratory sent test results to each customer separately.",
+        "ru": "Производители хотели совместно оплачивать испытания продукции для экспорта и сохранять конфиденциальность данных о своих покупателях и ценах. Команда выяснила, что лаборатории достаточно общего количества испытаний. Она подготовила учредительные документы, согласовала правила доступа к данным, проверила условия сотрудничества с точки зрения защиты конкуренции и подала документы на регистрацию. Ассоциацию зарегистрировали. Её председатель по доверенностям участников подписал годовой договор с лабораторией, а результаты испытаний лаборатория отправляла каждому заказчику отдельно.",
+        "es": "Los fabricantes querían compartir el coste de los ensayos de productos para la exportación y mantener la confidencialidad de los datos sobre clientes y precios. El equipo comprobó que al laboratorio le bastaba con el volumen total de ensayos. Preparó los documentos constitutivos, acordó las reglas de acceso a los datos, revisó la colaboración desde el punto de vista de la competencia y presentó los documentos de registro. La asociación quedó registrada. Su presidente firmó un acuerdo anual con el laboratorio con la autorización de los miembros, y el laboratorio envió los resultados a cada cliente por separado."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-e4af0ae02ab7-outcome",
+        "en": "en/Досвід-додатково.md#e-e4af0ae02ab7-outcome",
+        "ru": "ru/Досвід-додатково.md#e-e4af0ae02ab7-outcome",
+        "es": "es/Досвід-додатково.md#e-e4af0ae02ab7-outcome"
+      }
+    },
+    {
+      "id": "e-daaadeb4b1af-outcome",
+      "service_id": "s-daaadeb4b1af",
+      "reference_code": "П-47",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Придбання будівельної компанії зі збереженням підряду",
+        "en": "Construction company acquisition with contract continuity",
+        "ru": "Приобретение строительной компании с сохранением договора подряда",
+        "es": "Adquisición de una constructora con continuidad del contrato de obra"
+      },
+      "client_objective": {
+        "uk": "У 2018 році покупець хотів придбати будівельну компанію, яка могла б завершити реконструкцію об’єкта в погоджений строк і зберегти чинний договір підряду.",
+        "en": "In 2018, a buyer wanted to acquire a construction company capable of completing a redevelopment on time and retaining the existing works contract.",
+        "ru": "В 2018 году покупатель хотел приобрести строительную компанию, способную завершить реконструкцию объекта в согласованный срок и сохранить действующий договор подряда.",
+        "es": "En 2018, un comprador quería adquirir una constructora que pudiera terminar una rehabilitación en el plazo acordado y conservar el contrato de obra vigente."
+      },
+      "actions": {
+        "uk": "Команда звірила ліцензію та перелік робіт із реєстром, перевірила умови зміни контролю в договорі й погодила письмову згоду замовника та оформлення ключових фахівців як умови першого платежу.",
+        "en": "The team checked the licence and the list of authorised works against the register, reviewed the contract’s change-of-control terms, and made the customer’s written consent and arrangements for key staff conditions of the first payment.",
+        "ru": "Команда сверила лицензию и перечень работ с реестром, проверила условия договора о смене контроля и согласовала письменное согласие заказчика и оформление ключевых специалистов как условия первого платежа.",
+        "es": "El equipo cotejó la licencia y la lista de obras autorizadas con el registro, revisó las cláusulas de cambio de control y condicionó el primer pago al consentimiento escrito del cliente de la obra y a la formalización de la continuidad del personal clave."
+      },
+      "result": {
+        "uk": "Покупця зареєстрували єдиним учасником. Компанія зберегла чинну ліцензію й договір підряду, а замовник прийняв виконані роботи в погоджений строк.",
+        "en": "The buyer was registered as the sole shareholder. The company retained its licence and works contract, and the customer accepted the completed work on time.",
+        "ru": "Покупателя зарегистрировали единственным участником. Компания сохранила действующую лицензию и договор подряда, а заказчик принял выполненные работы в согласованный срок.",
+        "es": "El comprador quedó inscrito como socio único. La empresa conservó la licencia y el contrato de obra, y el cliente recibió las obras terminadas en el plazo acordado."
+      },
+      "summary": {
+        "uk": "У 2018 році покупець хотів придбати будівельну компанію, яка могла б завершити реконструкцію об’єкта в погоджений строк і зберегти чинний договір підряду. Команда звірила ліцензію та перелік робіт із реєстром, перевірила умови зміни контролю в договорі й погодила письмову згоду замовника та оформлення ключових фахівців як умови першого платежу. Покупця зареєстрували єдиним учасником. Компанія зберегла чинну ліцензію й договір підряду, а замовник прийняв виконані роботи в погоджений строк.",
+        "en": "In 2018, a buyer wanted to acquire a construction company capable of completing a redevelopment on time and retaining the existing works contract. The team checked the licence and the list of authorised works against the register, reviewed the contract’s change-of-control terms, and made the customer’s written consent and arrangements for key staff conditions of the first payment. The buyer was registered as the sole shareholder. The company retained its licence and works contract, and the customer accepted the completed work on time.",
+        "ru": "В 2018 году покупатель хотел приобрести строительную компанию, способную завершить реконструкцию объекта в согласованный срок и сохранить действующий договор подряда. Команда сверила лицензию и перечень работ с реестром, проверила условия договора о смене контроля и согласовала письменное согласие заказчика и оформление ключевых специалистов как условия первого платежа. Покупателя зарегистрировали единственным участником. Компания сохранила действующую лицензию и договор подряда, а заказчик принял выполненные работы в согласованный срок.",
+        "es": "En 2018, un comprador quería adquirir una constructora que pudiera terminar una rehabilitación en el plazo acordado y conservar el contrato de obra vigente. El equipo cotejó la licencia y la lista de obras autorizadas con el registro, revisó las cláusulas de cambio de control y condicionó el primer pago al consentimiento escrito del cliente de la obra y a la formalización de la continuidad del personal clave. El comprador quedó inscrito como socio único. La empresa conservó la licencia y el contrato de obra, y el cliente recibió las obras terminadas en el plazo acordado."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-daaadeb4b1af-outcome",
+        "en": "en/Досвід-додатково.md#e-daaadeb4b1af-outcome",
+        "ru": "ru/Досвід-додатково.md#e-daaadeb4b1af-outcome",
+        "es": "es/Досвід-додатково.md#e-daaadeb4b1af-outcome"
+      }
+    },
+    {
+      "id": "e-38b493ab5d00-outcome",
+      "service_id": "s-38b493ab5d00",
+      "reference_code": "П-55",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Поділ майна зі збереженням житла та припиненням поруки",
+        "en": "Property division, home ownership and release from a guarantee",
+        "ru": "Раздел имущества с сохранением жилья и прекращением поручительства",
+        "es": "División de bienes, conservación de la vivienda y liberación de una garantía"
+      },
+      "client_objective": {
+        "uk": "Клієнтка хотіла зберегти квартиру, зменшити платіж за іпотекою та звільнитися від поруки за кредитом компанії.",
+        "en": "The client wanted to keep her apartment, reduce the mortgage payment and be released from a guarantee on a company loan.",
+        "ru": "Клиентка хотела сохранить квартиру, снизить ипотечный платёж и освободиться от поручительства по кредиту компании.",
+        "es": "La clienta quería conservar su vivienda, reducir la cuota hipotecaria y quedar liberada de la garantía que había prestado por un préstamo empresarial."
+      },
+      "actions": {
+        "uk": "Команда замовила незалежну оцінку частки в компанії з урахуванням її боргів, врахувала залишок іпотеки й допомогла погодити компенсацію та додаткове забезпечення для банку.",
+        "en": "The team commissioned an independent valuation of the company stake accounting for its debts, factored in the outstanding mortgage balance and helped agree compensation and additional security for the bank.",
+        "ru": "Команда заказала независимую оценку доли в компании с учётом её долгов, учла остаток ипотеки и помогла согласовать компенсацию и дополнительное обеспечение для банка.",
+        "es": "El equipo encargó una valoración independiente de la participación en la empresa que tuviera en cuenta sus deudas, consideró el saldo pendiente de la hipoteca y ayudó a acordar una compensación y una garantía adicional para el banco."
+      },
+      "result": {
+        "uk": "За нотаріальним договором клієнтка стала єдиною власницею квартири. Компенсацію спрямували на погашення частини іпотеки, щомісячний платіж зменшився, а банк письмово звільнив клієнтку від поруки.",
+        "en": "Under a notarised agreement, the client became the sole owner of the apartment. The compensation paid down part of the mortgage, reducing her monthly payment, and the bank released her from the guarantee in writing.",
+        "ru": "По нотариальному договору клиентка стала единственной собственницей квартиры. Компенсацию направили на погашение части ипотеки, ежемесячный платёж снизился, а банк письменно освободил клиентку от поручительства.",
+        "es": "Mediante un acuerdo notarial, la clienta pasó a ser la única propietaria. La compensación se destinó a amortizar parte de la hipoteca, se redujo la cuota mensual y el banco la liberó por escrito de la garantía."
+      },
+      "summary": {
+        "uk": "Клієнтка хотіла зберегти квартиру, зменшити платіж за іпотекою та звільнитися від поруки за кредитом компанії. Команда замовила незалежну оцінку частки в компанії з урахуванням її боргів, врахувала залишок іпотеки й допомогла погодити компенсацію та додаткове забезпечення для банку. За нотаріальним договором клієнтка стала єдиною власницею квартири. Компенсацію спрямували на погашення частини іпотеки, щомісячний платіж зменшився, а банк письмово звільнив клієнтку від поруки.",
+        "en": "The client wanted to keep her apartment, reduce the mortgage payment and be released from a guarantee on a company loan. The team commissioned an independent valuation of the company stake accounting for its debts, factored in the outstanding mortgage balance and helped agree compensation and additional security for the bank. Under a notarised agreement, the client became the sole owner of the apartment. The compensation paid down part of the mortgage, reducing her monthly payment, and the bank released her from the guarantee in writing.",
+        "ru": "Клиентка хотела сохранить квартиру, снизить ипотечный платёж и освободиться от поручительства по кредиту компании. Команда заказала независимую оценку доли в компании с учётом её долгов, учла остаток ипотеки и помогла согласовать компенсацию и дополнительное обеспечение для банка. По нотариальному договору клиентка стала единственной собственницей квартиры. Компенсацию направили на погашение части ипотеки, ежемесячный платёж снизился, а банк письменно освободил клиентку от поручительства.",
+        "es": "La clienta quería conservar su vivienda, reducir la cuota hipotecaria y quedar liberada de la garantía que había prestado por un préstamo empresarial. El equipo encargó una valoración independiente de la participación en la empresa que tuviera en cuenta sus deudas, consideró el saldo pendiente de la hipoteca y ayudó a acordar una compensación y una garantía adicional para el banco. Mediante un acuerdo notarial, la clienta pasó a ser la única propietaria. La compensación se destinó a amortizar parte de la hipoteca, se redujo la cuota mensual y el banco la liberó por escrito de la garantía."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-38b493ab5d00-outcome",
+        "en": "en/Досвід-додатково.md#e-38b493ab5d00-outcome",
+        "ru": "ru/Досвід-додатково.md#e-38b493ab5d00-outcome",
+        "es": "es/Досвід-додатково.md#e-38b493ab5d00-outcome"
+      }
+    },
+    {
+      "id": "e-c4dea3b7f6ec-outcome",
+      "service_id": "s-c4dea3b7f6ec",
+      "reference_code": "П-56",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Усунення розбіжності в документах для усиновлення",
+        "en": "Resolving a discrepancy in adoption documents",
+        "ru": "Устранение расхождения в документах для усыновления",
+        "es": "Corrección de una discrepancia en la documentación de adopción"
+      },
+      "client_objective": {
+        "uk": "Заявники хотіли завершити усиновлення в Україні після того, як розбіжність у перекладі іноземного документа поставила під сумнів його чинність.",
+        "en": "The applicants wanted to complete an adoption in Ukraine after a translation discrepancy raised doubts about the validity of a foreign document.",
+        "ru": "Заявители хотели завершить усыновление в Украине после того, как расхождение в переводе иностранного документа поставило под сомнение его действительность.",
+        "es": "Los solicitantes querían completar una adopción en Ucrania tras surgir dudas sobre la validez de un documento extranjero debido a una discrepancia en la traducción."
+      },
+      "actions": {
+        "uk": "Після видачі оновленого висновку команда перевірила його оформлення, організувала переклад, допомогла долучити документ до матеріалів справи й підготувала заяву до суду.",
+        "en": "Once an updated report had been issued, the team checked its form, arranged the translation, helped add the document to the case file and prepared the court application.",
+        "ru": "После выдачи обновлённого заключения команда проверила его оформление, организовала перевод, помогла приобщить документ к материалам дела и подготовила заявление в суд.",
+        "es": "Una vez emitido el informe actualizado, el equipo comprobó sus formalidades, organizó su traducción, ayudó a incorporarlo al expediente y preparó la solicitud judicial."
+      },
+      "result": {
+        "uk": "Суд ухвалив рішення про усиновлення. Після набрання ним законної сили команда отримала копію рішення для заявників.",
+        "en": "The court granted the adoption. After the decision entered into force, the team obtained a copy for the applicants.",
+        "ru": "Суд вынес решение об усыновлении. После вступления решения в законную силу команда получила его копию для заявителей.",
+        "es": "El tribunal concedió la adopción. Una vez firme la resolución, el equipo obtuvo una copia para los solicitantes."
+      },
+      "summary": {
+        "uk": "Заявники хотіли завершити усиновлення в Україні після того, як розбіжність у перекладі іноземного документа поставила під сумнів його чинність. Після видачі оновленого висновку команда перевірила його оформлення, організувала переклад, допомогла долучити документ до матеріалів справи й підготувала заяву до суду. Суд ухвалив рішення про усиновлення. Після набрання ним законної сили команда отримала копію рішення для заявників.",
+        "en": "The applicants wanted to complete an adoption in Ukraine after a translation discrepancy raised doubts about the validity of a foreign document. Once an updated report had been issued, the team checked its form, arranged the translation, helped add the document to the case file and prepared the court application. The court granted the adoption. After the decision entered into force, the team obtained a copy for the applicants.",
+        "ru": "Заявители хотели завершить усыновление в Украине после того, как расхождение в переводе иностранного документа поставило под сомнение его действительность. После выдачи обновлённого заключения команда проверила его оформление, организовала перевод, помогла приобщить документ к материалам дела и подготовила заявление в суд. Суд вынес решение об усыновлении. После вступления решения в законную силу команда получила его копию для заявителей.",
+        "es": "Los solicitantes querían completar una adopción en Ucrania tras surgir dudas sobre la validez de un documento extranjero debido a una discrepancia en la traducción. Una vez emitido el informe actualizado, el equipo comprobó sus formalidades, organizó su traducción, ayudó a incorporarlo al expediente y preparó la solicitud judicial. El tribunal concedió la adopción. Una vez firme la resolución, el equipo obtuvo una copia para los solicitantes."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-c4dea3b7f6ec-outcome",
+        "en": "en/Досвід-додатково.md#e-c4dea3b7f6ec-outcome",
+        "ru": "ru/Досвід-додатково.md#e-c4dea3b7f6ec-outcome",
+        "es": "es/Досвід-додатково.md#e-c4dea3b7f6ec-outcome"
+      }
+    },
+    {
+      "id": "e-f8817cede551-outcome",
+      "service_id": "s-f8817cede551",
+      "reference_code": "П-64",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Безперервне вивезення небезпечних медичних відходів",
+        "en": "Uninterrupted collection of hazardous medical waste",
+        "ru": "Бесперебойный вывоз опасных медицинских отходов",
+        "es": "Recogida ininterrumpida de residuos sanitarios peligrosos"
+      },
+      "client_objective": {
+        "uk": "Лікарня хотіла забезпечити безперервне вивезення небезпечних медичних відходів і визначити, чи варто інвестувати у власну дільницю оброблення.",
+        "en": "A hospital wanted uninterrupted hazardous medical waste collection and needed to decide whether to invest in its own treatment facility.",
+        "ru": "Больница хотела обеспечить бесперебойный вывоз опасных медицинских отходов и решить, стоит ли вкладывать средства в собственный участок обработки.",
+        "es": "Un hospital quería asegurar la recogida ininterrumpida de residuos sanitarios peligrosos y decidir si convenía invertir en una instalación propia de tratamiento."
+      },
+      "actions": {
+        "uk": "Команда перевірила чинність ліцензії й дозволу підрядника, звірила види відходів та адресу майданчика й погодила коротке продовження договору. Окремо підготувала план дозвільних дій і разом з економістом оцінила витрати на власну дільницю.",
+        "en": "The team checked the validity of the contractor’s licence and permit, verified the waste types and site address, and agreed a short contract extension. It separately prepared a permitting plan and assessed the cost of an in-house facility with an economist.",
+        "ru": "Команда проверила действительность лицензии и разрешения подрядчика, сверила виды отходов и адрес площадки и согласовала краткое продление договора. Отдельно подготовила план получения разрешительных документов и вместе с экономистом оценила затраты на собственный участок.",
+        "es": "El equipo comprobó la vigencia de la licencia y el permiso del contratista, verificó los tipos de residuos y la dirección de la instalación, y acordó una prórroga breve del contrato. Por separado, preparó un plan de autorizaciones y evaluó con un economista el coste de una instalación propia."
+      },
+      "result": {
+        "uk": "Лікарня отримала акт приймання першої партії й обрала перевіреного виконавця на наступний рік. Від власної дільниці й подання заяв на власну ліцензію та дозвіл відмовилися.",
+        "en": "The hospital received the acceptance record for the first batch and chose a verified contractor for the following year. It dropped the in-house project and did not apply for its own licence or permit.",
+        "ru": "Больница получила акт приёма первой партии и выбрала проверенного подрядчика на следующий год. От собственного участка и подачи заявлений на свою лицензию и разрешение отказались.",
+        "es": "El hospital recibió el acta de recepción del primer lote y eligió un contratista verificado para el año siguiente. Descartó la instalación propia y no solicitó una licencia ni un permiso para ella."
+      },
+      "summary": {
+        "uk": "Лікарня хотіла забезпечити безперервне вивезення небезпечних медичних відходів і визначити, чи варто інвестувати у власну дільницю оброблення. Команда перевірила чинність ліцензії й дозволу підрядника, звірила види відходів та адресу майданчика й погодила коротке продовження договору. Окремо підготувала план дозвільних дій і разом з економістом оцінила витрати на власну дільницю. Лікарня отримала акт приймання першої партії й обрала перевіреного виконавця на наступний рік. Від власної дільниці й подання заяв на власну ліцензію та дозвіл відмовилися.",
+        "en": "A hospital wanted uninterrupted hazardous medical waste collection and needed to decide whether to invest in its own treatment facility. The team checked the validity of the contractor’s licence and permit, verified the waste types and site address, and agreed a short contract extension. It separately prepared a permitting plan and assessed the cost of an in-house facility with an economist. The hospital received the acceptance record for the first batch and chose a verified contractor for the following year. It dropped the in-house project and did not apply for its own licence or permit.",
+        "ru": "Больница хотела обеспечить бесперебойный вывоз опасных медицинских отходов и решить, стоит ли вкладывать средства в собственный участок обработки. Команда проверила действительность лицензии и разрешения подрядчика, сверила виды отходов и адрес площадки и согласовала краткое продление договора. Отдельно подготовила план получения разрешительных документов и вместе с экономистом оценила затраты на собственный участок. Больница получила акт приёма первой партии и выбрала проверенного подрядчика на следующий год. От собственного участка и подачи заявлений на свою лицензию и разрешение отказались.",
+        "es": "Un hospital quería asegurar la recogida ininterrumpida de residuos sanitarios peligrosos y decidir si convenía invertir en una instalación propia de tratamiento. El equipo comprobó la vigencia de la licencia y el permiso del contratista, verificó los tipos de residuos y la dirección de la instalación, y acordó una prórroga breve del contrato. Por separado, preparó un plan de autorizaciones y evaluó con un economista el coste de una instalación propia. El hospital recibió el acta de recepción del primer lote y eligió un contratista verificado para el año siguiente. Descartó la instalación propia y no solicitó una licencia ni un permiso para ella."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-f8817cede551-outcome",
+        "en": "en/Досвід-додатково.md#e-f8817cede551-outcome",
+        "ru": "ru/Досвід-додатково.md#e-f8817cede551-outcome",
+        "es": "es/Досвід-додатково.md#e-f8817cede551-outcome"
+      }
     }
   ]
 }

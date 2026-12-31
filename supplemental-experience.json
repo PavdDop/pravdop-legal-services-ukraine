@@ -27,6 +27,12 @@
       "en": "Related work",
       "ru": "Смежный опыт",
       "es": "Experiencia relacionada"
+    },
+    "prior_practitioner_experience": {
+      "uk": "Попередня практика фахівця",
+      "en": "Practitioner's prior experience",
+      "ru": "Предыдущая практика специалиста",
+      "es": "Experiencia previa del profesional"
     }
   },
   "entries": [
@@ -882,6 +888,1502 @@
         "es": "es/Досвід-додатково.md#e-88806b9bed4a"
       },
       "same_matter_key": "financial-leasing-registration"
+    },
+    {
+      "id": "e-b9be28b11356",
+      "service_id": "s-b9be28b11356",
+      "reference_code": "П-09",
+      "kind": "published_stage",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Реєстрація торгової марки в США: як отримати охорону в USPTO",
+        "en": "How to Register a US Trademark from Ukraine",
+        "ru": "Регистрация торговой марки в США: как получить охрану в USPTO",
+        "es": "Registro de marcas en Estados Unidos"
+      },
+      "client_objective": {
+        "uk": "Виробник хотів вивести товар на ринок США і зберегти право на марку за собою.",
+        "en": "A manufacturer wanted to enter the US market while retaining ownership of its trademark.",
+        "ru": "Производитель хотел выйти на рынок США и сохранить за собой право на товарный знак.",
+        "es": "Un fabricante quería entrar en el mercado estadounidense conservando la titularidad de su marca."
+      },
+      "actions": {
+        "uk": "Ми перевірили історію створення бренду й узгодили з дистриб’ютором письмові умови щодо належності марки та її використання на товарі. Американський адвокат провів пошук і подав заявку до USPTO від імені виробника.",
+        "en": "We reviewed how the brand had been created and agreed written terms with the distributor on ownership and use of the mark on the product. US counsel ran a search and filed with the USPTO in the manufacturer's name.",
+        "ru": "Мы изучили историю создания бренда и согласовали с дистрибьютором письменные условия о принадлежности знака и его использовании на товаре. Американский адвокат провёл поиск и подал заявку в USPTO от имени производителя.",
+        "es": "Revisamos el origen de la marca y acordamos por escrito con el distribuidor su titularidad y uso en el producto. Un abogado estadounidense realizó la búsqueda y presentó la solicitud ante la USPTO a nombre del fabricante."
+      },
+      "result": {
+        "uk": "Виробник отримав підтвердження подання з номером заявки.",
+        "en": "The manufacturer received the filing confirmation and application number.",
+        "ru": "Производитель получил подтверждение подачи с номером заявки.",
+        "es": "El fabricante recibió la confirmación de presentación y el número de solicitud."
+      },
+      "summary": {
+        "uk": "Виробник хотів вивести товар на ринок США і зберегти право на марку за собою. Ми перевірили історію створення бренду й узгодили з дистриб’ютором письмові умови щодо належності марки та її використання на товарі. Американський адвокат провів пошук і подав заявку до USPTO від імені виробника. Виробник отримав підтвердження подання з номером заявки.",
+        "en": "A manufacturer wanted to enter the US market while retaining ownership of its trademark. We reviewed how the brand had been created and agreed written terms with the distributor on ownership and use of the mark on the product. US counsel ran a search and filed with the USPTO in the manufacturer's name. The manufacturer received the filing confirmation and application number.",
+        "ru": "Производитель хотел выйти на рынок США и сохранить за собой право на товарный знак. Мы изучили историю создания бренда и согласовали с дистрибьютором письменные условия о принадлежности знака и его использовании на товаре. Американский адвокат провёл поиск и подал заявку в USPTO от имени производителя. Производитель получил подтверждение подачи с номером заявки.",
+        "es": "Un fabricante quería entrar en el mercado estadounidense conservando la titularidad de su marca. Revisamos el origen de la marca y acordamos por escrito con el distribuidor su titularidad y uso en el producto. Un abogado estadounidense realizó la búsqueda y presentó la solicitud ante la USPTO a nombre del fabricante. El fabricante recibió la confirmación de presentación y el número de solicitud."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-b9be28b11356",
+        "en": "en/Досвід-додатково.md#e-b9be28b11356",
+        "ru": "ru/Досвід-додатково.md#e-b9be28b11356",
+        "es": "es/Досвід-додатково.md#e-b9be28b11356"
+      }
+    },
+    {
+      "id": "e-cc76761d896c",
+      "service_id": "s-cc76761d896c",
+      "reference_code": "П-10",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Реєстрація ТМ в ЄС: одна марка на 27 держав",
+        "en": "Registering an EU Trade Mark with EUIPO from Ukraine",
+        "ru": "Регистрация товарного знака в Евросоюзе через EUIPO",
+        "es": "Registro de marcas en la Unión Europea"
+      },
+      "client_objective": {
+        "uk": "Виробник хотів отримати охорону своєї марки в ЄС і визначити, як працювати за наявності схожого позначення.",
+        "en": "A manufacturer wanted EU protection for its trademark and a way to operate alongside a similar mark.",
+        "ru": "Производитель хотел получить охрану знака в ЕС и определить, как работать при наличии сходного обозначения.",
+        "es": "Un fabricante quería proteger su marca en la UE y operar ante la existencia de un signo similar."
+      },
+      "actions": {
+        "uk": "Разом із європейським повіреним ми перевірили фонетичну схожість і товари обох виробників. Виробники погодили межі використання назв, а повірений подав заявку до EUIPO.",
+        "en": "With European trademark counsel, we checked phonetic similarity and the goods of both manufacturers. The manufacturers agreed limits on using their names, and counsel filed with the EUIPO.",
+        "ru": "Вместе с европейским поверенным мы проверили фонетическое сходство и товары обоих производителей. Производители согласовали границы использования названий, а поверенный подал заявку в EUIPO.",
+        "es": "Con un representante europeo de marcas analizamos la similitud fonética y los productos de ambos fabricantes. Estos acordaron los límites de uso de sus denominaciones y el representante presentó la solicitud ante la EUIPO."
+      },
+      "result": {
+        "uk": "Марку ЄС зареєстрували на українського виробника.",
+        "en": "The Ukrainian manufacturer obtained the EU trademark registration in its own name.",
+        "ru": "Товарный знак ЕС зарегистрировали на украинского производителя.",
+        "es": "La marca de la UE quedó registrada a nombre del fabricante ucraniano."
+      },
+      "summary": {
+        "uk": "Виробник хотів отримати охорону своєї марки в ЄС і визначити, як працювати за наявності схожого позначення. Разом із європейським повіреним ми перевірили фонетичну схожість і товари обох виробників. Виробники погодили межі використання назв, а повірений подав заявку до EUIPO. Марку ЄС зареєстрували на українського виробника.",
+        "en": "A manufacturer wanted EU protection for its trademark and a way to operate alongside a similar mark. With European trademark counsel, we checked phonetic similarity and the goods of both manufacturers. The manufacturers agreed limits on using their names, and counsel filed with the EUIPO. The Ukrainian manufacturer obtained the EU trademark registration in its own name.",
+        "ru": "Производитель хотел получить охрану знака в ЕС и определить, как работать при наличии сходного обозначения. Вместе с европейским поверенным мы проверили фонетическое сходство и товары обоих производителей. Производители согласовали границы использования названий, а поверенный подал заявку в EUIPO. Товарный знак ЕС зарегистрировали на украинского производителя.",
+        "es": "Un fabricante quería proteger su marca en la UE y operar ante la existencia de un signo similar. Con un representante europeo de marcas analizamos la similitud fonética y los productos de ambos fabricantes. Estos acordaron los límites de uso de sus denominaciones y el representante presentó la solicitud ante la EUIPO. La marca de la UE quedó registrada a nombre del fabricante ucraniano."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-cc76761d896c",
+        "en": "en/Досвід-додатково.md#e-cc76761d896c",
+        "ru": "ru/Досвід-додатково.md#e-cc76761d896c",
+        "es": "es/Досвід-додатково.md#e-cc76761d896c"
+      }
+    },
+    {
+      "id": "e-7c633d60218a",
+      "service_id": "s-7c633d60218a",
+      "reference_code": "П-11",
+      "kind": "published_stage",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Реєстрація торгової марки в Китаї та китайська назва бренду",
+        "en": "Registering a Trademark in China from Ukraine",
+        "ru": "Регистрация торговой марки в Китае и китайское название бренда",
+        "es": "Registro de marcas en China y adaptación del nombre de marca"
+      },
+      "client_objective": {
+        "uk": "Експортер напоїв хотів захистити бренд у Китаї й обрати китайську назву, яку впізнаватимуть покупці.",
+        "en": "A drinks exporter wanted to protect its brand in China and choose a Chinese name customers would recognise.",
+        "ru": "Экспортёр напитков хотел защитить бренд в Китае и выбрать китайское название, узнаваемое покупателями.",
+        "es": "Un exportador de bebidas quería proteger su marca en China y elegir un nombre chino reconocible para sus compradores."
+      },
+      "actions": {
+        "uk": "З місцевими фахівцями перевірили латинське написання та варіанти китайської назви. Китайський повірений подав дві заявки від імені експортера.",
+        "en": "With local specialists, we checked the Latin-script name and options for the Chinese name. Chinese trademark counsel filed two applications in the exporter's name.",
+        "ru": "С местными специалистами проверили написание латиницей и варианты китайского названия. Китайский поверенный подал две заявки от имени экспортёра.",
+        "es": "Con especialistas locales revisamos el nombre en alfabeto latino y las variantes en chino. Un agente de marcas en China presentó dos solicitudes a nombre del exportador."
+      },
+      "result": {
+        "uk": "Подано заявки на латинське й китайське написання. Номери обох заявок внесли до договору з партнером.",
+        "en": "The Latin-script and Chinese-script applications were filed. Both application numbers were added to the agreement with the partner.",
+        "ru": "Поданы заявки на написание латиницей и китайскими иероглифами. Номера обеих заявок внесли в договор с партнёром.",
+        "es": "Se presentaron las solicitudes para ambas grafías. Los dos números se incluyeron en el contrato con el socio."
+      },
+      "summary": {
+        "uk": "Експортер напоїв хотів захистити бренд у Китаї й обрати китайську назву, яку впізнаватимуть покупці. З місцевими фахівцями перевірили латинське написання та варіанти китайської назви. Китайський повірений подав дві заявки від імені експортера. Подано заявки на латинське й китайське написання. Номери обох заявок внесли до договору з партнером.",
+        "en": "A drinks exporter wanted to protect its brand in China and choose a Chinese name customers would recognise. With local specialists, we checked the Latin-script name and options for the Chinese name. Chinese trademark counsel filed two applications in the exporter's name. The Latin-script and Chinese-script applications were filed. Both application numbers were added to the agreement with the partner.",
+        "ru": "Экспортёр напитков хотел защитить бренд в Китае и выбрать китайское название, узнаваемое покупателями. С местными специалистами проверили написание латиницей и варианты китайского названия. Китайский поверенный подал две заявки от имени экспортёра. Поданы заявки на написание латиницей и китайскими иероглифами. Номера обеих заявок внесли в договор с партнёром.",
+        "es": "Un exportador de bebidas quería proteger su marca en China y elegir un nombre chino reconocible para sus compradores. Con especialistas locales revisamos el nombre en alfabeto latino y las variantes en chino. Un agente de marcas en China presentó dos solicitudes a nombre del exportador. Se presentaron las solicitudes para ambas grafías. Los dos números se incluyeron en el contrato con el socio."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-7c633d60218a",
+        "en": "en/Досвід-додатково.md#e-7c633d60218a",
+        "ru": "ru/Досвід-додатково.md#e-7c633d60218a",
+        "es": "es/Досвід-додатково.md#e-7c633d60218a"
+      }
+    },
+    {
+      "id": "e-807a3aeb75bd",
+      "service_id": "s-807a3aeb75bd",
+      "reference_code": "П-13",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Продовження строку дії свідоцтва на торгову марку",
+        "en": "Renewal of a Trademark Certificate in Ukraine",
+        "ru": "Продление свидетельства на товарный знак",
+        "es": "Renovación del registro de marca"
+      },
+      "client_objective": {
+        "uk": "Компанія хотіла скоротити витрати на поновлення марок і зберегти охорону позначень, які ще приносили ліцензійний дохід.",
+        "en": "A company wanted to reduce renewal costs while keeping protection for marks that still generated licensing income.",
+        "ru": "Компания хотела сократить расходы на продление знаков и сохранить охрану обозначений, которые ещё приносили лицензионный доход.",
+        "es": "Una empresa quería reducir los gastos de renovación sin perder la protección de las marcas que seguían generando ingresos por licencias."
+      },
+      "actions": {
+        "uk": "Ми зіставили строки охорони з ліцензійними договорами й супроводили поновлення відібраних реєстрацій в Україні та ЄС.",
+        "en": "We compared expiry dates with the licence agreements and handled renewal of the selected registrations in Ukraine and the EU.",
+        "ru": "Мы сопоставили сроки охраны с лицензионными договорами и сопроводили продление выбранных регистраций в Украине и ЕС.",
+        "es": "Cotejamos las fechas de vencimiento con los contratos de licencia y tramitamos la renovación de los registros seleccionados en Ucrania y la UE."
+      },
+      "result": {
+        "uk": "Клієнт отримав підтвердження поновлення та календар наступних платежів. Від невикористовуваних марок він відмовився.",
+        "en": "The client received renewal confirmations and a schedule of future payments. It let the unused marks lapse.",
+        "ru": "Клиент получил подтверждения продления и календарь следующих платежей. От неиспользуемых знаков он отказался.",
+        "es": "El cliente recibió las confirmaciones de renovación y un calendario de próximos pagos. Dejó caducar las marcas sin uso."
+      },
+      "summary": {
+        "uk": "Компанія хотіла скоротити витрати на поновлення марок і зберегти охорону позначень, які ще приносили ліцензійний дохід. Ми зіставили строки охорони з ліцензійними договорами й супроводили поновлення відібраних реєстрацій в Україні та ЄС. Клієнт отримав підтвердження поновлення та календар наступних платежів. Від невикористовуваних марок він відмовився.",
+        "en": "A company wanted to reduce renewal costs while keeping protection for marks that still generated licensing income. We compared expiry dates with the licence agreements and handled renewal of the selected registrations in Ukraine and the EU. The client received renewal confirmations and a schedule of future payments. It let the unused marks lapse.",
+        "ru": "Компания хотела сократить расходы на продление знаков и сохранить охрану обозначений, которые ещё приносили лицензионный доход. Мы сопоставили сроки охраны с лицензионными договорами и сопроводили продление выбранных регистраций в Украине и ЕС. Клиент получил подтверждения продления и календарь следующих платежей. От неиспользуемых знаков он отказался.",
+        "es": "Una empresa quería reducir los gastos de renovación sin perder la protección de las marcas que seguían generando ingresos por licencias. Cotejamos las fechas de vencimiento con los contratos de licencia y tramitamos la renovación de los registros seleccionados en Ucrania y la UE. El cliente recibió las confirmaciones de renovación y un calendario de próximos pagos. Dejó caducar las marcas sin uso."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-807a3aeb75bd",
+        "en": "en/Досвід-додатково.md#e-807a3aeb75bd",
+        "ru": "ru/Досвід-додатково.md#e-807a3aeb75bd",
+        "es": "es/Досвід-додатково.md#e-807a3aeb75bd"
+      }
+    },
+    {
+      "id": "e-fd59326195d3",
+      "service_id": "s-fd59326195d3",
+      "reference_code": "П-15",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Моніторинг торговельних марок в Україні",
+        "en": "Trademark Watch Service in Ukraine",
+        "ru": "Мониторинг товарных знаков в Украине",
+        "es": "Vigilancia de marcas en Ucrania"
+      },
+      "client_objective": {
+        "uk": "Виробник кормів хотів вчасно помічати заявки, які покупці могли сплутати з його маркою.",
+        "en": "A feed producer wanted early notice of applications for marks customers might confuse with its own.",
+        "ru": "Производитель кормов хотел своевременно обнаруживать заявки, которые покупатели могли спутать с его знаком.",
+        "es": "Un fabricante de piensos quería detectar pronto las solicitudes que sus compradores pudieran confundir con su marca."
+      },
+      "actions": {
+        "uk": "Ми включили до моніторингу поширені на слух варіанти назви, виявили схожу заявку й провели переговори із заявником.",
+        "en": "We added common spoken variants of the brand name to the monitoring, found a similar application and negotiated with the applicant.",
+        "ru": "Мы включили в мониторинг распространённые варианты произношения названия, нашли сходную заявку и провели переговоры с заявителем.",
+        "es": "Incluimos variantes habituales de pronunciación en la vigilancia, localizamos una solicitud similar y negociamos con el solicitante."
+      },
+      "result": {
+        "uk": "Заявник виключив корми зі свого переліку товарів. Ми звірили зміну у відомостях про заявку й продовжили моніторинг.",
+        "en": "The applicant removed animal feed from its list of goods. We checked the amendment in the application record and continued monitoring.",
+        "ru": "Заявитель исключил корма из своего перечня товаров. Мы проверили изменение в сведениях о заявке и продолжили мониторинг.",
+        "es": "El solicitante retiró los piensos de su lista de productos. Verificamos el cambio en el expediente y continuamos la vigilancia."
+      },
+      "summary": {
+        "uk": "Виробник кормів хотів вчасно помічати заявки, які покупці могли сплутати з його маркою. Ми включили до моніторингу поширені на слух варіанти назви, виявили схожу заявку й провели переговори із заявником. Заявник виключив корми зі свого переліку товарів. Ми звірили зміну у відомостях про заявку й продовжили моніторинг.",
+        "en": "A feed producer wanted early notice of applications for marks customers might confuse with its own. We added common spoken variants of the brand name to the monitoring, found a similar application and negotiated with the applicant. The applicant removed animal feed from its list of goods. We checked the amendment in the application record and continued monitoring.",
+        "ru": "Производитель кормов хотел своевременно обнаруживать заявки, которые покупатели могли спутать с его знаком. Мы включили в мониторинг распространённые варианты произношения названия, нашли сходную заявку и провели переговоры с заявителем. Заявитель исключил корма из своего перечня товаров. Мы проверили изменение в сведениях о заявке и продолжили мониторинг.",
+        "es": "Un fabricante de piensos quería detectar pronto las solicitudes que sus compradores pudieran confundir con su marca. Incluimos variantes habituales de pronunciación en la vigilancia, localizamos una solicitud similar y negociamos con el solicitante. El solicitante retiró los piensos de su lista de productos. Verificamos el cambio en el expediente y continuamos la vigilancia."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-fd59326195d3",
+        "en": "en/Досвід-додатково.md#e-fd59326195d3",
+        "ru": "ru/Досвід-додатково.md#e-fd59326195d3",
+        "es": "es/Досвід-додатково.md#e-fd59326195d3"
+      }
+    },
+    {
+      "id": "e-ea8bd63a6c8a",
+      "service_id": "s-ea8bd63a6c8a",
+      "reference_code": "П-17",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Реєстрація промислового зразка в Україні й за кордоном",
+        "en": "Registering an Industrial Design in Ukraine and Abroad",
+        "ru": "Промышленный образец: регистрация в Украине и за рубежом",
+        "es": "Registro de diseños industriales en Ucrania y en el extranjero"
+      },
+      "client_objective": {
+        "uk": "Виробник хотів захистити форму упаковки перед показом дистриб’юторам.",
+        "en": "A manufacturer wanted to protect the shape of its packaging before showing it to distributors.",
+        "ru": "Производитель хотел защитить форму упаковки до показа дистрибьюторам.",
+        "es": "Un fabricante quería proteger la forma del envase antes de presentarlo a distribuidores."
+      },
+      "actions": {
+        "uk": "Ми оформили передання прав від дизайнера виробникові та підготували зображення форми упаковки для подання.",
+        "en": "We documented the assignment of rights from the designer to the manufacturer and prepared images of the packaging shape for filing.",
+        "ru": "Мы оформили передачу прав от дизайнера производителю и подготовили изображения формы упаковки для подачи.",
+        "es": "Documentamos la cesión de derechos del diseñador al fabricante y preparamos imágenes de la forma del envase para la solicitud."
+      },
+      "result": {
+        "uk": "Виробник отримав реєстрації промислового зразка в Україні та ЄС.",
+        "en": "The manufacturer obtained industrial design registrations in Ukraine and the EU.",
+        "ru": "Производитель получил регистрации промышленного образца в Украине и ЕС.",
+        "es": "El fabricante registró el diseño industrial en Ucrania y en la UE."
+      },
+      "summary": {
+        "uk": "Виробник хотів захистити форму упаковки перед показом дистриб’юторам. Ми оформили передання прав від дизайнера виробникові та підготували зображення форми упаковки для подання. Виробник отримав реєстрації промислового зразка в Україні та ЄС.",
+        "en": "A manufacturer wanted to protect the shape of its packaging before showing it to distributors. We documented the assignment of rights from the designer to the manufacturer and prepared images of the packaging shape for filing. The manufacturer obtained industrial design registrations in Ukraine and the EU.",
+        "ru": "Производитель хотел защитить форму упаковки до показа дистрибьюторам. Мы оформили передачу прав от дизайнера производителю и подготовили изображения формы упаковки для подачи. Производитель получил регистрации промышленного образца в Украине и ЕС.",
+        "es": "Un fabricante quería proteger la forma del envase antes de presentarlo a distribuidores. Documentamos la cesión de derechos del diseñador al fabricante y preparamos imágenes de la forma del envase para la solicitud. El fabricante registró el diseño industrial en Ucrania y en la UE."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-ea8bd63a6c8a",
+        "en": "en/Досвід-додатково.md#e-ea8bd63a6c8a",
+        "ru": "ru/Досвід-додатково.md#e-ea8bd63a6c8a",
+        "es": "es/Досвід-додатково.md#e-ea8bd63a6c8a"
+      }
+    },
+    {
+      "id": "e-118169067729",
+      "service_id": "s-118169067729",
+      "reference_code": "П-18",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Патентний пошук і висновок про патентну чистоту",
+        "en": "Patent Search and Freedom-to-Operate Opinion",
+        "ru": "Проверка патентной чистоты и патентный поиск",
+        "es": "Búsqueda de patentes y análisis de libertad de operación"
+      },
+      "client_objective": {
+        "uk": "Завод хотів оцінити патентні ризики для конкретної версії насоса перед продажами в Німеччині.",
+        "en": "A manufacturer wanted to assess patent risks for a specific pump version before selling it in Germany.",
+        "ru": "Завод хотел оценить патентные риски конкретной версии насоса перед продажами в Германии.",
+        "es": "Un fabricante quería evaluar los riesgos de patente de una versión concreta de una bomba antes de venderla en Alemania."
+      },
+      "actions": {
+        "uk": "З місцевими фахівцями ми перевірили чинність релевантних патентів, зіставили новий вузол із патентними формулами та повторили оцінку для зміненої комплектації.",
+        "en": "With local specialists, we checked whether relevant patents were in force, compared the new assembly against the patent claims and repeated the assessment for the revised configuration.",
+        "ru": "С местными специалистами мы проверили действие релевантных патентов, сопоставили новый узел с формулами патентов и повторили оценку изменённой комплектации.",
+        "es": "Con especialistas locales comprobamos la vigencia de las patentes relevantes, comparamos el nuevo conjunto con sus reivindicaciones y repetimos el análisis con la configuración revisada."
+      },
+      "result": {
+        "uk": "Завод повернув попередній вузол у комплектацію для Німеччини. Повторний висновок прив’язали до підписаного креслення.",
+        "en": "The manufacturer reinstated the previous assembly for Germany. The follow-up opinion identified the configuration by a signed drawing.",
+        "ru": "Завод вернул прежний узел в комплектацию для Германии. К повторному заключению приложили подписанный чертёж.",
+        "es": "El fabricante recuperó el conjunto anterior para Alemania. El segundo dictamen identificó la configuración mediante un plano firmado."
+      },
+      "summary": {
+        "uk": "Завод хотів оцінити патентні ризики для конкретної версії насоса перед продажами в Німеччині. З місцевими фахівцями ми перевірили чинність релевантних патентів, зіставили новий вузол із патентними формулами та повторили оцінку для зміненої комплектації. Завод повернув попередній вузол у комплектацію для Німеччини. Повторний висновок прив’язали до підписаного креслення.",
+        "en": "A manufacturer wanted to assess patent risks for a specific pump version before selling it in Germany. With local specialists, we checked whether relevant patents were in force, compared the new assembly against the patent claims and repeated the assessment for the revised configuration. The manufacturer reinstated the previous assembly for Germany. The follow-up opinion identified the configuration by a signed drawing.",
+        "ru": "Завод хотел оценить патентные риски конкретной версии насоса перед продажами в Германии. С местными специалистами мы проверили действие релевантных патентов, сопоставили новый узел с формулами патентов и повторили оценку изменённой комплектации. Завод вернул прежний узел в комплектацию для Германии. К повторному заключению приложили подписанный чертёж.",
+        "es": "Un fabricante quería evaluar los riesgos de patente de una versión concreta de una bomba antes de venderla en Alemania. Con especialistas locales comprobamos la vigencia de las patentes relevantes, comparamos el nuevo conjunto con sus reivindicaciones y repetimos el análisis con la configuración revisada. El fabricante recuperó el conjunto anterior para Alemania. El segundo dictamen identificó la configuración mediante un plano firmado."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-118169067729",
+        "en": "en/Досвід-додатково.md#e-118169067729",
+        "ru": "ru/Досвід-додатково.md#e-118169067729",
+        "es": "es/Досвід-додатково.md#e-118169067729"
+      }
+    },
+    {
+      "id": "e-65aa9f81cedb",
+      "service_id": "s-65aa9f81cedb",
+      "reference_code": "П-19",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Патент на корисну модель в Україні",
+        "en": "Getting a Utility Model Patent in Ukraine",
+        "ru": "Патент на полезную модель в Украине",
+        "es": "Patente de modelo de utilidad en Ucrania"
+      },
+      "client_objective": {
+        "uk": "Винахідник хотів захистити конструкцію виробу й домовитися із заводом про серійний випуск.",
+        "en": "An inventor wanted to protect a product design and arrange series production with a manufacturer.",
+        "ru": "Изобретатель хотел защитить конструкцию изделия и договориться с заводом о серийном выпуске.",
+        "es": "Un inventor quería proteger el diseño funcional de un producto y acordar su fabricación en serie."
+      },
+      "actions": {
+        "uk": "Повірений провів пошук і підготував матеріали заявки разом з інженером. Ми подали заявку на корисну модель в Україні та погодили із заводом доступ до документації.",
+        "en": "A patent attorney carried out a search and prepared the application with an engineer. We filed the utility model application in Ukraine and agreed the manufacturer's access to the documentation.",
+        "ru": "Поверенный провёл поиск и подготовил материалы заявки вместе с инженером. Мы подали заявку на полезную модель в Украине и согласовали с заводом доступ к документации.",
+        "es": "Un agente de patentes realizó la búsqueda y preparó la solicitud con un ingeniero. Presentamos la solicitud de modelo de utilidad en Ucrania y acordamos con el fabricante el acceso a la documentación."
+      },
+      "result": {
+        "uk": "Винахідник отримав патент, а виробничий договір передбачив оплату за кожен проданий виріб.",
+        "en": "The inventor received the patent, and the manufacturing agreement provided for payment per unit sold.",
+        "ru": "Изобретатель получил патент. Договор о производстве предусмотрел оплату за каждое проданное изделие.",
+        "es": "El inventor obtuvo la patente y el contrato de fabricación estableció un pago por cada unidad vendida."
+      },
+      "summary": {
+        "uk": "Винахідник хотів захистити конструкцію виробу й домовитися із заводом про серійний випуск. Повірений провів пошук і підготував матеріали заявки разом з інженером. Ми подали заявку на корисну модель в Україні та погодили із заводом доступ до документації. Винахідник отримав патент, а виробничий договір передбачив оплату за кожен проданий виріб.",
+        "en": "An inventor wanted to protect a product design and arrange series production with a manufacturer. A patent attorney carried out a search and prepared the application with an engineer. We filed the utility model application in Ukraine and agreed the manufacturer's access to the documentation. The inventor received the patent, and the manufacturing agreement provided for payment per unit sold.",
+        "ru": "Изобретатель хотел защитить конструкцию изделия и договориться с заводом о серийном выпуске. Поверенный провёл поиск и подготовил материалы заявки вместе с инженером. Мы подали заявку на полезную модель в Украине и согласовали с заводом доступ к документации. Изобретатель получил патент. Договор о производстве предусмотрел оплату за каждое проданное изделие.",
+        "es": "Un inventor quería proteger el diseño funcional de un producto y acordar su fabricación en serie. Un agente de patentes realizó la búsqueda y preparó la solicitud con un ingeniero. Presentamos la solicitud de modelo de utilidad en Ucrania y acordamos con el fabricante el acceso a la documentación. El inventor obtuvo la patente y el contrato de fabricación estableció un pago por cada unidad vendida."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-65aa9f81cedb",
+        "en": "en/Досвід-додатково.md#e-65aa9f81cedb",
+        "ru": "ru/Досвід-додатково.md#e-65aa9f81cedb",
+        "es": "es/Досвід-додатково.md#e-65aa9f81cedb"
+      }
+    },
+    {
+      "id": "e-17970cf41a25",
+      "service_id": "s-17970cf41a25",
+      "reference_code": "П-21",
+      "kind": "prior_practitioner_experience",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "practitioner_before_joining_pravdop",
+      "title": {
+        "uk": "Відповідь патентного повіреного на запит відомства",
+        "en": "Patent attorney’s response to an office query",
+        "ru": "Ответ патентного поверенного на запрос ведомства",
+        "es": "Respuesta de un agente de patentes a un requerimiento"
+      },
+      "client_objective": {
+        "uk": "Винахідник хотів усунути розбіжність між описом пристрою та кресленням, яку виявило відомство.",
+        "en": "An inventor wanted to resolve a discrepancy between a device description and drawing that the office had identified.",
+        "ru": "Изобретатель хотел устранить расхождение между описанием устройства и чертежом, выявленное ведомством.",
+        "es": "Un inventor quería resolver una discrepancia entre la descripción de un dispositivo y su dibujo señalada por la oficina."
+      },
+      "actions": {
+        "uk": "Патентний повірений із командою звірив позначення з первинними матеріалами й подав пояснення у відповідь на запит.",
+        "en": "The patent attorney and the team checked the labels against the original materials and filed a response to the office's query.",
+        "ru": "Патентный поверенный с командой сверил обозначения с исходными материалами и представил пояснения в ответ на запрос.",
+        "es": "El agente de patentes y su equipo cotejaron las referencias con los materiales originales y respondieron al requerimiento."
+      },
+      "result": {
+        "uk": "Відомство прийняло уточнення. На цьому доручення повіреного завершилося.",
+        "en": "The office accepted the clarification. This completed the attorney's engagement.",
+        "ru": "Ведомство приняло уточнение. На этом поручение поверенного завершилось.",
+        "es": "La oficina aceptó la aclaración. Con ello terminó el encargo del agente."
+      },
+      "summary": {
+        "uk": "Винахідник хотів усунути розбіжність між описом пристрою та кресленням, яку виявило відомство. Патентний повірений із командою звірив позначення з первинними матеріалами й подав пояснення у відповідь на запит. Відомство прийняло уточнення. На цьому доручення повіреного завершилося.",
+        "en": "An inventor wanted to resolve a discrepancy between a device description and drawing that the office had identified. The patent attorney and the team checked the labels against the original materials and filed a response to the office's query. The office accepted the clarification. This completed the attorney's engagement.",
+        "ru": "Изобретатель хотел устранить расхождение между описанием устройства и чертежом, выявленное ведомством. Патентный поверенный с командой сверил обозначения с исходными материалами и представил пояснения в ответ на запрос. Ведомство приняло уточнение. На этом поручение поверенного завершилось.",
+        "es": "Un inventor quería resolver una discrepancia entre la descripción de un dispositivo y su dibujo señalada por la oficina. El agente de patentes y su equipo cotejaron las referencias con los materiales originales y respondieron al requerimiento. La oficina aceptó la aclaración. Con ello terminó el encargo del agente."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-17970cf41a25",
+        "en": "en/Досвід-додатково.md#e-17970cf41a25",
+        "ru": "ru/Досвід-додатково.md#e-17970cf41a25",
+        "es": "es/Досвід-додатково.md#e-17970cf41a25"
+      }
+    },
+    {
+      "id": "e-29faf725f549",
+      "service_id": "s-29faf725f549",
+      "reference_code": "П-22",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Реєстрація авторського права в США: свідоцтво U.S. Copyright Office",
+        "en": "Copyright Registration in the USA: U.S. Copyright Office Certificate",
+        "ru": "Регистрация авторского права в США: свидетельство U.S. Copyright Office",
+        "es": "Registro de derechos de autor en Estados Unidos"
+      },
+      "client_objective": {
+        "uk": "Розробник хотів підтвердити права на програму для ліцензування американському видавцеві.",
+        "en": "A developer wanted to demonstrate its rights in a program before licensing it to a US publisher.",
+        "ru": "Разработчик хотел подтвердить права на программу, чтобы предоставить лицензию американскому издателю.",
+        "es": "Un desarrollador quería acreditar sus derechos sobre un programa para conceder una licencia a una editorial estadounidense."
+      },
+      "actions": {
+        "uk": "Ми зібрали договори з розробниками, підготували матеріали щодо конкретної версії програми й через американського колегу супроводили реєстрацію. Права на голосові записи перевірили окремо.",
+        "en": "We collected the developer agreements and prepared materials for the relevant software version. US counsel assisted with the registration, and we checked the rights in voice recordings separately.",
+        "ru": "Мы собрали договоры с разработчиками, подготовили материалы по конкретной версии программы и через американского коллегу сопроводили регистрацию. Права на голосовые записи проверили отдельно.",
+        "es": "Reunimos los contratos con los desarrolladores y preparamos la documentación de la versión correspondiente. Un abogado estadounidense asistió en el registro y revisamos por separado los derechos sobre las grabaciones de voz."
+      },
+      "result": {
+        "uk": "Клієнт отримав свідоцтво Бюро авторського права США на програму та окремий перелік дозволів на записи.",
+        "en": "The client received a US Copyright Office registration certificate for the program and a separate list of permissions for the recordings.",
+        "ru": "Клиент получил свидетельство Бюро авторского права США на программу и отдельный перечень разрешений на записи.",
+        "es": "El cliente obtuvo el certificado de registro del programa de la Oficina de Derechos de Autor de Estados Unidos y una lista separada de permisos sobre las grabaciones."
+      },
+      "summary": {
+        "uk": "Розробник хотів підтвердити права на програму для ліцензування американському видавцеві. Ми зібрали договори з розробниками, підготували матеріали щодо конкретної версії програми й через американського колегу супроводили реєстрацію. Права на голосові записи перевірили окремо. Клієнт отримав свідоцтво Бюро авторського права США на програму та окремий перелік дозволів на записи.",
+        "en": "A developer wanted to demonstrate its rights in a program before licensing it to a US publisher. We collected the developer agreements and prepared materials for the relevant software version. US counsel assisted with the registration, and we checked the rights in voice recordings separately. The client received a US Copyright Office registration certificate for the program and a separate list of permissions for the recordings.",
+        "ru": "Разработчик хотел подтвердить права на программу, чтобы предоставить лицензию американскому издателю. Мы собрали договоры с разработчиками, подготовили материалы по конкретной версии программы и через американского коллегу сопроводили регистрацию. Права на голосовые записи проверили отдельно. Клиент получил свидетельство Бюро авторского права США на программу и отдельный перечень разрешений на записи.",
+        "es": "Un desarrollador quería acreditar sus derechos sobre un programa para conceder una licencia a una editorial estadounidense. Reunimos los contratos con los desarrolladores y preparamos la documentación de la versión correspondiente. Un abogado estadounidense asistió en el registro y revisamos por separado los derechos sobre las grabaciones de voz. El cliente obtuvo el certificado de registro del programa de la Oficina de Derechos de Autor de Estados Unidos y una lista separada de permisos sobre las grabaciones."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-29faf725f549",
+        "en": "en/Досвід-додатково.md#e-29faf725f549",
+        "ru": "ru/Досвід-додатково.md#e-29faf725f549",
+        "es": "es/Досвід-додатково.md#e-29faf725f549"
+      }
+    },
+    {
+      "id": "e-33570e3fde92",
+      "service_id": "s-33570e3fde92",
+      "reference_code": "П-23",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Передача прав на торгову марку, промисловий зразок і корисну модель",
+        "en": "Transfer of Trademark, Industrial Design and Utility Model Rights",
+        "ru": "Передача прав на торговую марку, промышленный образец и полезную модель",
+        "es": "Cesión de derechos sobre marcas, diseños industriales y modelos de utilidad"
+      },
+      "client_objective": {
+        "uk": "Група компаній хотіла зосередити права на марки й дизайн упаковки в однієї компанії та зберегти їх використання виробниками групи.",
+        "en": "A group wanted one company to own its marks and packaging design while allowing group manufacturers to continue using them.",
+        "ru": "Группа компаний хотела сосредоточить права на знаки и дизайн упаковки у одной компании и сохранить их использование производителями группы.",
+        "es": "Un grupo empresarial quería centralizar la titularidad de las marcas y del diseño del envase y mantener su uso por los fabricantes del grupo."
+      },
+      "actions": {
+        "uk": "Ми підготували договори про передання майнових прав, супроводили внесення змін до реєстрів і оновили умови використання марок.",
+        "en": "We drafted rights assignments, handled changes to the registers and updated the terms on which the manufacturers used the marks.",
+        "ru": "Мы подготовили договоры об отчуждении имущественных прав, сопроводили внесение изменений в реестры и обновили условия использования знаков.",
+        "es": "Redactamos los contratos de cesión, tramitamos los cambios registrales y actualizamos las condiciones de uso de las marcas."
+      },
+      "result": {
+        "uk": "Витяги з реєстрів показали одного власника всіх переданих об’єктів.",
+        "en": "Register extracts showed the same owner for all transferred rights.",
+        "ru": "Выписки из реестров указали одного владельца всех переданных объектов.",
+        "es": "Los extractos de los registros identificaron al mismo titular para todos los derechos cedidos."
+      },
+      "summary": {
+        "uk": "Група компаній хотіла зосередити права на марки й дизайн упаковки в однієї компанії та зберегти їх використання виробниками групи. Ми підготували договори про передання майнових прав, супроводили внесення змін до реєстрів і оновили умови використання марок. Витяги з реєстрів показали одного власника всіх переданих об’єктів.",
+        "en": "A group wanted one company to own its marks and packaging design while allowing group manufacturers to continue using them. We drafted rights assignments, handled changes to the registers and updated the terms on which the manufacturers used the marks. Register extracts showed the same owner for all transferred rights.",
+        "ru": "Группа компаний хотела сосредоточить права на знаки и дизайн упаковки у одной компании и сохранить их использование производителями группы. Мы подготовили договоры об отчуждении имущественных прав, сопроводили внесение изменений в реестры и обновили условия использования знаков. Выписки из реестров указали одного владельца всех переданных объектов.",
+        "es": "Un grupo empresarial quería centralizar la titularidad de las marcas y del diseño del envase y mantener su uso por los fabricantes del grupo. Redactamos los contratos de cesión, tramitamos los cambios registrales y actualizamos las condiciones de uso de las marcas. Los extractos de los registros identificaron al mismo titular para todos los derechos cedidos."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-33570e3fde92",
+        "en": "en/Досвід-додатково.md#e-33570e3fde92",
+        "ru": "ru/Досвід-додатково.md#e-33570e3fde92",
+        "es": "es/Досвід-додатково.md#e-33570e3fde92"
+      }
+    },
+    {
+      "id": "e-8e9a05a8087d",
+      "service_id": "s-8e9a05a8087d",
+      "reference_code": "П-25",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Внесення торгової марки та інших об’єктів ІВ до митного реєстру",
+        "en": "Recording a Trademark and Other IP in the Ukrainian Customs Register",
+        "ru": "Внесение товарного знака и других объектов ИС в таможенный реестр",
+        "es": "Inscripción de marcas y otros derechos de propiedad intelectual en el registro aduanero"
+      },
+      "client_objective": {
+        "uk": "Виробник хотів, щоб митниця могла розпізнати його оригінальну продукцію й відрізнити її від підробок.",
+        "en": "A manufacturer wanted customs officials to recognise its genuine products and distinguish them from counterfeits.",
+        "ru": "Производитель хотел, чтобы таможня могла распознавать оригинальную продукцию и отличать её от подделок.",
+        "es": "Un fabricante quería que aduanas pudiera reconocer sus productos auténticos y distinguirlos de las falsificaciones."
+      },
+      "actions": {
+        "uk": "Ми зібрали з виробником зображення, опис ознак оригіналу та контактні дані для митниці й подали матеріали щодо марки.",
+        "en": "We worked with the manufacturer to compile images, features of genuine goods and customs contacts, and filed the trademark materials.",
+        "ru": "Мы вместе с производителем собрали изображения, описание признаков оригинала и контакты для таможни и подали материалы по знаку.",
+        "es": "Reunimos con el fabricante imágenes, rasgos de los productos auténticos y contactos para aduanas, y presentamos la documentación de la marca."
+      },
+      "result": {
+        "uk": "Клієнт отримав підтвердження внесення торговельної марки до митного реєстру.",
+        "en": "The client received confirmation that the mark had been entered in the customs register.",
+        "ru": "Клиент получил подтверждение внесения товарного знака в таможенный реестр.",
+        "es": "El cliente recibió la confirmación de la inscripción de la marca en el registro aduanero."
+      },
+      "summary": {
+        "uk": "Виробник хотів, щоб митниця могла розпізнати його оригінальну продукцію й відрізнити її від підробок. Ми зібрали з виробником зображення, опис ознак оригіналу та контактні дані для митниці й подали матеріали щодо марки. Клієнт отримав підтвердження внесення торговельної марки до митного реєстру.",
+        "en": "A manufacturer wanted customs officials to recognise its genuine products and distinguish them from counterfeits. We worked with the manufacturer to compile images, features of genuine goods and customs contacts, and filed the trademark materials. The client received confirmation that the mark had been entered in the customs register.",
+        "ru": "Производитель хотел, чтобы таможня могла распознавать оригинальную продукцию и отличать её от подделок. Мы вместе с производителем собрали изображения, описание признаков оригинала и контакты для таможни и подали материалы по знаку. Клиент получил подтверждение внесения товарного знака в таможенный реестр.",
+        "es": "Un fabricante quería que aduanas pudiera reconocer sus productos auténticos y distinguirlos de las falsificaciones. Reunimos con el fabricante imágenes, rasgos de los productos auténticos y contactos para aduanas, y presentamos la documentación de la marca. El cliente recibió la confirmación de la inscripción de la marca en el registro aduanero."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-8e9a05a8087d",
+        "en": "en/Досвід-додатково.md#e-8e9a05a8087d",
+        "ru": "ru/Досвід-додатково.md#e-8e9a05a8087d",
+        "es": "es/Досвід-додатково.md#e-8e9a05a8087d"
+      }
+    },
+    {
+      "id": "e-ec4edd7d71e1",
+      "service_id": "s-ec4edd7d71e1",
+      "reference_code": "П-26",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Визнання торгової марки недійсною і заперечення проти заявки",
+        "en": "Opposing and Invalidating a Trademark in Ukraine",
+        "ru": "Возражение против торговой марки и признание ее недействительной",
+        "es": "Oposición a solicitudes de marca y nulidad de marcas"
+      },
+      "client_objective": {
+        "uk": "Виробник хотів зберегти можливість користуватися своєю маркою й не пропустити строк заперечення проти схожої заявки під час переговорів.",
+        "en": "A manufacturer wanted to keep using its mark and preserve its right to oppose a similar application while negotiations continued.",
+        "ru": "Производитель хотел сохранить возможность использовать свой знак и успеть подать возражение против сходной заявки, пока шли переговоры.",
+        "es": "Un fabricante quería seguir usando su marca y presentar a tiempo una oposición a una solicitud similar mientras seguían las negociaciones."
+      },
+      "actions": {
+        "uk": "Ми подали заперечення в межах строку та додали свідоцтво на попередню марку й документи про її використання.",
+        "en": "We filed the opposition within the deadline and included the earlier registration certificate and evidence of use.",
+        "ru": "Мы подали возражение в срок и приложили свидетельство на ранее зарегистрированный знак и документы о его использовании.",
+        "es": "Presentamos la oposición en plazo y adjuntamos el certificado de la marca anterior y pruebas de uso."
+      },
+      "result": {
+        "uk": "Відомство відмовило в реєстрації заявки конкурента щодо товару, якого стосувалося заперечення.",
+        "en": "The office refused the competitor's application for the goods covered by the opposition.",
+        "ru": "Ведомство отказало в регистрации заявки конкурента в отношении товара, которого касалось возражение.",
+        "es": "La oficina denegó la solicitud del competidor para los productos objeto de la oposición."
+      },
+      "summary": {
+        "uk": "Виробник хотів зберегти можливість користуватися своєю маркою й не пропустити строк заперечення проти схожої заявки під час переговорів. Ми подали заперечення в межах строку та додали свідоцтво на попередню марку й документи про її використання. Відомство відмовило в реєстрації заявки конкурента щодо товару, якого стосувалося заперечення.",
+        "en": "A manufacturer wanted to keep using its mark and preserve its right to oppose a similar application while negotiations continued. We filed the opposition within the deadline and included the earlier registration certificate and evidence of use. The office refused the competitor's application for the goods covered by the opposition.",
+        "ru": "Производитель хотел сохранить возможность использовать свой знак и успеть подать возражение против сходной заявки, пока шли переговоры. Мы подали возражение в срок и приложили свидетельство на ранее зарегистрированный знак и документы о его использовании. Ведомство отказало в регистрации заявки конкурента в отношении товара, которого касалось возражение.",
+        "es": "Un fabricante quería seguir usando su marca y presentar a tiempo una oposición a una solicitud similar mientras seguían las negociaciones. Presentamos la oposición en plazo y adjuntamos el certificado de la marca anterior y pruebas de uso. La oficina denegó la solicitud del competidor para los productos objeto de la oposición."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-ec4edd7d71e1",
+        "en": "en/Досвід-додатково.md#e-ec4edd7d71e1",
+        "ru": "ru/Досвід-додатково.md#e-ec4edd7d71e1",
+        "es": "es/Досвід-додатково.md#e-ec4edd7d71e1"
+      }
+    },
+    {
+      "id": "e-d8cc950a6cec",
+      "service_id": "s-d8cc950a6cec",
+      "reference_code": "П-27",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Захист бренду в інтернеті: маркетплейси, соцмережі, сайти-клони",
+        "en": "Online Brand Protection: Marketplaces, Social Media, Clone Sites",
+        "ru": "Защита бренда в интернете: маркетплейсы, соцсети, сайты-клоны",
+        "es": "Protección de marca en plataformas, redes sociales y sitios web clonados"
+      },
+      "client_objective": {
+        "uk": "Роздрібна мережа хотіла зупинити продажі через копію свого сайту та сторонні оголошення під її брендом.",
+        "en": "A retailer wanted to stop sales through a clone of its website and third-party listings using its brand.",
+        "ru": "Розничная сеть хотела остановить продажи через копию своего сайта и сторонние объявления под её брендом.",
+        "es": "Una cadena minorista quería detener las ventas a través de una copia de su web y de anuncios de terceros que usaban su marca."
+      },
+      "actions": {
+        "uk": "Ми зафіксували сторінки та подали скарги щодо використання торговельної марки й фотографій.",
+        "en": "We preserved evidence of the pages and filed complaints concerning use of the trademark and photographs.",
+        "ru": "Мы зафиксировали страницы и подали жалобы на использование товарного знака и фотографий.",
+        "es": "Documentamos las páginas y presentamos reclamaciones por el uso de la marca y de las fotografías."
+      },
+      "result": {
+        "uk": "Майданчики видалили виявлені оголошення, а хостингова компанія зупинила роботу копії сайту.",
+        "en": "The platforms removed the identified listings, and the hosting provider disabled the cloned website.",
+        "ru": "Площадки удалили обнаруженные объявления, а хостинг-провайдер остановил работу копии сайта.",
+        "es": "Las plataformas retiraron los anuncios detectados y el proveedor de alojamiento desactivó la copia de la web."
+      },
+      "summary": {
+        "uk": "Роздрібна мережа хотіла зупинити продажі через копію свого сайту та сторонні оголошення під її брендом. Ми зафіксували сторінки та подали скарги щодо використання торговельної марки й фотографій. Майданчики видалили виявлені оголошення, а хостингова компанія зупинила роботу копії сайту.",
+        "en": "A retailer wanted to stop sales through a clone of its website and third-party listings using its brand. We preserved evidence of the pages and filed complaints concerning use of the trademark and photographs. The platforms removed the identified listings, and the hosting provider disabled the cloned website.",
+        "ru": "Розничная сеть хотела остановить продажи через копию своего сайта и сторонние объявления под её брендом. Мы зафиксировали страницы и подали жалобы на использование товарного знака и фотографий. Площадки удалили обнаруженные объявления, а хостинг-провайдер остановил работу копии сайта.",
+        "es": "Una cadena minorista quería detener las ventas a través de una copia de su web y de anuncios de terceros que usaban su marca. Documentamos las páginas y presentamos reclamaciones por el uso de la marca y de las fotografías. Las plataformas retiraron los anuncios detectados y el proveedor de alojamiento desactivó la copia de la web."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-d8cc950a6cec",
+        "en": "en/Досвід-додатково.md#e-d8cc950a6cec",
+        "ru": "ru/Досвід-додатково.md#e-d8cc950a6cec",
+        "es": "es/Досвід-додатково.md#e-d8cc950a6cec"
+      }
+    },
+    {
+      "id": "e-1c5f843624f9",
+      "service_id": "s-1c5f843624f9",
+      "reference_code": "П-31",
+      "kind": "prior_practitioner_experience",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "practitioner_before_joining_pravdop",
+      "title": {
+        "uk": "Реєстрація інформаційного агентства",
+        "en": "Registration of a news agency in Ukraine",
+        "ru": "Регистрация информационного агентства",
+        "es": "Registro de una agencia de noticias"
+      },
+      "client_objective": {
+        "uk": "Засновники інформаційного бюлетеня хотіли оформити агентство й визначити, хто укладатиме договори з передплатниками.",
+        "en": "The founders of an information bulletin wanted to formalise their news agency and decide who could sign subscriber contracts.",
+        "ru": "Основатели информационного бюллетеня хотели оформить агентство и определить, кто будет подписывать договоры с подписчиками.",
+        "es": "Los fundadores de un boletín informativo querían formalizar su agencia de noticias y decidir quién firmaría los contratos de suscripción."
+      },
+      "actions": {
+        "uk": "Юристка підготувала установчі документи, допомогла розподілити повноваження та супроводила реєстрацію юридичної особи й агентства за тодішньою процедурою.",
+        "en": "The lawyer drafted the founding documents, helped allocate authority and handled registration of the legal entity and the agency under the procedure in force at the time.",
+        "ru": "Юрист подготовила учредительные документы, помогла распределить полномочия и сопроводила регистрацию юридического лица и агентства по действовавшей тогда процедуре.",
+        "es": "La abogada preparó los documentos constitutivos, ayudó a repartir facultades y tramitó el registro de la persona jurídica y de la agencia según el procedimiento de entonces."
+      },
+      "result": {
+        "uk": "Юридичну особу й інформаційне агентство зареєстрували. Агентство отримало свідоцтво.",
+        "en": "The legal entity and the news agency were registered, and the agency received its certificate.",
+        "ru": "Юридическое лицо и информационное агентство зарегистрировали. Агентство получило свидетельство.",
+        "es": "La persona jurídica y la agencia de noticias quedaron registradas. La agencia recibió su certificado."
+      },
+      "summary": {
+        "uk": "Засновники інформаційного бюлетеня хотіли оформити агентство й визначити, хто укладатиме договори з передплатниками. Юристка підготувала установчі документи, допомогла розподілити повноваження та супроводила реєстрацію юридичної особи й агентства за тодішньою процедурою. Юридичну особу й інформаційне агентство зареєстрували. Агентство отримало свідоцтво.",
+        "en": "The founders of an information bulletin wanted to formalise their news agency and decide who could sign subscriber contracts. The lawyer drafted the founding documents, helped allocate authority and handled registration of the legal entity and the agency under the procedure in force at the time. The legal entity and the news agency were registered, and the agency received its certificate.",
+        "ru": "Основатели информационного бюллетеня хотели оформить агентство и определить, кто будет подписывать договоры с подписчиками. Юрист подготовила учредительные документы, помогла распределить полномочия и сопроводила регистрацию юридического лица и агентства по действовавшей тогда процедуре. Юридическое лицо и информационное агентство зарегистрировали. Агентство получило свидетельство.",
+        "es": "Los fundadores de un boletín informativo querían formalizar su agencia de noticias y decidir quién firmaría los contratos de suscripción. La abogada preparó los documentos constitutivos, ayudó a repartir facultades y tramitó el registro de la persona jurídica y de la agencia según el procedimiento de entonces. La persona jurídica y la agencia de noticias quedaron registradas. La agencia recibió su certificado."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-1c5f843624f9",
+        "en": "en/Досвід-додатково.md#e-1c5f843624f9",
+        "ru": "ru/Досвід-додатково.md#e-1c5f843624f9",
+        "es": "es/Досвід-додатково.md#e-1c5f843624f9"
+      }
+    },
+    {
+      "id": "e-a05b559949d1",
+      "service_id": "s-a05b559949d1",
+      "reference_code": "П-33",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Реєстрація приватного або публічного акціонерного товариства",
+        "en": "Registration of a joint stock company (private or public) in Kiev",
+        "ru": "Регистрация частного или публичного акционерного общества",
+        "es": "Registro de una sociedad anónima privada o pública"
+      },
+      "client_objective": {
+        "uk": "Засновники хотіли створити компанію для залучення інвестора й заздалегідь погодити, хто ухвалюватиме істотні управлінські рішення.",
+        "en": "The founders wanted to set up a company to attract an investor and agree who would make major management decisions.",
+        "ru": "Учредители хотели создать компанию для привлечения инвестора и заранее согласовать, кто будет принимать существенные управленческие решения.",
+        "es": "Los fundadores querían constituir una sociedad para atraer inversión y acordar de antemano quién tomaría las decisiones de gestión importantes."
+      },
+      "actions": {
+        "uk": "Ми підготували рішення засновників, статут і документи щодо акцій. З фахівцями з цінних паперів супроводили реєстрацію товариства та випуску акцій.",
+        "en": "We drafted the founders' resolutions, articles and share issue documents. With securities specialists, we helped register the company and the initial issue.",
+        "ru": "Мы подготовили решения учредителей, устав и документы по акциям. Вместе со специалистами по ценным бумагам сопроводили регистрацию общества и выпуска акций.",
+        "es": "Preparamos los acuerdos de los fundadores, los estatutos y la documentación de las acciones. Con especialistas en valores tramitamos el registro de la sociedad y de la primera emisión."
+      },
+      "result": {
+        "uk": "Приватне акціонерне товариство зареєстрували. Засновники отримали свідоцтво про реєстрацію першого випуску акцій і погодили правила великих закупівель.",
+        "en": "The private joint-stock company was registered. The founders received the certificate for the first share issue and agreed rules for major purchases.",
+        "ru": "Частное акционерное общество зарегистрировали. Учредители получили свидетельство о регистрации первого выпуска и согласовали правила крупных закупок.",
+        "es": "Se registró la sociedad anónima privada. Los fundadores recibieron el certificado de la primera emisión y acordaron las reglas para las compras importantes."
+      },
+      "summary": {
+        "uk": "Засновники хотіли створити компанію для залучення інвестора й заздалегідь погодити, хто ухвалюватиме істотні управлінські рішення. Ми підготували рішення засновників, статут і документи щодо акцій. З фахівцями з цінних паперів супроводили реєстрацію товариства та випуску акцій. Приватне акціонерне товариство зареєстрували. Засновники отримали свідоцтво про реєстрацію першого випуску акцій і погодили правила великих закупівель.",
+        "en": "The founders wanted to set up a company to attract an investor and agree who would make major management decisions. We drafted the founders' resolutions, articles and share issue documents. With securities specialists, we helped register the company and the initial issue. The private joint-stock company was registered. The founders received the certificate for the first share issue and agreed rules for major purchases.",
+        "ru": "Учредители хотели создать компанию для привлечения инвестора и заранее согласовать, кто будет принимать существенные управленческие решения. Мы подготовили решения учредителей, устав и документы по акциям. Вместе со специалистами по ценным бумагам сопроводили регистрацию общества и выпуска акций. Частное акционерное общество зарегистрировали. Учредители получили свидетельство о регистрации первого выпуска и согласовали правила крупных закупок.",
+        "es": "Los fundadores querían constituir una sociedad para atraer inversión y acordar de antemano quién tomaría las decisiones de gestión importantes. Preparamos los acuerdos de los fundadores, los estatutos y la documentación de las acciones. Con especialistas en valores tramitamos el registro de la sociedad y de la primera emisión. Se registró la sociedad anónima privada. Los fundadores recibieron el certificado de la primera emisión y acordaron las reglas para las compras importantes."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-a05b559949d1",
+        "en": "en/Досвід-додатково.md#e-a05b559949d1",
+        "ru": "ru/Досвід-додатково.md#e-a05b559949d1",
+        "es": "es/Досвід-додатково.md#e-a05b559949d1"
+      }
+    },
+    {
+      "id": "e-710844ca7cea",
+      "service_id": "s-710844ca7cea",
+      "reference_code": "П-35",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Реєстрація ломбарду як фінустанови",
+        "en": "Registration of a pawnshop in Ukraine",
+        "ru": "Регистрация ломбарда как финучреждения",
+        "es": "Registro de una casa de empeños como entidad financiera"
+      },
+      "client_objective": {
+        "uk": "Клієнт хотів відкрити ломбард із правилами, договорами й розрахунками, які узгоджувалися між собою.",
+        "en": "The client wanted to launch a pawnshop with consistent operating rules, contracts and calculations.",
+        "ru": "Клиент хотел открыть ломбард с согласованными правилами, договорами и расчётами.",
+        "es": "El cliente quería abrir una casa de empeños con reglas internas, contratos y cálculos coherentes entre sí."
+      },
+      "actions": {
+        "uk": "Ми звірили договори з внутрішніми правилами та розрахунками, перевірили документи щодо власників, капіталу й керівників та після виправлень супроводили подання до НБУ.",
+        "en": "We reviewed the contracts against the internal rules and calculations, checked the ownership, capital and management documents, and assisted with filing to the National Bank of Ukraine once the issues were resolved.",
+        "ru": "Мы сопоставили договоры с внутренними правилами и расчётами, проверили документы о владельцах, капитале и руководителях, а после исправлений сопроводили подачу в НБУ.",
+        "es": "Cotejamos los contratos con las reglas y los cálculos, revisamos la documentación de propietarios, capital y directivos y, tras las correcciones, tramitamos la presentación al Banco Nacional de Ucrania."
+      },
+      "result": {
+        "uk": "Клієнт отримав ліцензію на діяльність ломбарду. Ми перевірили запис у реєстрі.",
+        "en": "The client received its pawnshop licence. We checked the register entry.",
+        "ru": "Клиент получил лицензию на деятельность ломбарда. Мы проверили запись в реестре.",
+        "es": "El cliente obtuvo la licencia de casa de empeños. Verificamos el asiento en el registro."
+      },
+      "summary": {
+        "uk": "Клієнт хотів відкрити ломбард із правилами, договорами й розрахунками, які узгоджувалися між собою. Ми звірили договори з внутрішніми правилами та розрахунками, перевірили документи щодо власників, капіталу й керівників та після виправлень супроводили подання до НБУ. Клієнт отримав ліцензію на діяльність ломбарду. Ми перевірили запис у реєстрі.",
+        "en": "The client wanted to launch a pawnshop with consistent operating rules, contracts and calculations. We reviewed the contracts against the internal rules and calculations, checked the ownership, capital and management documents, and assisted with filing to the National Bank of Ukraine once the issues were resolved. The client received its pawnshop licence. We checked the register entry.",
+        "ru": "Клиент хотел открыть ломбард с согласованными правилами, договорами и расчётами. Мы сопоставили договоры с внутренними правилами и расчётами, проверили документы о владельцах, капитале и руководителях, а после исправлений сопроводили подачу в НБУ. Клиент получил лицензию на деятельность ломбарда. Мы проверили запись в реестре.",
+        "es": "El cliente quería abrir una casa de empeños con reglas internas, contratos y cálculos coherentes entre sí. Cotejamos los contratos con las reglas y los cálculos, revisamos la documentación de propietarios, capital y directivos y, tras las correcciones, tramitamos la presentación al Banco Nacional de Ucrania. El cliente obtuvo la licencia de casa de empeños. Verificamos el asiento en el registro."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-710844ca7cea",
+        "en": "en/Досвід-додатково.md#e-710844ca7cea",
+        "ru": "ru/Досвід-додатково.md#e-710844ca7cea",
+        "es": "es/Досвід-додатково.md#e-710844ca7cea"
+      }
+    },
+    {
+      "id": "e-4c8649530a2e",
+      "service_id": "s-4c8649530a2e",
+      "reference_code": "П-39",
+      "kind": "prior_practitioner_experience",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "practitioner_before_joining_pravdop",
+      "title": {
+        "uk": "Реєстрація політичної партії в Україні",
+        "en": "Registration of political party in Ukraine",
+        "ru": "Регистрация политической партии в Украине",
+        "es": "Registro de un partido político en Ucrania"
+      },
+      "client_objective": {
+        "uk": "Засновники хотіли зареєструвати політичну партію та чітко розмежувати повноваження її органів.",
+        "en": "The founders wanted to register a political party and define the powers of its governing bodies clearly.",
+        "ru": "Учредители хотели зарегистрировать политическую партию и чётко распределить полномочия её органов.",
+        "es": "Los fundadores querían registrar un partido político y delimitar claramente las facultades de sus órganos."
+      },
+      "actions": {
+        "uk": "Юрист із командою узгодив повноваження, підготував статут і матеріали установчого з’їзду, перевірив підписні листи та супроводив подання.",
+        "en": "The lawyer and the team agreed the allocation of powers, drafted the charter and founding congress documents, checked signature sheets and helped make the filing.",
+        "ru": "Юрист с командой согласовал полномочия, подготовил устав и материалы учредительного съезда, проверил подписные листы и сопроводил подачу.",
+        "es": "El abogado y su equipo acordaron el reparto de facultades, prepararon los estatutos y la documentación del congreso constitutivo, revisaron las hojas de firmas y tramitaron la presentación."
+      },
+      "result": {
+        "uk": "Міністерство юстиції зареєструвало партію.",
+        "en": "The Ministry of Justice registered the party.",
+        "ru": "Министерство юстиции зарегистрировало партию.",
+        "es": "El Ministerio de Justicia registró el partido."
+      },
+      "summary": {
+        "uk": "Засновники хотіли зареєструвати політичну партію та чітко розмежувати повноваження її органів. Юрист із командою узгодив повноваження, підготував статут і матеріали установчого з’їзду, перевірив підписні листи та супроводив подання. Міністерство юстиції зареєструвало партію.",
+        "en": "The founders wanted to register a political party and define the powers of its governing bodies clearly. The lawyer and the team agreed the allocation of powers, drafted the charter and founding congress documents, checked signature sheets and helped make the filing. The Ministry of Justice registered the party.",
+        "ru": "Учредители хотели зарегистрировать политическую партию и чётко распределить полномочия её органов. Юрист с командой согласовал полномочия, подготовил устав и материалы учредительного съезда, проверил подписные листы и сопроводил подачу. Министерство юстиции зарегистрировало партию.",
+        "es": "Los fundadores querían registrar un partido político y delimitar claramente las facultades de sus órganos. El abogado y su equipo acordaron el reparto de facultades, prepararon los estatutos y la documentación del congreso constitutivo, revisaron las hojas de firmas y tramitaron la presentación. El Ministerio de Justicia registró el partido."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-4c8649530a2e",
+        "en": "en/Досвід-додатково.md#e-4c8649530a2e",
+        "ru": "ru/Досвід-додатково.md#e-4c8649530a2e",
+        "es": "es/Досвід-додатково.md#e-4c8649530a2e"
+      }
+    },
+    {
+      "id": "e-7743c0dd9ab9",
+      "service_id": "s-7743c0dd9ab9",
+      "reference_code": "П-40",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Реєстрація громадського формування з охорони громадського порядку і державного кордону",
+        "en": "Registration of a public formation on protection of public order and state borders",
+        "ru": "Регистрация общественного формирования по охране общественного порядка и государственной границы",
+        "es": "Registro de una agrupación cívica para la protección del orden público y la frontera"
+      },
+      "client_objective": {
+        "uk": "Громада хотіла організувати охорону громадського порядку після крадіжок місцевого майна.",
+        "en": "A community wanted to organise public order support after thefts of local property.",
+        "ru": "Жители хотели организовать охрану общественного порядка после краж местного имущества.",
+        "es": "Una comunidad quería organizar el apoyo al orden público tras varios robos de bienes locales."
+      },
+      "actions": {
+        "uk": "Ми допомогли провести установчі збори, підготували статут і протокол, узгодили взаємодію з поліцією та громадою і супроводили реєстрацію.",
+        "en": "We helped hold the founding meeting, prepared the charter and minutes, agreed how the group would work with the police and community, and handled registration.",
+        "ru": "Мы помогли провести учредительное собрание, подготовили устав и протокол, согласовали взаимодействие с полицией и общиной и сопроводили регистрацию.",
+        "es": "Ayudamos a celebrar la asamblea constitutiva, preparamos los estatutos y el acta, acordamos la coordinación con la policía y la comunidad y tramitamos el registro."
+      },
+      "result": {
+        "uk": "Громадське формування зареєстрували. Учасники отримали витяг із реєстру та порядок передання майна.",
+        "en": "The community group was registered. Its members received a register extract and a procedure for handing over property.",
+        "ru": "Общественное формирование зарегистрировали. Участники получили выписку из реестра и порядок передачи имущества.",
+        "es": "La agrupación quedó registrada. Sus integrantes recibieron un extracto registral y un procedimiento de entrega de bienes."
+      },
+      "summary": {
+        "uk": "Громада хотіла організувати охорону громадського порядку після крадіжок місцевого майна. Ми допомогли провести установчі збори, підготували статут і протокол, узгодили взаємодію з поліцією та громадою і супроводили реєстрацію. Громадське формування зареєстрували. Учасники отримали витяг із реєстру та порядок передання майна.",
+        "en": "A community wanted to organise public order support after thefts of local property. We helped hold the founding meeting, prepared the charter and minutes, agreed how the group would work with the police and community, and handled registration. The community group was registered. Its members received a register extract and a procedure for handing over property.",
+        "ru": "Жители хотели организовать охрану общественного порядка после краж местного имущества. Мы помогли провести учредительное собрание, подготовили устав и протокол, согласовали взаимодействие с полицией и общиной и сопроводили регистрацию. Общественное формирование зарегистрировали. Участники получили выписку из реестра и порядок передачи имущества.",
+        "es": "Una comunidad quería organizar el apoyo al orden público tras varios robos de bienes locales. Ayudamos a celebrar la asamblea constitutiva, preparamos los estatutos y el acta, acordamos la coordinación con la policía y la comunidad y tramitamos el registro. La agrupación quedó registrada. Sus integrantes recibieron un extracto registral y un procedimiento de entrega de bienes."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-7743c0dd9ab9",
+        "en": "en/Досвід-додатково.md#e-7743c0dd9ab9",
+        "ru": "ru/Досвід-додатково.md#e-7743c0dd9ab9",
+        "es": "es/Досвід-додатково.md#e-7743c0dd9ab9"
+      }
+    },
+    {
+      "id": "e-7f089672672f",
+      "service_id": "s-7f089672672f",
+      "reference_code": "П-45",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Зміна керівництва й статуту політичної партії",
+        "en": "Change of political party leadership and charter",
+        "ru": "Смена руководства и устава политической партии",
+        "es": "Cambio de dirección y estatutos de un partido político"
+      },
+      "client_objective": {
+        "uk": "Представники партійних організацій хотіли змінити керівника чинної партії й оновити статут.",
+        "en": "Representatives of party organisations wanted to change the leader of an existing party and update its charter.",
+        "ru": "Представители партийных организаций хотели сменить руководителя действующей партии и обновить устав.",
+        "es": "Representantes de organizaciones del partido querían cambiar al dirigente de un partido existente y actualizar sus estatutos."
+      },
+      "actions": {
+        "uk": "Ми перевірили рішення про делегатів, допомогли усунути суперечність у документах та після з’їзду супроводили державну реєстрацію змін.",
+        "en": "We reviewed the delegate decisions, helped resolve a conflict in the documentation and handled state registration of the changes after the congress.",
+        "ru": "Мы проверили решения о делегатах, помогли устранить противоречие в документах и после съезда сопроводили государственную регистрацию изменений.",
+        "es": "Revisamos las resoluciones sobre los delegados, ayudamos a resolver una contradicción en la documentación y tramitamos el registro de los cambios tras el congreso."
+      },
+      "result": {
+        "uk": "Зміну керівника й нову редакцію статуту зареєстрували.",
+        "en": "The change of leader and the revised charter were registered.",
+        "ru": "Смену руководителя и новую редакцию устава зарегистрировали.",
+        "es": "Se registraron el cambio de dirigente y la nueva versión de los estatutos."
+      },
+      "summary": {
+        "uk": "Представники партійних організацій хотіли змінити керівника чинної партії й оновити статут. Ми перевірили рішення про делегатів, допомогли усунути суперечність у документах та після з’їзду супроводили державну реєстрацію змін. Зміну керівника й нову редакцію статуту зареєстрували.",
+        "en": "Representatives of party organisations wanted to change the leader of an existing party and update its charter. We reviewed the delegate decisions, helped resolve a conflict in the documentation and handled state registration of the changes after the congress. The change of leader and the revised charter were registered.",
+        "ru": "Представители партийных организаций хотели сменить руководителя действующей партии и обновить устав. Мы проверили решения о делегатах, помогли устранить противоречие в документах и после съезда сопроводили государственную регистрацию изменений. Смену руководителя и новую редакцию устава зарегистрировали.",
+        "es": "Representantes de organizaciones del partido querían cambiar al dirigente de un partido existente y actualizar sus estatutos. Revisamos las resoluciones sobre los delegados, ayudamos a resolver una contradicción en la documentación y tramitamos el registro de los cambios tras el congreso. Se registraron el cambio de dirigente y la nueva versión de los estatutos."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-7f089672672f",
+        "en": "en/Досвід-додатково.md#e-7f089672672f",
+        "ru": "ru/Досвід-додатково.md#e-7f089672672f",
+        "es": "es/Досвід-додатково.md#e-7f089672672f"
+      }
+    },
+    {
+      "id": "e-ff70a3bdc5af",
+      "service_id": "s-ff70a3bdc5af",
+      "reference_code": "П-46",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Перевірка лізингової компанії перед купівлею",
+        "en": "Pre-acquisition review of a leasing company",
+        "ru": "Проверка лизинговой компании перед покупкой",
+        "es": "Revisión de una empresa de arrendamiento financiero antes de comprarla"
+      },
+      "client_objective": {
+        "uk": "Інвестор хотів перевірити, чи придбання лізингової компанії дасть йому грошові надходження від заявленого портфеля.",
+        "en": "An investor wanted to know whether buying a leasing company would deliver the cash flow shown for its portfolio.",
+        "ru": "Инвестор хотел проверить, принесёт ли покупка лизинговой компании поступления по заявленному портфелю.",
+        "es": "Un inversor quería comprobar si la compra de una empresa de arrendamiento financiero le aportaría los ingresos previstos de su cartera."
+      },
+      "actions": {
+        "uk": "Ми перевірили договори відступлення, борги компанії та її статус у реєстрі. Встановили, що права вимоги за платежами, які впливали на ціну, вже передали іншій компанії.",
+        "en": "We reviewed assignments, liabilities and the company's regulatory register status. We found that receivables material to the price had already been assigned to another company.",
+        "ru": "Мы проверили договоры уступки, долги и статус компании в реестре. Установили, что права требования по платежам, влиявшим на цену, уже передали другой компании.",
+        "es": "Revisamos las cesiones de crédito, las deudas y la situación registral de la empresa. Detectamos que se habían cedido a otra sociedad derechos de cobro relevantes para el precio."
+      },
+      "result": {
+        "uk": "Після відмови продавця переглянути ціну інвестор припинив переговори до підписання угоди й звернення до регулятора.",
+        "en": "The seller declined to revise the price. The investor ended negotiations before signing or approaching the regulator.",
+        "ru": "Продавец отказался пересматривать цену. Инвестор прекратил переговоры до подписания сделки и обращения к регулятору.",
+        "es": "El vendedor rechazó revisar el precio. El inversor abandonó la negociación antes de firmar o acudir al regulador."
+      },
+      "summary": {
+        "uk": "Інвестор хотів перевірити, чи придбання лізингової компанії дасть йому грошові надходження від заявленого портфеля. Ми перевірили договори відступлення, борги компанії та її статус у реєстрі. Встановили, що права вимоги за платежами, які впливали на ціну, вже передали іншій компанії. Після відмови продавця переглянути ціну інвестор припинив переговори до підписання угоди й звернення до регулятора.",
+        "en": "An investor wanted to know whether buying a leasing company would deliver the cash flow shown for its portfolio. We reviewed assignments, liabilities and the company's regulatory register status. We found that receivables material to the price had already been assigned to another company. The seller declined to revise the price. The investor ended negotiations before signing or approaching the regulator.",
+        "ru": "Инвестор хотел проверить, принесёт ли покупка лизинговой компании поступления по заявленному портфелю. Мы проверили договоры уступки, долги и статус компании в реестре. Установили, что права требования по платежам, влиявшим на цену, уже передали другой компании. Продавец отказался пересматривать цену. Инвестор прекратил переговоры до подписания сделки и обращения к регулятору.",
+        "es": "Un inversor quería comprobar si la compra de una empresa de arrendamiento financiero le aportaría los ingresos previstos de su cartera. Revisamos las cesiones de crédito, las deudas y la situación registral de la empresa. Detectamos que se habían cedido a otra sociedad derechos de cobro relevantes para el precio. El vendedor rechazó revisar el precio. El inversor abandonó la negociación antes de firmar o acudir al regulador."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-ff70a3bdc5af",
+        "en": "en/Досвід-додатково.md#e-ff70a3bdc5af",
+        "ru": "ru/Досвід-додатково.md#e-ff70a3bdc5af",
+        "es": "es/Досвід-додатково.md#e-ff70a3bdc5af"
+      }
+    },
+    {
+      "id": "e-2e8184017356",
+      "service_id": "s-2e8184017356",
+      "reference_code": "П-49",
+      "kind": "related_work",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Придбання інтернет-провайдера",
+        "en": "Acquisition of an internet provider",
+        "ru": "Приобретение интернет-провайдера",
+        "es": "Adquisición de un proveedor de internet"
+      },
+      "client_objective": {
+        "uk": "Інвестор хотів придбати інтернет-провайдера й зберегти доступ до об’єктів мережі та обслуговування абонентів.",
+        "en": "An investor wanted to acquire an internet provider while preserving access to its network sites and continuity for subscribers.",
+        "ru": "Инвестор хотел приобрести интернет-провайдера и сохранить доступ к объектам сети и обслуживание абонентов.",
+        "es": "Un inversor quería adquirir un proveedor de internet sin perder acceso a los emplazamientos de red ni interrumpir el servicio a los abonados."
+      },
+      "actions": {
+        "uk": "Ми перевірили відомості в реєстрі й договори, допомогли оформити доступ до об’єктів і отримати згоди контрагентів на зміну контролю.",
+        "en": "We checked the register and contracts, helped formalise site access and obtained counterparties' consent to the change of control.",
+        "ru": "Мы проверили сведения в реестре и договоры, помогли оформить доступ к объектам и получить согласия контрагентов на смену контроля.",
+        "es": "Revisamos el registro y los contratos, ayudamos a formalizar el acceso a los emplazamientos y obtuvimos los consentimientos de las contrapartes al cambio de control."
+      },
+      "result": {
+        "uk": "Інвестор придбав усі частки. Абонентські договори залишилися у того самого провайдера.",
+        "en": "The investor acquired all the shares. Subscriber agreements remained with the same provider.",
+        "ru": "Инвестор приобрёл все доли. Абонентские договоры остались у того же провайдера.",
+        "es": "El inversor adquirió todas las participaciones. Los contratos de abonado siguieron con el mismo proveedor."
+      },
+      "summary": {
+        "uk": "Інвестор хотів придбати інтернет-провайдера й зберегти доступ до об’єктів мережі та обслуговування абонентів. Ми перевірили відомості в реєстрі й договори, допомогли оформити доступ до об’єктів і отримати згоди контрагентів на зміну контролю. Інвестор придбав усі частки. Абонентські договори залишилися у того самого провайдера.",
+        "en": "An investor wanted to acquire an internet provider while preserving access to its network sites and continuity for subscribers. We checked the register and contracts, helped formalise site access and obtained counterparties' consent to the change of control. The investor acquired all the shares. Subscriber agreements remained with the same provider.",
+        "ru": "Инвестор хотел приобрести интернет-провайдера и сохранить доступ к объектам сети и обслуживание абонентов. Мы проверили сведения в реестре и договоры, помогли оформить доступ к объектам и получить согласия контрагентов на смену контроля. Инвестор приобрёл все доли. Абонентские договоры остались у того же провайдера.",
+        "es": "Un inversor quería adquirir un proveedor de internet sin perder acceso a los emplazamientos de red ni interrumpir el servicio a los abonados. Revisamos el registro y los contratos, ayudamos a formalizar el acceso a los emplazamientos y obtuvimos los consentimientos de las contrapartes al cambio de control. El inversor adquirió todas las participaciones. Los contratos de abonado siguieron con el mismo proveedor."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-2e8184017356",
+        "en": "en/Досвід-додатково.md#e-2e8184017356",
+        "ru": "ru/Досвід-додатково.md#e-2e8184017356",
+        "es": "es/Досвід-додатково.md#e-2e8184017356"
+      }
+    },
+    {
+      "id": "e-c64fdc275bd3",
+      "service_id": "s-c64fdc275bd3",
+      "reference_code": "П-53",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Міжнародний комерційний арбітраж",
+        "en": "International Commercial Arbitration",
+        "ru": "Международный коммерческий арбитраж",
+        "es": "Arbitraje comercial internacional"
+      },
+      "client_objective": {
+        "uk": "Експортер хотів отримати оплату за поставлений товар, яку покупець утримував через заявлену нестачу.",
+        "en": "An exporter wanted payment for delivered goods that the buyer had withheld over an alleged shortfall.",
+        "ru": "Экспортёр хотел получить оплату за поставленный товар, которую покупатель удерживал из-за заявленной недостачи.",
+        "es": "Un exportador quería cobrar mercancías entregadas cuyo pago el comprador había retenido alegando un faltante."
+      },
+      "actions": {
+        "uk": "Ми звірили первинні документи зважування, залучили експерта, представляли експортера в міжнародному арбітражі й з місцевими колегами розпочали процедуру визнання та виконання рішення.",
+        "en": "We checked the original weighing records, retained an expert, represented the exporter in international arbitration and began recognition and enforcement proceedings with local counsel.",
+        "ru": "Мы сверили первичные документы взвешивания, привлекли эксперта, представляли экспортёра в международном арбитраже и с местными коллегами начали процедуру признания и исполнения решения.",
+        "es": "Verificamos los justificantes originales de pesaje, recurrimos a un perito, representamos al exportador en arbitraje internacional e iniciamos con abogados locales el reconocimiento y la ejecución del laudo."
+      },
+      "result": {
+        "uk": "Арбітраж присудив борг, відсотки й частину витрат. Покупець сплатив присуджені кошти.",
+        "en": "The tribunal awarded the outstanding debt, interest and part of the costs. The buyer paid the amounts awarded.",
+        "ru": "Арбитраж присудил долг, проценты и часть расходов. Покупатель выплатил присуждённые суммы.",
+        "es": "El tribunal arbitral concedió la deuda, los intereses y parte de las costas. El comprador abonó las cantidades concedidas."
+      },
+      "summary": {
+        "uk": "Експортер хотів отримати оплату за поставлений товар, яку покупець утримував через заявлену нестачу. Ми звірили первинні документи зважування, залучили експерта, представляли експортера в міжнародному арбітражі й з місцевими колегами розпочали процедуру визнання та виконання рішення. Арбітраж присудив борг, відсотки й частину витрат. Покупець сплатив присуджені кошти.",
+        "en": "An exporter wanted payment for delivered goods that the buyer had withheld over an alleged shortfall. We checked the original weighing records, retained an expert, represented the exporter in international arbitration and began recognition and enforcement proceedings with local counsel. The tribunal awarded the outstanding debt, interest and part of the costs. The buyer paid the amounts awarded.",
+        "ru": "Экспортёр хотел получить оплату за поставленный товар, которую покупатель удерживал из-за заявленной недостачи. Мы сверили первичные документы взвешивания, привлекли эксперта, представляли экспортёра в международном арбитраже и с местными коллегами начали процедуру признания и исполнения решения. Арбитраж присудил долг, проценты и часть расходов. Покупатель выплатил присуждённые суммы.",
+        "es": "Un exportador quería cobrar mercancías entregadas cuyo pago el comprador había retenido alegando un faltante. Verificamos los justificantes originales de pesaje, recurrimos a un perito, representamos al exportador en arbitraje internacional e iniciamos con abogados locales el reconocimiento y la ejecución del laudo. El tribunal arbitral concedió la deuda, los intereses y parte de las costas. El comprador abonó las cantidades concedidas."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-c64fdc275bd3",
+        "en": "en/Досвід-додатково.md#e-c64fdc275bd3",
+        "ru": "ru/Досвід-додатково.md#e-c64fdc275bd3",
+        "es": "es/Досвід-додатково.md#e-c64fdc275bd3"
+      }
+    },
+    {
+      "id": "e-fe25e41d90f4",
+      "service_id": "s-fe25e41d90f4",
+      "reference_code": "П-57",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Юридичний супровід сурогатного материнства",
+        "en": "Legal support of surrogate motherhood",
+        "ru": "Юридическое сопровождение суррогатного материнства",
+        "es": "Asesoramiento jurídico sobre gestación por sustitución"
+      },
+      "client_objective": {
+        "uk": "Клієнтам потрібні були узгоджені договори щодо програми сурогатного материнства, зокрема чіткі правила зв’язку й обміну відомостями.",
+        "en": "The clients wanted consistent agreements for a surrogacy arrangement, including clear rules for contact and sharing information.",
+        "ru": "Клиентам требовались согласованные договоры по программе суррогатного материнства с ясными правилами связи и обмена сведениями.",
+        "es": "Los clientes querían contratos coherentes para un acuerdo de gestación subrogada, con reglas claras de contacto e intercambio de información."
+      },
+      "actions": {
+        "uk": "Ми представляли одну сторону й разом з адвокаткою іншої узгодили дві мовні версії договорів, умови комунікації, оплати та відшкодування витрат.",
+        "en": "We represented one party and worked with the other party's lawyer to align both language versions and agree communication, payment and reimbursement terms.",
+        "ru": "Мы представляли одну сторону и вместе с адвокатом другой согласовали обе языковые версии договоров, условия общения, оплаты и возмещения расходов.",
+        "es": "Representamos a una parte y acordamos con la abogada de la otra las dos versiones lingüísticas y las condiciones de comunicación, pago y reembolso."
+      },
+      "result": {
+        "uk": "Передали сторонам підписані примірники узгоджених договорів. На цьому завершилося наше доручення.",
+        "en": "We delivered signed copies of the agreed contracts to the parties. This completed our engagement.",
+        "ru": "Мы передали сторонам подписанные экземпляры согласованных договоров. На этом наше поручение завершилось.",
+        "es": "Entregamos a las partes ejemplares firmados de los contratos acordados. Con ello terminó nuestro encargo."
+      },
+      "summary": {
+        "uk": "Клієнтам потрібні були узгоджені договори щодо програми сурогатного материнства, зокрема чіткі правила зв’язку й обміну відомостями. Ми представляли одну сторону й разом з адвокаткою іншої узгодили дві мовні версії договорів, умови комунікації, оплати та відшкодування витрат. Передали сторонам підписані примірники узгоджених договорів. На цьому завершилося наше доручення.",
+        "en": "The clients wanted consistent agreements for a surrogacy arrangement, including clear rules for contact and sharing information. We represented one party and worked with the other party's lawyer to align both language versions and agree communication, payment and reimbursement terms. We delivered signed copies of the agreed contracts to the parties. This completed our engagement.",
+        "ru": "Клиентам требовались согласованные договоры по программе суррогатного материнства с ясными правилами связи и обмена сведениями. Мы представляли одну сторону и вместе с адвокатом другой согласовали обе языковые версии договоров, условия общения, оплаты и возмещения расходов. Мы передали сторонам подписанные экземпляры согласованных договоров. На этом наше поручение завершилось.",
+        "es": "Los clientes querían contratos coherentes para un acuerdo de gestación subrogada, con reglas claras de contacto e intercambio de información. Representamos a una parte y acordamos con la abogada de la otra las dos versiones lingüísticas y las condiciones de comunicación, pago y reembolso. Entregamos a las partes ejemplares firmados de los contratos acordados. Con ello terminó nuestro encargo."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-fe25e41d90f4",
+        "en": "en/Досвід-додатково.md#e-fe25e41d90f4",
+        "ru": "ru/Досвід-додатково.md#e-fe25e41d90f4",
+        "es": "es/Досвід-додатково.md#e-fe25e41d90f4"
+      }
+    },
+    {
+      "id": "e-7423cce7e3c0",
+      "service_id": "s-7423cce7e3c0",
+      "reference_code": "П-60",
+      "kind": "related_work",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Запуск IPTV і реєстрація провайдера",
+        "en": "IPTV launch and provider registration",
+        "ru": "Запуск IPTV и регистрация провайдера",
+        "es": "Lanzamiento de IPTV y registro del proveedor"
+      },
+      "client_objective": {
+        "uk": "Оператор хотів запустити IPTV з прямим ефіром і повторним переглядом передач.",
+        "en": "An operator wanted to launch IPTV with both live broadcasts and catch-up viewing.",
+        "ru": "Оператор хотел запустить IPTV с прямым эфиром и повторным просмотром передач.",
+        "es": "Un operador quería lanzar IPTV con emisión en directo y acceso a programas ya emitidos."
+      },
+      "actions": {
+        "uk": "Ми звірили права за договорами з телеканалами щодо обох форматів перегляду й супроводили реєстрацію оператора як провайдера аудіовізуальних сервісів.",
+        "en": "We checked the rights granted by channel agreements for both forms of viewing and assisted with registration as an audiovisual service provider.",
+        "ru": "Мы сверили права по договорам с телеканалами для обоих форматов и сопроводили регистрацию оператора как провайдера аудиовизуальных сервисов.",
+        "es": "Revisamos los derechos concedidos por los canales para ambas modalidades y tramitamos el registro del operador como proveedor de servicios audiovisuales."
+      },
+      "result": {
+        "uk": "Оператора зареєстрували. Повторний перегляд запустили для каналів із погодженими правами, а окремий спортивний контент додали після додаткової угоди.",
+        "en": "The operator was registered. Catch-up viewing launched for channels where rights had been agreed, and separate sports content was added after a further agreement.",
+        "ru": "Оператора зарегистрировали. Повторный просмотр запустили для каналов с согласованными правами, а отдельный спортивный контент добавили после дополнительного соглашения.",
+        "es": "El operador quedó registrado. La función de recuperar programas se activó en los canales con derechos acordados y se añadió contenido deportivo tras un acuerdo adicional."
+      },
+      "summary": {
+        "uk": "Оператор хотів запустити IPTV з прямим ефіром і повторним переглядом передач. Ми звірили права за договорами з телеканалами щодо обох форматів перегляду й супроводили реєстрацію оператора як провайдера аудіовізуальних сервісів. Оператора зареєстрували. Повторний перегляд запустили для каналів із погодженими правами, а окремий спортивний контент додали після додаткової угоди.",
+        "en": "An operator wanted to launch IPTV with both live broadcasts and catch-up viewing. We checked the rights granted by channel agreements for both forms of viewing and assisted with registration as an audiovisual service provider. The operator was registered. Catch-up viewing launched for channels where rights had been agreed, and separate sports content was added after a further agreement.",
+        "ru": "Оператор хотел запустить IPTV с прямым эфиром и повторным просмотром передач. Мы сверили права по договорам с телеканалами для обоих форматов и сопроводили регистрацию оператора как провайдера аудиовизуальных сервисов. Оператора зарегистрировали. Повторный просмотр запустили для каналов с согласованными правами, а отдельный спортивный контент добавили после дополнительного соглашения.",
+        "es": "Un operador quería lanzar IPTV con emisión en directo y acceso a programas ya emitidos. Revisamos los derechos concedidos por los canales para ambas modalidades y tramitamos el registro del operador como proveedor de servicios audiovisuales. El operador quedó registrado. La función de recuperar programas se activó en los canales con derechos acordados y se añadió contenido deportivo tras un acuerdo adicional."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-7423cce7e3c0",
+        "en": "en/Досвід-додатково.md#e-7423cce7e3c0",
+        "ru": "ru/Досвід-додатково.md#e-7423cce7e3c0",
+        "es": "es/Досвід-додатково.md#e-7423cce7e3c0"
+      }
+    },
+    {
+      "id": "e-417432d4d924",
+      "service_id": "s-417432d4d924",
+      "reference_code": "П-61",
+      "kind": "related_work",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Присвоєння радіочастот у межах чинної ліцензії",
+        "en": "Frequency assignments under an existing licence",
+        "ru": "Присвоение радиочастот в рамках действующей лицензии",
+        "es": "Asignación de frecuencias al amparo de una licencia vigente"
+      },
+      "client_objective": {
+        "uk": "Провайдер хотів оформити використання радіочастот для двох станцій у межах уже чинної ліцензії.",
+        "en": "A provider wanted to formalise frequency use at two stations under an existing licence.",
+        "ru": "Провайдер хотел оформить использование радиочастот для двух станций в рамках действующей лицензии.",
+        "es": "Un proveedor quería formalizar el uso de frecuencias en dos estaciones al amparo de una licencia vigente."
+      },
+      "actions": {
+        "uk": "Ми звірили документи на майданчики з інженерами й супроводили два звернення про присвоєння радіочастот.",
+        "en": "We checked the site documentation with engineers and assisted with two frequency assignment applications.",
+        "ru": "Мы сверили документы на площадки с инженерами и сопроводили два обращения о присвоении радиочастот.",
+        "es": "Revisamos con los ingenieros los documentos de los emplazamientos y tramitamos dos solicitudes de asignación de frecuencias."
+      },
+      "result": {
+        "uk": "Клієнт отримав підтвердження присвоєнь для обох станцій. Дані про місця встановлення в документах узгодили між собою.",
+        "en": "The client received confirmation of both assignments. The site details were aligned across the documents.",
+        "ru": "Клиент получил подтверждения присвоений для обеих станций. Сведения о местах установки в документах согласовали.",
+        "es": "El cliente recibió la confirmación de ambas asignaciones. Los datos de los emplazamientos quedaron armonizados en la documentación."
+      },
+      "summary": {
+        "uk": "Провайдер хотів оформити використання радіочастот для двох станцій у межах уже чинної ліцензії. Ми звірили документи на майданчики з інженерами й супроводили два звернення про присвоєння радіочастот. Клієнт отримав підтвердження присвоєнь для обох станцій. Дані про місця встановлення в документах узгодили між собою.",
+        "en": "A provider wanted to formalise frequency use at two stations under an existing licence. We checked the site documentation with engineers and assisted with two frequency assignment applications. The client received confirmation of both assignments. The site details were aligned across the documents.",
+        "ru": "Провайдер хотел оформить использование радиочастот для двух станций в рамках действующей лицензии. Мы сверили документы на площадки с инженерами и сопроводили два обращения о присвоении радиочастот. Клиент получил подтверждения присвоений для обеих станций. Сведения о местах установки в документах согласовали.",
+        "es": "Un proveedor quería formalizar el uso de frecuencias en dos estaciones al amparo de una licencia vigente. Revisamos con los ingenieros los documentos de los emplazamientos y tramitamos dos solicitudes de asignación de frecuencias. El cliente recibió la confirmación de ambas asignaciones. Los datos de los emplazamientos quedaron armonizados en la documentación."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-417432d4d924",
+        "en": "en/Досвід-додатково.md#e-417432d4d924",
+        "ru": "ru/Досвід-додатково.md#e-417432d4d924",
+        "es": "es/Досвід-додатково.md#e-417432d4d924"
+      }
+    },
+    {
+      "id": "e-605c55bce764",
+      "service_id": "s-605c55bce764",
+      "reference_code": "П-63",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Дозвіл на викиди забруднюючих речовин в атмосферу",
+        "en": "Permit for emissions of air pollutants",
+        "ru": "Разрешение на выбросы загрязняющих веществ в атмосферу",
+        "es": "Autorización de emisiones atmosféricas"
+      },
+      "client_objective": {
+        "uk": "Підприємству потрібен був дозвіл на викиди, щоб запустити нову виробничу лінію.",
+        "en": "A business needed an air emissions permit before starting a new production line.",
+        "ru": "Предприятию требовалось разрешение на выбросы для запуска новой производственной линии.",
+        "es": "Una empresa necesitaba un permiso de emisiones atmosféricas para poner en marcha una nueva línea de producción."
+      },
+      "actions": {
+        "uk": "Після уточнення фахівцями джерела викидів і повторних вимірювань ми зібрали оновлені матеріали та супроводили громадське обговорення, подання і відповіді на зауваження.",
+        "en": "After technical specialists corrected the emissions source inventory and repeated the measurements, we assembled the revised materials and assisted with public consultation, filing and responses to comments.",
+        "ru": "После уточнения источника выбросов и повторных измерений мы собрали обновлённые материалы и сопроводили общественное обсуждение, подачу и ответы на замечания.",
+        "es": "Una vez corregido por los especialistas el inventario de focos y repetidas las mediciones, reunimos la documentación actualizada y tramitamos la consulta pública, la presentación y las respuestas a las observaciones."
+      },
+      "result": {
+        "uk": "Підприємство отримало дозвіл до запуску лінії.",
+        "en": "The business received the permit before commissioning the line.",
+        "ru": "Предприятие получило разрешение до запуска линии.",
+        "es": "La empresa obtuvo el permiso antes de poner en marcha la línea."
+      },
+      "summary": {
+        "uk": "Підприємству потрібен був дозвіл на викиди, щоб запустити нову виробничу лінію. Після уточнення фахівцями джерела викидів і повторних вимірювань ми зібрали оновлені матеріали та супроводили громадське обговорення, подання і відповіді на зауваження. Підприємство отримало дозвіл до запуску лінії.",
+        "en": "A business needed an air emissions permit before starting a new production line. After technical specialists corrected the emissions source inventory and repeated the measurements, we assembled the revised materials and assisted with public consultation, filing and responses to comments. The business received the permit before commissioning the line.",
+        "ru": "Предприятию требовалось разрешение на выбросы для запуска новой производственной линии. После уточнения источника выбросов и повторных измерений мы собрали обновлённые материалы и сопроводили общественное обсуждение, подачу и ответы на замечания. Предприятие получило разрешение до запуска линии.",
+        "es": "Una empresa necesitaba un permiso de emisiones atmosféricas para poner en marcha una nueva línea de producción. Una vez corregido por los especialistas el inventario de focos y repetidas las mediciones, reunimos la documentación actualizada y tramitamos la consulta pública, la presentación y las respuestas a las observaciones. La empresa obtuvo el permiso antes de poner en marcha la línea."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-605c55bce764",
+        "en": "en/Досвід-додатково.md#e-605c55bce764",
+        "ru": "ru/Досвід-додатково.md#e-605c55bce764",
+        "es": "es/Досвід-додатково.md#e-605c55bce764"
+      }
+    },
+    {
+      "id": "e-42157758e501",
+      "service_id": "s-42157758e501",
+      "reference_code": "П-65",
+      "kind": "published_stage",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Ліцензія на надання банкам послуг з інкасації",
+        "en": "Cash-in-transit license in Ukraine",
+        "ru": "Лицензия на предоставление банкам услуг по инкассации",
+        "es": "Licencia para prestar servicios de transporte de valores a bancos"
+      },
+      "client_objective": {
+        "uk": "Компанія хотіла оцінити готовність до ліцензування послуг інкасації для банків.",
+        "en": "A company wanted to assess its readiness to apply for a licence to provide cash collection services to banks.",
+        "ru": "Компания хотела оценить готовность к лицензированию услуг инкассации для банков.",
+        "es": "Una empresa quería evaluar si estaba preparada para solicitar una licencia de servicios de recogida de efectivo para bancos."
+      },
+      "actions": {
+        "uk": "Ми звірили повноваження та кваліфікацію відповідальних осіб, підготували зміни до внутрішніх документів і зібрали пакет до заяви.",
+        "en": "We checked the powers and qualifications of responsible staff, prepared changes to internal documents and assembled the application package.",
+        "ru": "Мы проверили полномочия и квалификацию ответственных лиц, подготовили изменения во внутренние документы и собрали пакет к заявлению.",
+        "es": "Comprobamos las facultades y la cualificación de los responsables, preparamos cambios en los documentos internos y reunimos el expediente."
+      },
+      "result": {
+        "uk": "Компанія отримала висновок про готовність і пакет та вирішила подавати його самостійно.",
+        "en": "The company received the readiness assessment and package and decided to file on its own.",
+        "ru": "Компания получила заключение о готовности и пакет документов и решила подать его самостоятельно.",
+        "es": "La empresa recibió el dictamen de preparación y el expediente, y decidió presentar la solicitud por su cuenta."
+      },
+      "summary": {
+        "uk": "Компанія хотіла оцінити готовність до ліцензування послуг інкасації для банків. Ми звірили повноваження та кваліфікацію відповідальних осіб, підготували зміни до внутрішніх документів і зібрали пакет до заяви. Компанія отримала висновок про готовність і пакет та вирішила подавати його самостійно.",
+        "en": "A company wanted to assess its readiness to apply for a licence to provide cash collection services to banks. We checked the powers and qualifications of responsible staff, prepared changes to internal documents and assembled the application package. The company received the readiness assessment and package and decided to file on its own.",
+        "ru": "Компания хотела оценить готовность к лицензированию услуг инкассации для банков. Мы проверили полномочия и квалификацию ответственных лиц, подготовили изменения во внутренние документы и собрали пакет к заявлению. Компания получила заключение о готовности и пакет документов и решила подать его самостоятельно.",
+        "es": "Una empresa quería evaluar si estaba preparada para solicitar una licencia de servicios de recogida de efectivo para bancos. Comprobamos las facultades y la cualificación de los responsables, preparamos cambios en los documentos internos y reunimos el expediente. La empresa recibió el dictamen de preparación y el expediente, y decidió presentar la solicitud por su cuenta."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-42157758e501",
+        "en": "en/Досвід-додатково.md#e-42157758e501",
+        "ru": "ru/Досвід-додатково.md#e-42157758e501",
+        "es": "es/Досвід-додатково.md#e-42157758e501"
+      }
+    },
+    {
+      "id": "e-10b60b0d8e58",
+      "service_id": "s-10b60b0d8e58",
+      "reference_code": "П-66",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Ліцензія на оптову торгівлю тютюном",
+        "en": "Tobacco Wholesale Trade License",
+        "ru": "Лицензия на оптовую торговлю табаком",
+        "es": "Licencia de comercio mayorista de tabaco"
+      },
+      "client_objective": {
+        "uk": "Оптовий постачальник тютюнових виробів хотів перейти на інший склад і оформити ліцензію з правильними відомостями про місце зберігання.",
+        "en": "A tobacco wholesaler wanted to switch warehouses and obtain its licence with accurate storage details.",
+        "ru": "Оптовый поставщик табачных изделий хотел сменить склад и оформить лицензию с правильными сведениями о месте хранения.",
+        "es": "Un mayorista de tabaco quería cambiar de almacén y obtener una licencia con los datos correctos del lugar de almacenamiento."
+      },
+      "actions": {
+        "uk": "Ми перевірили право нового орендодавця, переоформили договір, узгодили відомості про склад і супроводили ліцензування.",
+        "en": "We checked the new landlord's authority, redrafted the lease, aligned the warehouse records and assisted with licensing.",
+        "ru": "Мы проверили право нового арендодателя, переоформили договор, согласовали сведения о складе и сопроводили лицензирование.",
+        "es": "Verificamos la facultad del nuevo arrendador, formalizamos el nuevo contrato, armonizamos los datos del almacén y tramitamos la licencia."
+      },
+      "result": {
+        "uk": "Клієнт отримав ліцензію на оптову торгівлю та прийняв поставку на новому складі.",
+        "en": "The client obtained the wholesale licence and took delivery at the new warehouse.",
+        "ru": "Клиент получил лицензию на оптовую торговлю и принял поставку на новом складе.",
+        "es": "El cliente obtuvo la licencia mayorista y recibió la mercancía en el nuevo almacén."
+      },
+      "summary": {
+        "uk": "Оптовий постачальник тютюнових виробів хотів перейти на інший склад і оформити ліцензію з правильними відомостями про місце зберігання. Ми перевірили право нового орендодавця, переоформили договір, узгодили відомості про склад і супроводили ліцензування. Клієнт отримав ліцензію на оптову торгівлю та прийняв поставку на новому складі.",
+        "en": "A tobacco wholesaler wanted to switch warehouses and obtain its licence with accurate storage details. We checked the new landlord's authority, redrafted the lease, aligned the warehouse records and assisted with licensing. The client obtained the wholesale licence and took delivery at the new warehouse.",
+        "ru": "Оптовый поставщик табачных изделий хотел сменить склад и оформить лицензию с правильными сведениями о месте хранения. Мы проверили право нового арендодателя, переоформили договор, согласовали сведения о складе и сопроводили лицензирование. Клиент получил лицензию на оптовую торговлю и принял поставку на новом складе.",
+        "es": "Un mayorista de tabaco quería cambiar de almacén y obtener una licencia con los datos correctos del lugar de almacenamiento. Verificamos la facultad del nuevo arrendador, formalizamos el nuevo contrato, armonizamos los datos del almacén y tramitamos la licencia. El cliente obtuvo la licencia mayorista y recibió la mercancía en el nuevo almacén."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-10b60b0d8e58",
+        "en": "en/Досвід-додатково.md#e-10b60b0d8e58",
+        "ru": "ru/Досвід-додатково.md#e-10b60b0d8e58",
+        "es": "es/Досвід-додатково.md#e-10b60b0d8e58"
+      }
+    },
+    {
+      "id": "e-c4b032b00e62",
+      "service_id": "s-c4b032b00e62",
+      "reference_code": "П-67",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Ліцензія на переказ коштів у національній валюті без відкриття рахунку",
+        "en": "License for transferring money in national currency without opening an account",
+        "ru": "Лицензия на перевод средств в национальной валюте без открытия счета",
+        "es": "Licencia de transferencias de fondos sin apertura de cuenta"
+      },
+      "client_objective": {
+        "uk": "Фінансова компанія хотіла запустити перекази без відкриття рахунку та визначити порядок виплат і повернень.",
+        "en": "A financial company wanted to offer transfers without opening an account and define how payouts and refunds would work.",
+        "ru": "Финансовая компания хотела запустить переводы без открытия счёта и определить порядок выплат и возвратов.",
+        "es": "Una empresa financiera quería ofrecer transferencias sin apertura de cuenta y definir el funcionamiento de los pagos y las devoluciones."
+      },
+      "actions": {
+        "uk": "Ми з командою клієнта описали порядок операцій, розмежували обов’язки компанії та банку, подали пакет на авторизацію платіжної установи й відповіли на запити НБУ.",
+        "en": "With the client's team, we documented the processes, allocated duties between the company and its bank, filed for authorisation as a payment institution and responded to the National Bank of Ukraine.",
+        "ru": "Мы с командой клиента описали порядок операций, разграничили обязанности компании и банка, подали пакет на авторизацию платёжного учреждения и ответили на запросы НБУ.",
+        "es": "Con el equipo del cliente documentamos las operaciones, distribuimos responsabilidades entre la empresa y su banco, solicitamos la autorización como entidad de pago y respondimos al Banco Nacional de Ucrania."
+      },
+      "result": {
+        "uk": "Установа отримала ліцензію, яка охоплювала переказ коштів без відкриття рахунку.",
+        "en": "The institution obtained a licence covering money transfers without opening an account.",
+        "ru": "Учреждение получило лицензию, охватывавшую переводы средств без открытия счёта.",
+        "es": "La entidad obtuvo una licencia que cubría las transferencias de fondos sin apertura de cuenta."
+      },
+      "summary": {
+        "uk": "Фінансова компанія хотіла запустити перекази без відкриття рахунку та визначити порядок виплат і повернень. Ми з командою клієнта описали порядок операцій, розмежували обов’язки компанії та банку, подали пакет на авторизацію платіжної установи й відповіли на запити НБУ. Установа отримала ліцензію, яка охоплювала переказ коштів без відкриття рахунку.",
+        "en": "A financial company wanted to offer transfers without opening an account and define how payouts and refunds would work. With the client's team, we documented the processes, allocated duties between the company and its bank, filed for authorisation as a payment institution and responded to the National Bank of Ukraine. The institution obtained a licence covering money transfers without opening an account.",
+        "ru": "Финансовая компания хотела запустить переводы без открытия счёта и определить порядок выплат и возвратов. Мы с командой клиента описали порядок операций, разграничили обязанности компании и банка, подали пакет на авторизацию платёжного учреждения и ответили на запросы НБУ. Учреждение получило лицензию, охватывавшую переводы средств без открытия счёта.",
+        "es": "Una empresa financiera quería ofrecer transferencias sin apertura de cuenta y definir el funcionamiento de los pagos y las devoluciones. Con el equipo del cliente documentamos las operaciones, distribuimos responsabilidades entre la empresa y su banco, solicitamos la autorización como entidad de pago y respondimos al Banco Nacional de Ucrania. La entidad obtuvo una licencia que cubría las transferencias de fondos sin apertura de cuenta."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-c4b032b00e62",
+        "en": "en/Досвід-додатково.md#e-c4b032b00e62",
+        "ru": "ru/Досвід-додатково.md#e-c4b032b00e62",
+        "es": "es/Досвід-додатково.md#e-c4b032b00e62"
+      }
+    },
+    {
+      "id": "e-8dd62676313d",
+      "service_id": "s-8dd62676313d",
+      "reference_code": "П-70",
+      "kind": "published_stage",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Ліцензія на обмін валют для фінустанови",
+        "en": "License for currency exchange for a financial institution",
+        "ru": "Лицензия на обмен валют для финучреждения",
+        "es": "Licencia de cambio de divisas para una entidad financiera"
+      },
+      "client_objective": {
+        "uk": "Фінустанова хотіла оцінити придатність запланованих пунктів обміну валют до оформлення ліцензії.",
+        "en": "A financial institution wanted to assess its proposed currency exchange locations before applying for a licence.",
+        "ru": "Финансовое учреждение хотело оценить пригодность запланированных пунктов обмена валют перед оформлением лицензии.",
+        "es": "Una entidad financiera quería evaluar los locales previstos para el cambio de divisas antes de solicitar una licencia."
+      },
+      "actions": {
+        "uk": "Ми перевірили документи на місця, передали висновки за адресами й підготували заяву щодо торгівлі готівковими валютними цінностями.",
+        "en": "We checked the site documentation, delivered findings for each address and prepared the application for cash foreign exchange activity.",
+        "ru": "Мы проверили документы на места, передали заключения по адресам и подготовили заявление о торговле наличными валютными ценностями.",
+        "es": "Revisamos la documentación de los locales, entregamos conclusiones para cada dirección y preparamos la solicitud para operar con divisas en efectivo."
+      },
+      "result": {
+        "uk": "Клієнт скоригував перелік адрес. Ми допомогли повернути аванси за приміщення, від яких він відмовився.",
+        "en": "The client revised the list of locations. We helped recover advance payments for sites it dropped.",
+        "ru": "Клиент скорректировал перечень адресов. Мы помогли вернуть авансы за помещения, от которых он отказался.",
+        "es": "El cliente revisó la lista de locales. Ayudamos a recuperar los anticipos de los que descartó."
+      },
+      "summary": {
+        "uk": "Фінустанова хотіла оцінити придатність запланованих пунктів обміну валют до оформлення ліцензії. Ми перевірили документи на місця, передали висновки за адресами й підготували заяву щодо торгівлі готівковими валютними цінностями. Клієнт скоригував перелік адрес. Ми допомогли повернути аванси за приміщення, від яких він відмовився.",
+        "en": "A financial institution wanted to assess its proposed currency exchange locations before applying for a licence. We checked the site documentation, delivered findings for each address and prepared the application for cash foreign exchange activity. The client revised the list of locations. We helped recover advance payments for sites it dropped.",
+        "ru": "Финансовое учреждение хотело оценить пригодность запланированных пунктов обмена валют перед оформлением лицензии. Мы проверили документы на места, передали заключения по адресам и подготовили заявление о торговле наличными валютными ценностями. Клиент скорректировал перечень адресов. Мы помогли вернуть авансы за помещения, от которых он отказался.",
+        "es": "Una entidad financiera quería evaluar los locales previstos para el cambio de divisas antes de solicitar una licencia. Revisamos la documentación de los locales, entregamos conclusiones para cada dirección y preparamos la solicitud para operar con divisas en efectivo. El cliente revisó la lista de locales. Ayudamos a recuperar los anticipos de los que descartó."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-8dd62676313d",
+        "en": "en/Досвід-додатково.md#e-8dd62676313d",
+        "ru": "ru/Досвід-додатково.md#e-8dd62676313d",
+        "es": "es/Досвід-додатково.md#e-8dd62676313d"
+      }
+    },
+    {
+      "id": "e-c31084830614",
+      "service_id": "s-c31084830614",
+      "reference_code": "П-71",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Ліцензійний супровід ремонту мисливської зброї",
+        "en": "Legal assistance with licensing hunting firearm repair",
+        "ru": "Лицензионное сопровождение ремонта охотничьего оружия",
+        "es": "Asistencia jurídica para la licencia de reparación de armas de caza"
+      },
+      "client_objective": {
+        "uk": "Підприємству потрібна була ліцензія на ремонт мисливської зброї в межах фактичного обсягу своєї діяльності.",
+        "en": "A company needed a licence for hunting firearm repair within the scope of its actual business activity.",
+        "ru": "Предприятию требовалась лицензия на ремонт охотничьего оружия в пределах фактического объёма его деятельности.",
+        "es": "Una empresa necesitaba una licencia para reparar armas de caza conforme al alcance real de su actividad."
+      },
+      "actions": {
+        "uk": "Ми визначили обсяг юридичного доручення, перевірили документи й подали заяву з додатками.",
+        "en": "We established the scope of the legal engagement, reviewed the documents and filed the application and attachments.",
+        "ru": "Мы определили объём юридического поручения, проверили документы и подали заявление с приложениями.",
+        "es": "Delimitamos el encargo jurídico, revisamos la documentación y presentamos la solicitud con sus anexos."
+      },
+      "result": {
+        "uk": "Підприємство отримало рішення про видачу ліцензії на ремонт мисливської зброї.",
+        "en": "The company received a decision granting a licence to repair hunting firearms.",
+        "ru": "Предприятие получило решение о выдаче лицензии на ремонт охотничьего оружия.",
+        "es": "La empresa recibió la resolución que concedía la licencia para reparar armas de caza."
+      },
+      "summary": {
+        "uk": "Підприємству потрібна була ліцензія на ремонт мисливської зброї в межах фактичного обсягу своєї діяльності. Ми визначили обсяг юридичного доручення, перевірили документи й подали заяву з додатками. Підприємство отримало рішення про видачу ліцензії на ремонт мисливської зброї.",
+        "en": "A company needed a licence for hunting firearm repair within the scope of its actual business activity. We established the scope of the legal engagement, reviewed the documents and filed the application and attachments. The company received a decision granting a licence to repair hunting firearms.",
+        "ru": "Предприятию требовалась лицензия на ремонт охотничьего оружия в пределах фактического объёма его деятельности. Мы определили объём юридического поручения, проверили документы и подали заявление с приложениями. Предприятие получило решение о выдаче лицензии на ремонт охотничьего оружия.",
+        "es": "Una empresa necesitaba una licencia para reparar armas de caza conforme al alcance real de su actividad. Delimitamos el encargo jurídico, revisamos la documentación y presentamos la solicitud con sus anexos. La empresa recibió la resolución que concedía la licencia para reparar armas de caza."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-c31084830614",
+        "en": "en/Досвід-додатково.md#e-c31084830614",
+        "ru": "ru/Досвід-додатково.md#e-c31084830614",
+        "es": "es/Досвід-додатково.md#e-c31084830614"
+      }
+    },
+    {
+      "id": "e-9da6d739feef",
+      "service_id": "s-9da6d739feef",
+      "reference_code": "П-73",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Перевірка приміщення перед ліцензуванням казино",
+        "en": "Premises review before casino licensing",
+        "ru": "Проверка помещения перед лицензированием казино",
+        "es": "Revisión del local antes de solicitar una licencia de casino"
+      },
+      "client_objective": {
+        "uk": "Інвестор хотів перевірити придатність приміщення під казино до укладення оренди та подання ліцензійної заяви.",
+        "en": "An investor wanted to check whether proposed casino premises were suitable before signing a lease and applying for a licence.",
+        "ru": "Инвестор хотел проверить пригодность помещения под казино до заключения аренды и подачи заявления на лицензию.",
+        "es": "Un inversor quería comprobar la idoneidad de un local para casino antes de firmar el arrendamiento y solicitar una licencia."
+      },
+      "actions": {
+        "uk": "Ми звірили документ про категорію готелю з технічними паспортами й встановили, що він не охоплював запропоноване приміщення. Передали висновок і супроводили повернення депозиту.",
+        "en": "We compared the hotel's classification document with its technical records and found that it did not cover the proposed premises. We reported the finding and helped recover the deposit.",
+        "ru": "Мы сопоставили документ о категории отеля с техническими паспортами и установили, что он не охватывал предложенное помещение. Передали заключение и сопроводили возврат депозита.",
+        "es": "Cotejamos el documento de clasificación del hotel con las fichas técnicas y comprobamos que no cubría el local propuesto. Entregamos el dictamen y ayudamos a recuperar el depósito."
+      },
+      "result": {
+        "uk": "Інвестор отримав депозит назад і відмовився від подання заяви щодо цього приміщення.",
+        "en": "The investor recovered the deposit and did not file a licence application for those premises.",
+        "ru": "Инвестор вернул депозит и отказался от подачи заявления в отношении этого помещения.",
+        "es": "El inversor recuperó el depósito y desistió de solicitar la licencia para ese local."
+      },
+      "summary": {
+        "uk": "Інвестор хотів перевірити придатність приміщення під казино до укладення оренди та подання ліцензійної заяви. Ми звірили документ про категорію готелю з технічними паспортами й встановили, що він не охоплював запропоноване приміщення. Передали висновок і супроводили повернення депозиту. Інвестор отримав депозит назад і відмовився від подання заяви щодо цього приміщення.",
+        "en": "An investor wanted to check whether proposed casino premises were suitable before signing a lease and applying for a licence. We compared the hotel's classification document with its technical records and found that it did not cover the proposed premises. We reported the finding and helped recover the deposit. The investor recovered the deposit and did not file a licence application for those premises.",
+        "ru": "Инвестор хотел проверить пригодность помещения под казино до заключения аренды и подачи заявления на лицензию. Мы сопоставили документ о категории отеля с техническими паспортами и установили, что он не охватывал предложенное помещение. Передали заключение и сопроводили возврат депозита. Инвестор вернул депозит и отказался от подачи заявления в отношении этого помещения.",
+        "es": "Un inversor quería comprobar la idoneidad de un local para casino antes de firmar el arrendamiento y solicitar una licencia. Cotejamos el documento de clasificación del hotel con las fichas técnicas y comprobamos que no cubría el local propuesto. Entregamos el dictamen y ayudamos a recuperar el depósito. El inversor recuperó el depósito y desistió de solicitar la licencia para ese local."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-9da6d739feef",
+        "en": "en/Досвід-додатково.md#e-9da6d739feef",
+        "ru": "ru/Досвід-додатково.md#e-9da6d739feef",
+        "es": "es/Досвід-додатково.md#e-9da6d739feef"
+      }
+    },
+    {
+      "id": "e-dbe0af685a20",
+      "service_id": "s-dbe0af685a20",
+      "reference_code": "П-75",
+      "kind": "case",
+      "source_type": "anonymised_firm_confirmation",
+      "attribution": "pravdop",
+      "title": {
+        "uk": "Дозвіл на спеціальне водовикористання в Україні",
+        "en": "Permit for special water use in Ukraine",
+        "ru": "Разрешение на специальное водоиспользование в Украине",
+        "es": "Permiso de uso especial del agua en Ucrania"
+      },
+      "client_objective": {
+        "uk": "Підприємство хотіло отримати дозвіл на водокористування зі свердловини до початку виробничого сезону з урахуванням реальної потреби у воді.",
+        "en": "A business wanted permission to use water from its well before the production season, based on actual demand.",
+        "ru": "Предприятие хотело получить разрешение на использование воды из скважины до начала производственного сезона с учётом фактической потребности.",
+        "es": "Una empresa quería obtener antes de la temporada un permiso para utilizar agua de pozo conforme a su consumo real."
+      },
+      "actions": {
+        "uk": "Ми звірили документи на свердловину та схеми водопостачання й водовідведення. З технологом уточнили обсяги з урахуванням миття лінії та супроводили подання.",
+        "en": "We checked the well records and the water supply and drainage plans. With the process specialist, we updated the figures to include line cleaning and assisted with filing.",
+        "ru": "Мы сверили документы на скважину и схемы водоснабжения и водоотведения. С технологом уточнили объёмы с учётом мойки линии и сопроводили подачу.",
+        "es": "Revisamos la documentación del pozo y los planos de suministro y evacuación de agua. Ajustamos los volúmenes con el técnico de planta para incluir el lavado de la línea y tramitamos la solicitud."
+      },
+      "result": {
+        "uk": "Підприємство отримало дозвіл на спеціальне водокористування до початку сезону.",
+        "en": "The business received its special water use permit before the season began.",
+        "ru": "Предприятие получило разрешение на специальное водопользование до начала сезона.",
+        "es": "La empresa obtuvo el permiso de uso especial de agua antes de que comenzara la temporada."
+      },
+      "summary": {
+        "uk": "Підприємство хотіло отримати дозвіл на водокористування зі свердловини до початку виробничого сезону з урахуванням реальної потреби у воді. Ми звірили документи на свердловину та схеми водопостачання й водовідведення. З технологом уточнили обсяги з урахуванням миття лінії та супроводили подання. Підприємство отримало дозвіл на спеціальне водокористування до початку сезону.",
+        "en": "A business wanted permission to use water from its well before the production season, based on actual demand. We checked the well records and the water supply and drainage plans. With the process specialist, we updated the figures to include line cleaning and assisted with filing. The business received its special water use permit before the season began.",
+        "ru": "Предприятие хотело получить разрешение на использование воды из скважины до начала производственного сезона с учётом фактической потребности. Мы сверили документы на скважину и схемы водоснабжения и водоотведения. С технологом уточнили объёмы с учётом мойки линии и сопроводили подачу. Предприятие получило разрешение на специальное водопользование до начала сезона.",
+        "es": "Una empresa quería obtener antes de la temporada un permiso para utilizar agua de pozo conforme a su consumo real. Revisamos la documentación del pozo y los planos de suministro y evacuación de agua. Ajustamos los volúmenes con el técnico de planta para incluir el lavado de la línea y tramitamos la solicitud. La empresa obtuvo el permiso de uso especial de agua antes de que comenzara la temporada."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-dbe0af685a20",
+        "en": "en/Досвід-додатково.md#e-dbe0af685a20",
+        "ru": "ru/Досвід-додатково.md#e-dbe0af685a20",
+        "es": "es/Досвід-додатково.md#e-dbe0af685a20"
+      }
     }
   ]
 }

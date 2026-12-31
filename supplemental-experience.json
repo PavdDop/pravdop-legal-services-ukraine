@@ -480,6 +480,168 @@
         "es": "es/Досвід-додатково.md#e-1be5634d3c20"
       },
       "source_url": "https://pravdop.com/ua/publications/novosti-kompaniy/yuridicheskaya-konsultaciya-onlayn--reshenie-vashih-voprosov-udobnim-sposobom-02-2021-110/"
+    },
+    {
+      "id": "e-876f25c00209",
+      "service_id": "s-876f25c00209",
+      "kind": "case",
+      "source_type": "anonymised_firm_record",
+      "summary": {
+        "uk": "Клієнт хотів з’ясувати, коли подати повний звіт про контрольовану іноземну компанію. ПравДоп супроводила звернення за індивідуальною податковою консультацією. ДПС надала консультацію з відповіддю щодо строку звітування.",
+        "en": "A client needed to establish when to file a full controlled foreign company report. Pravdop assisted with the request for an individual tax consultation. The tax authority provided an individual consultation addressing the filing deadline.",
+        "ru": "Клиенту нужно было выяснить срок подачи полного отчёта о контролируемой иностранной компании. ПравДоп сопровождала обращение за индивидуальной налоговой консультацией. Налоговая служба выдала консультацию с ответом о сроке подачи отчёта.",
+        "es": "Un cliente necesitaba determinar el plazo para presentar el informe completo de una entidad extranjera controlada. Pravdop asistió con la solicitud de una consulta tributaria individual. La administración tributaria emitió una respuesta sobre el plazo de presentación."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-876f25c00209",
+        "en": "en/Досвід-додатково.md#e-876f25c00209",
+        "ru": "ru/Досвід-додатково.md#e-876f25c00209",
+        "es": "es/Досвід-додатково.md#e-876f25c00209"
+      }
+    },
+    {
+      "id": "e-d121b3f16acb",
+      "service_id": "s-d121b3f16acb",
+      "kind": "case",
+      "source_type": "anonymised_firm_record",
+      "summary": {
+        "uk": "Клієнту знадобилося визнання іноземного диплома в Україні. ПравДоп допомогла підготувати документи та супроводила розгляд. У матеріалах доручення зафіксовано отримання свідоцтва.",
+        "en": "A client needed a foreign diploma recognised in Ukraine. Pravdop helped prepare the documents and followed the application through its review. The case record confirms receipt of the recognition certificate.",
+        "ru": "Клиенту требовалось признание иностранного диплома в Украине. ПравДоп помогла подготовить документы и сопровождала рассмотрение. В материалах поручения зафиксировано получение свидетельства о признании.",
+        "es": "Un cliente necesitaba el reconocimiento de un título extranjero en Ucrania. Pravdop ayudó a preparar la documentación y acompañó su tramitación. El expediente confirma que se recibió el certificado de reconocimiento."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-d121b3f16acb",
+        "en": "en/Досвід-додатково.md#e-d121b3f16acb",
+        "ru": "ru/Досвід-додатково.md#e-d121b3f16acb",
+        "es": "es/Досвід-додатково.md#e-d121b3f16acb"
+      }
+    },
+    {
+      "id": "e-ed72565e4491",
+      "service_id": "s-ed72565e4491",
+      "kind": "case",
+      "source_type": "anonymised_firm_record",
+      "summary": {
+        "uk": "Телекомунікаційній компанії були потрібні дозволи на використання номерного ресурсу. ПравДоп супроводила оформлення й звірила дозволені діапазони. Клієнт отримав дозволи.",
+        "en": "A telecom company needed permits to use numbering resources. Pravdop assisted with the applications and checked the allocated ranges. The client received the permits.",
+        "ru": "Телекоммуникационной компании требовались разрешения на использование номерного ресурса. ПравДоп сопровождала оформление и проверила разрешённые диапазоны. Клиент получил разрешения.",
+        "es": "Una empresa de telecomunicaciones necesitaba permisos para utilizar recursos de numeración. Pravdop asistió en su tramitación y verificó los rangos asignados. El cliente recibió los permisos."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-ed72565e4491",
+        "en": "en/Досвід-додатково.md#e-ed72565e4491",
+        "ru": "ru/Досвід-додатково.md#e-ed72565e4491",
+        "es": "es/Досвід-додатково.md#e-ed72565e4491"
+      }
+    },
+    {
+      "id": "e-161af6ff9cec",
+      "service_id": "s-161af6ff9cec",
+      "kind": "case",
+      "source_type": "anonymised_firm_record",
+      "summary": {
+        "uk": "Замовник хотів провести для лікарень вебінар із медичного права з акцентом на питаннях рентгенології. ПравДоп організувала вебінар. Замовник переглянув запис і повідомив, що зауважень немає.",
+        "en": "A client commissioned a medical law webinar for hospitals that focused on radiology. Pravdop organised the webinar. The client reviewed the recording and reported no comments or concerns.",
+        "ru": "Заказчику был нужен вебинар для больниц по медицинскому праву с акцентом на вопросы рентгенологии. ПравДоп организовала вебинар. Заказчик просмотрел запись и сообщил, что замечаний нет.",
+        "es": "Un cliente encargó un seminario web de derecho sanitario para hospitales con especial atención a la radiología. Pravdop organizó el seminario web. El cliente revisó la grabación y comunicó que no tenía observaciones."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-161af6ff9cec",
+        "en": "en/Досвід-додатково.md#e-161af6ff9cec",
+        "ru": "ru/Досвід-додатково.md#e-161af6ff9cec",
+        "es": "es/Досвід-додатково.md#e-161af6ff9cec"
+      }
+    },
+    {
+      "id": "e-38b493ab5d00",
+      "service_id": "s-38b493ab5d00",
+      "kind": "published_stage",
+      "source_type": "anonymised_firm_record",
+      "summary": {
+        "uk": "Після розлучення клієнтці потрібно було з’ясувати, яке майно та корпоративні права можна поділити. ПравДоп перевірила відомості про активи та пояснила наслідки можливого поділу. Клієнтка отримала оцінку для ухвалення рішення про подальші дії.",
+        "en": "After a divorce, a client needed to establish which assets and company interests might be divided. Pravdop checked available asset information and explained what a division could achieve. The client received an assessment to inform her next steps.",
+        "ru": "После развода клиентке нужно было выяснить, какое имущество и корпоративные права можно разделить. ПравДоп проверила сведения об активах и объяснила последствия возможного раздела. Клиентка получила оценку для выбора дальнейших действий.",
+        "es": "Tras el divorcio, una clienta necesitaba saber qué bienes y participaciones societarias podían repartirse. Pravdop verificó la información disponible sobre los activos y explicó el alcance de un posible reparto. La clienta recibió una evaluación para decidir los siguientes pasos."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-38b493ab5d00",
+        "en": "en/Досвід-додатково.md#e-38b493ab5d00",
+        "ru": "ru/Досвід-додатково.md#e-38b493ab5d00",
+        "es": "es/Досвід-додатково.md#e-38b493ab5d00"
+      }
+    },
+    {
+      "id": "e-f8817cede551",
+      "service_id": "s-f8817cede551",
+      "kind": "published_stage",
+      "source_type": "anonymised_firm_record",
+      "summary": {
+        "uk": "Лікарня хотіла спланувати дозвільне оформлення операцій із медичними відходами. ПравДоп підготувала дорожню карту, яку замовник отримав і переглянув. Кейс підтверджує виконання консультаційного етапу.",
+        "en": "A hospital needed to plan the regulatory work for handling its medical waste. Pravdop prepared a roadmap, which the client received and reviewed. The matter documents completion of the advisory stage.",
+        "ru": "Больнице нужно было спланировать оформление разрешительных документов для операций с медицинскими отходами. ПравДоп подготовила дорожную карту, которую заказчик получил и изучил. Подтверждён результат консультационного этапа.",
+        "es": "Un hospital necesitaba planificar la tramitación de permisos para la gestión de residuos sanitarios. Pravdop preparó una hoja de ruta que el cliente recibió y revisó. El asunto documenta la finalización de la fase de asesoramiento."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-f8817cede551",
+        "en": "en/Досвід-додатково.md#e-f8817cede551",
+        "ru": "ru/Досвід-додатково.md#e-f8817cede551",
+        "es": "es/Досвід-додатково.md#e-f8817cede551"
+      }
+    },
+    {
+      "id": "e-2f86f13011e0",
+      "service_id": "s-2f86f13011e0",
+      "kind": "published_stage",
+      "source_type": "anonymised_firm_record",
+      "summary": {
+        "uk": "Майбутній оптовий продавець алкоголю перевіряв, які вимоги до складу впливають на ліцензування. ПравДоп уточнила вимоги та надала консультацію щодо приміщення. У дорученні зафіксовано виконаний консультаційний етап.",
+        "en": "A prospective alcohol wholesaler needed to establish which warehouse requirements affected licensing. Pravdop checked the requirements and advised the client on the premises. The matter records the completed advisory stage.",
+        "ru": "Будущий оптовый продавец алкоголя выяснял, какие требования к складу влияют на лицензирование. ПравДоп уточнила требования и проконсультировала клиента по помещению. Дело подтверждает завершение консультационного этапа.",
+        "es": "Un futuro mayorista de bebidas alcohólicas necesitaba saber qué requisitos del almacén afectaban a la licencia. Pravdop comprobó los requisitos y asesoró al cliente sobre el local. El expediente acredita la fase de asesoramiento."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-2f86f13011e0",
+        "en": "en/Досвід-додатково.md#e-2f86f13011e0",
+        "ru": "ru/Досвід-додатково.md#e-2f86f13011e0",
+        "es": "es/Досвід-додатково.md#e-2f86f13011e0"
+      }
+    },
+    {
+      "id": "e-2ce346eb429b",
+      "service_id": "s-2ce346eb429b",
+      "kind": "related_work",
+      "source_type": "anonymised_firm_record",
+      "summary": {
+        "uk": "Громадська організація хотіла оновити керівництво та статутні документи. ПравДоп супроводила оформлення змін. У дорученні зафіксовано готову реєстраційну виписку й оновлення відомостей у реєстрі неприбуткових організацій. Цей приклад стосується зміни управління чинною організацією.",
+        "en": "A nonprofit association needed to update its leadership and governing documents. Pravdop assisted with formalising the changes. The case record notes the registration extract and an update in the nonprofit register. The example concerns a change in governance of an existing association.",
+        "ru": "Общественной организации требовалось обновить состав руководства и уставные документы. ПравДоп сопровождала оформление изменений. В материалах дела зафиксированы регистрационная выписка и обновление сведений в реестре неприбыльных организаций. Пример касается смены управления действующей организацией.",
+        "es": "Una asociación necesitaba actualizar su órgano de dirección y sus documentos estatutarios. Pravdop asistió en la formalización de los cambios. El expediente recoge el extracto registral y la actualización de los datos en el registro de entidades sin ánimo de lucro. El asunto se refiere a cambios de gobierno de una asociación existente."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-2ce346eb429b",
+        "en": "en/Досвід-додатково.md#e-2ce346eb429b",
+        "ru": "ru/Досвід-додатково.md#e-2ce346eb429b",
+        "es": "es/Досвід-додатково.md#e-2ce346eb429b"
+      }
+    },
+    {
+      "id": "e-36afc54afc54-assessment",
+      "service_id": "s-36afc54afc54",
+      "kind": "published_stage",
+      "source_type": "anonymised_firm_record",
+      "summary": {
+        "uk": "Виробнику прозорих ортодонтичних кап потрібно було з’ясувати, чи можна сертифікувати вироби для виходу на зовнішні ринки. ПравДоп проаналізувала можливість сертифікації та роз’яснила, які матеріали треба опрацювати. Клієнт отримав юридичну оцінку перед рішенням про подальші дії.",
+        "en": "A producer of clear orthodontic aligners needed to know whether the devices could be certified for sale abroad. Pravdop assessed the certification route and explained what documentation would need work. The client received a legal assessment to inform the next decision.",
+        "ru": "Производителю прозрачных ортодонтических кап нужно было выяснить, можно ли сертифицировать изделия для выхода на зарубежные рынки. ПравДоп оценила возможность сертификации и объяснила, какие документы требуют проработки. Клиент получил правовую оценку для принятия решения.",
+        "es": "Un fabricante de alineadores ortodónticos transparentes quería saber si podía certificar el producto para venderlo en el extranjero. Pravdop analizó la vía de certificación y explicó qué documentación debía preparar. El cliente recibió una evaluación jurídica para decidir cómo avanzar."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-36afc54afc54-assessment",
+        "en": "en/Досвід-додатково.md#e-36afc54afc54-assessment",
+        "ru": "ru/Досвід-додатково.md#e-36afc54afc54-assessment",
+        "es": "es/Досвід-додатково.md#e-36afc54afc54-assessment"
+      }
     }
   ]
 }

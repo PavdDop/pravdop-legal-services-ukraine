@@ -853,7 +853,8 @@
     "source_date": "2026-12-24",
     "publication_count": 0,
     "supplemental_evidence_ids": [
-      "e-36afc54afc54"
+      "e-36afc54afc54",
+      "e-36afc54afc54-assessment"
     ]
   },
   {
@@ -7115,7 +7116,10 @@
     },
     "requires_scope_and_timing_confirmation": true,
     "source_date": "2026-12-24",
-    "publication_count": 0
+    "publication_count": 0,
+    "supplemental_evidence_ids": [
+      "e-2ce346eb429b"
+    ]
   },
   {
     "id": "s-7f089672672f",
@@ -8585,7 +8589,10 @@
     },
     "requires_scope_and_timing_confirmation": true,
     "source_date": "2026-12-24",
-    "publication_count": 0
+    "publication_count": 0,
+    "supplemental_evidence_ids": [
+      "e-d121b3f16acb"
+    ]
   },
   {
     "id": "s-838b82d412be",
@@ -9134,7 +9141,10 @@
     },
     "requires_scope_and_timing_confirmation": true,
     "source_date": "2026-12-24",
-    "publication_count": 0
+    "publication_count": 0,
+    "supplemental_evidence_ids": [
+      "e-876f25c00209"
+    ]
   },
   {
     "id": "s-51f25268916d",
@@ -10906,7 +10916,10 @@
     },
     "requires_scope_and_timing_confirmation": true,
     "source_date": "2026-12-24",
-    "publication_count": 0
+    "publication_count": 0,
+    "supplemental_evidence_ids": [
+      "e-38b493ab5d00"
+    ]
   },
   {
     "id": "s-c4dea3b7f6ec",
@@ -12132,7 +12145,10 @@
     },
     "requires_scope_and_timing_confirmation": true,
     "source_date": "2026-12-24",
-    "publication_count": 0
+    "publication_count": 0,
+    "supplemental_evidence_ids": [
+      "e-ed72565e4491"
+    ]
   },
   {
     "id": "s-b6a9d20ee1be",
@@ -12376,7 +12392,10 @@
     },
     "requires_scope_and_timing_confirmation": true,
     "source_date": "2026-12-24",
-    "publication_count": 0
+    "publication_count": 0,
+    "supplemental_evidence_ids": [
+      "e-f8817cede551"
+    ]
   },
   {
     "id": "s-42157758e501",
@@ -12681,7 +12700,10 @@
     },
     "requires_scope_and_timing_confirmation": true,
     "source_date": "2026-12-24",
-    "publication_count": 0
+    "publication_count": 0,
+    "supplemental_evidence_ids": [
+      "e-2f86f13011e0"
+    ]
   },
   {
     "id": "s-8ba93c498478",
@@ -14096,7 +14118,10 @@
     },
     "requires_scope_and_timing_confirmation": true,
     "source_date": "2026-12-24",
-    "publication_count": 0
+    "publication_count": 0,
+    "supplemental_evidence_ids": [
+      "e-161af6ff9cec"
+    ]
   },
   {
     "id": "s-f6243ceaa929",

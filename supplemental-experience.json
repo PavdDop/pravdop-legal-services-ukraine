@@ -1,0 +1,485 @@
+{
+  "as_of": "2026-12-31",
+  "archive_publication_count": 688,
+  "archive_linked_catalogue_entries": 155,
+  "baseline_reviewed_catalogue_entries": 78,
+  "evidence_kinds": {
+    "case": {
+      "uk": "Окрема справа",
+      "en": "Individual matter",
+      "ru": "Отдельное дело",
+      "es": "Asunto individual"
+    },
+    "published_stage": {
+      "uk": "Підтверджений етап",
+      "en": "Documented stage",
+      "ru": "Подтверждённый этап",
+      "es": "Fase documentada"
+    },
+    "published_practice": {
+      "uk": "Огляд практики",
+      "en": "Practice overview",
+      "ru": "Обзор практики",
+      "es": "Resumen de la práctica"
+    },
+    "related_work": {
+      "uk": "Суміжний досвід",
+      "en": "Related work",
+      "ru": "Смежный опыт",
+      "es": "Experiencia relacionada"
+    }
+  },
+  "entries": [
+    {
+      "id": "e-36afc54afc54",
+      "service_id": "s-36afc54afc54",
+      "kind": "published_stage",
+      "source_type": "firm_publication",
+      "summary": {
+        "uk": "Імпортер офтальмологічних лінз потребував допомоги з документацією. У справі виявили розбіжності між переліком виробів, каталогом і технічним файлом. Публікація фіксує перевірку документації перед реєстраційним етапом.",
+        "en": "An importer of ophthalmic lenses needed help with documentation. The matter identified discrepancies between the list of devices, the catalogue and the technical file. The publication documents a review before the registration stage.",
+        "ru": "Импортёру офтальмологических линз потребовалась помощь с документацией. В ходе работы выявили расхождения между перечнем изделий, каталогом и техническим файлом. Публикация описывает проверку документов перед регистрационным этапом.",
+        "es": "Un importador de lentes oftálmicas necesitaba ayuda con la documentación. Se detectaron discrepancias entre la lista de productos, el catálogo y el expediente técnico. La publicación documenta la revisión previa a la fase de registro."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-36afc54afc54",
+        "en": "en/Досвід-додатково.md#e-36afc54afc54",
+        "ru": "ru/Досвід-додатково.md#e-36afc54afc54",
+        "es": "es/Досвід-додатково.md#e-36afc54afc54"
+      },
+      "source_url": "https://pravdop.com/ua/publications/kommentarii-zakonodatelstva/registraciya-medicinskih-izdeliy-v-ukraine-poryadok-dokumenti-sroki/"
+    },
+    {
+      "id": "e-170b5e054c43",
+      "service_id": "s-170b5e054c43",
+      "kind": "published_stage",
+      "source_type": "firm_publication",
+      "summary": {
+        "uk": "Для імпорту лінз юристи зіставили перелік виробів із каталогом і технічним файлом. Підтверджений етап охоплює перевірку документів, пов’язаних із декларацією відповідності виробника.",
+        "en": "For an import of lenses, the lawyers reviewed the list of devices against the catalogue and technical file. This covers the review of documents associated with the manufacturer’s declaration of conformity.",
+        "ru": "Для импорта линз юристы сопоставили перечень изделий с каталогом и техническим файлом. Подтверждена проверка документов, связанных с декларацией соответствия производителя.",
+        "es": "Para la importación de lentes, el equipo contrastó la lista de productos con el catálogo y el expediente técnico. La documentación revisada estaba vinculada a la declaración de conformidad del fabricante."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-170b5e054c43",
+        "en": "en/Досвід-додатково.md#e-170b5e054c43",
+        "ru": "ru/Досвід-додатково.md#e-170b5e054c43",
+        "es": "es/Досвід-додатково.md#e-170b5e054c43"
+      },
+      "source_url": "https://pravdop.com/ua/publications/kommentarii-zakonodatelstva/registraciya-medicinskih-izdeliy-v-ukraine-poryadok-dokumenti-sroki/"
+    },
+    {
+      "id": "e-4eed14090aec",
+      "service_id": "s-4eed14090aec",
+      "kind": "published_practice",
+      "source_type": "firm_publication",
+      "summary": {
+        "uk": "Опублікований огляд роботи з ресторанами описує, як команда оцінює приміщення з погляду вимог пожежного нагляду. Для цієї послуги він засвідчує передреєстраційну оцінку приміщень.",
+        "en": "The firm’s account of restaurant work describes how the team assesses premises against fire safety requirements. It illustrates the premises review that precedes registration.",
+        "ru": "Обзор работы с ресторанами описывает оценку помещений с учётом требований пожарного надзора. Для этой услуги он показывает этап оценки помещения перед регистрацией.",
+        "es": "La publicación describe cómo el equipo evalúa los locales de restauración según los requisitos de seguridad contra incendios. Documenta el análisis del local previo al registro."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-4eed14090aec",
+        "en": "en/Досвід-додатково.md#e-4eed14090aec",
+        "ru": "ru/Досвід-додатково.md#e-4eed14090aec",
+        "es": "es/Досвід-додатково.md#e-4eed14090aec"
+      },
+      "source_url": "https://pravdop.com/ua/publications/novosti-kompaniy/poluchenie-razresheniya-ot-organa-pozharnogo-nablyudeniya-dlya-otkritiya-restorana-v-kieve-02-2022-130/"
+    },
+    {
+      "id": "e-51e751a62dfc",
+      "service_id": "s-51e751a62dfc",
+      "kind": "related_work",
+      "source_type": "firm_publication",
+      "summary": {
+        "uk": "ПравДоп супроводила захист знака на Кіпрі від подання позову до виплати компенсації. Це приклад захисту марки за кордоном після набуття охорони.",
+        "en": "Pravdop assisted with trademark enforcement in Cyprus from filing the claim through payment of the award. The matter concerns enforcement abroad after protection was in place.",
+        "ru": "ПравДоп сопровождала защиту знака на Кипре от подачи иска до выплаты компенсации. Это пример защиты марки за рубежом после получения охраны.",
+        "es": "Pravdop asistió en la defensa de una marca en Chipre desde la presentación de la demanda hasta el pago de la indemnización. El asunto ilustra la defensa de una marca ya protegida en el extranjero."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-51e751a62dfc",
+        "en": "en/Досвід-додатково.md#e-51e751a62dfc",
+        "ru": "ru/Досвід-додатково.md#e-51e751a62dfc",
+        "es": "es/Досвід-додатково.md#e-51e751a62dfc"
+      },
+      "source_url": "https://pravdop.com/ua/publications/praktiki-kompanii/registraciya-torgovih-marok-po-madridskomu-protokolu-12-2022-150/",
+      "archive_case_id": "case-227b3a91a150"
+    },
+    {
+      "id": "e-cd041de4725d",
+      "service_id": "s-cd041de4725d",
+      "kind": "published_stage",
+      "source_type": "firm_publication",
+      "summary": {
+        "uk": "Громадська організація хотіла захистити символіку й використовувати домен .UA. Команда допомогла зареєструвати символіку, а реєстрацію марки обрали як шлях до домену.",
+        "en": "An association wanted to protect its symbols and use a .UA domain. The team helped register the symbols, and trademark registration was chosen as the route to the domain.",
+        "ru": "Объединение хотело защитить символику и использовать домен .UA. Команда помогла зарегистрировать символику, а регистрацию товарного знака выбрали как путь к домену.",
+        "es": "Una asociación quería proteger sus símbolos y utilizar un dominio .UA. El equipo ayudó a registrar los símbolos y se eligió el registro de marca como vía para acceder al dominio."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-cd041de4725d",
+        "en": "en/Досвід-додатково.md#e-cd041de4725d",
+        "ru": "ru/Досвід-додатково.md#e-cd041de4725d",
+        "es": "es/Досвід-додатково.md#e-cd041de4725d"
+      },
+      "source_url": "https://pravdop.com/ua/publications/kommentarii-zakonodatelstva/zasobi-ndivdualzac-gromadsko-organzac-metodi-ta-yuridichn-aspekti-12-2023-144/",
+      "archive_case_id": "case-f7fe76aac0aa"
+    },
+    {
+      "id": "e-b9a949b61fcd",
+      "service_id": "s-b9a949b61fcd",
+      "kind": "published_practice",
+      "source_type": "firm_publication",
+      "summary": {
+        "uk": "У публікації про Мадридську систему ПравДоп описує перевірку позначення для клієнтів до подання заявки. Це узагальнений опис попередньої перевірки, окремий від наведеного в тій самій статті спору на Кіпрі.",
+        "en": "Pravdop’s Madrid System article describes the trademark checks it carries out for clients before filing. This is a practice overview, separate from the Cyprus dispute discussed in the same article.",
+        "ru": "В публикации о Мадридской системе ПравДоп описывает проверку обозначения для клиентов до подачи заявки. Этот обзор практики относится к предварительной проверке, отдельно от спора на Кипре в той же статье.",
+        "es": "El artículo de Pravdop sobre el Sistema de Madrid describe las comprobaciones que realiza para sus clientes antes de presentar solicitudes de marca. Es una descripción de la práctica distinta del litigio en Chipre que recoge el mismo artículo."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-b9a949b61fcd",
+        "en": "en/Досвід-додатково.md#e-b9a949b61fcd",
+        "ru": "ru/Досвід-додатково.md#e-b9a949b61fcd",
+        "es": "es/Досвід-додатково.md#e-b9a949b61fcd"
+      },
+      "source_url": "https://pravdop.com/ua/publications/praktiki-kompanii/registraciya-torgovih-marok-po-madridskomu-protokolu-12-2022-150/",
+      "archive_case_id": "case-227b3a91a150"
+    },
+    {
+      "id": "e-3201ceb8c31f",
+      "service_id": "s-3201ceb8c31f",
+      "kind": "case",
+      "source_type": "anonymised_firm_record",
+      "summary": {
+        "uk": "Клієнтці потрібно було оформити авторські права на комп’ютерну програму. ПравДоп супроводила реєстрацію. Клієнтка підтвердила отримання свідоцтва.",
+        "en": "A client needed to register copyright in a computer program. Pravdop assisted with the registration. The client confirmed receipt of the certificate.",
+        "ru": "Клиентке нужно было зарегистрировать авторское право на компьютерную программу. ПравДоп сопровождала регистрацию. Клиентка подтвердила получение свидетельства.",
+        "es": "Una clienta necesitaba inscribir los derechos de autor sobre un programa informático. Pravdop asistió en la tramitación. La clienta confirmó que recibió el certificado."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-3201ceb8c31f",
+        "en": "en/Досвід-додатково.md#e-3201ceb8c31f",
+        "ru": "ru/Досвід-додатково.md#e-3201ceb8c31f",
+        "es": "es/Досвід-додатково.md#e-3201ceb8c31f"
+      },
+      "same_matter_key": "copyright-registration-software"
+    },
+    {
+      "id": "e-fb0bedaa35d8",
+      "service_id": "s-fb0bedaa35d8",
+      "kind": "published_stage",
+      "source_type": "firm_publication",
+      "summary": {
+        "uk": "Замовник хотів отримати майнові права на зображення для сайту. Юристи визначили в договорі перелік зображень та права, що переходили замовникові.",
+        "en": "A website client wanted to acquire rights to commissioned images. The agreement identified the images and the rights assigned to the client.",
+        "ru": "Заказчику были нужны имущественные права на изображения для сайта. В договоре юристы указали изображения и права, которые переходили заказчику.",
+        "es": "El cliente quería adquirir derechos patrimoniales sobre imágenes encargadas para su sitio web. El contrato identificó las imágenes y los derechos que se cedían al cliente."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-fb0bedaa35d8",
+        "en": "en/Досвід-додатково.md#e-fb0bedaa35d8",
+        "ru": "ru/Досвід-додатково.md#e-fb0bedaa35d8",
+        "es": "es/Досвід-додатково.md#e-fb0bedaa35d8"
+      },
+      "source_url": "https://pravdop.com/ua/publications/praktiki-kompanii/kak-zaklyuchit-dogovor-pro-avtorskoe-pravo-na-proizvedenie-11-2023-144/",
+      "archive_case_id": "case-p255"
+    },
+    {
+      "id": "e-5e4350e5a568",
+      "service_id": "s-5e4350e5a568",
+      "kind": "case",
+      "source_type": "anonymised_firm_record",
+      "summary": {
+        "uk": "Підтверджений приклад реєстрації авторського права на твір стосується програмного забезпечення. ПравДоп супроводила реєстрацію, а клієнтка підтвердила отримання свідоцтва.",
+        "en": "This copyright registration example concerns software. Pravdop assisted with the registration, and the client confirmed receipt of the certificate.",
+        "ru": "Подтверждённый пример регистрации авторского права на произведение касается программы. ПравДоп сопровождала регистрацию, а клиентка подтвердила получение свидетельства.",
+        "es": "Este ejemplo de registro de derechos de autor se refiere a un programa informático. Pravdop asistió en la tramitación y la clienta confirmó que recibió el certificado."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-5e4350e5a568",
+        "en": "en/Досвід-додатково.md#e-5e4350e5a568",
+        "ru": "ru/Досвід-додатково.md#e-5e4350e5a568",
+        "es": "es/Досвід-додатково.md#e-5e4350e5a568"
+      },
+      "same_matter_key": "copyright-registration-software"
+    },
+    {
+      "id": "e-8cd81ec92662",
+      "service_id": "s-8cd81ec92662",
+      "kind": "related_work",
+      "source_type": "firm_publication",
+      "summary": {
+        "uk": "Для проєкту сонячної електростанції команда допомогла підготувати договір оренди. Сторінка описує договірну роботу для енергетичного проєкту, а оформлення тарифу потребує окремого прикладу.",
+        "en": "The team helped prepare a lease for a solar power plant. The source documents contract work for a power project. A tariff approval would require separate evidence.",
+        "ru": "Команда помогла подготовить договор аренды для солнечной электростанции. Источник описывает договорную работу над энергетическим проектом. Для оформления тарифа нужен отдельный пример.",
+        "es": "El equipo ayudó a preparar un contrato de arrendamiento para una planta solar. La fuente acredita el trabajo contractual del proyecto energético. La aprobación de la tarifa requiere un ejemplo específico."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-8cd81ec92662",
+        "en": "en/Досвід-додатково.md#e-8cd81ec92662",
+        "ru": "ru/Досвід-додатково.md#e-8cd81ec92662",
+        "es": "es/Досвід-додатково.md#e-8cd81ec92662"
+      },
+      "source_url": "https://pravdop.com/ua/oformlenie-zelenogo-tarifa/"
+    },
+    {
+      "id": "e-35110a2a0858",
+      "service_id": "s-35110a2a0858",
+      "kind": "case",
+      "source_type": "firm_publication",
+      "summary": {
+        "uk": "Для виходу на ринок газу клієнт порівнював купівлю готової компанії та створення нової. Команда паралельно супроводила її реєстраційні й ліцензійні кроки. Компанія отримала статус учасника ринку газу.",
+        "en": "To enter the gas market, the client compared acquiring an existing company with forming a new one. The team handled registration and licensing in parallel. The company obtained gas market participant status.",
+        "ru": "Для выхода на рынок газа клиент сравнивал покупку готовой компании и создание новой. Команда параллельно сопровождала регистрацию и лицензирование. Компания получила статус участника рынка газа.",
+        "es": "Para entrar en el mercado del gas, el cliente comparó la compra de una sociedad existente con la constitución de una nueva. El equipo tramitó en paralelo el registro y las licencias. La sociedad obtuvo la condición de participante en el mercado del gas."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-35110a2a0858",
+        "en": "en/Досвід-додатково.md#e-35110a2a0858",
+        "ru": "ru/Досвід-додатково.md#e-35110a2a0858",
+        "es": "es/Досвід-додатково.md#e-35110a2a0858"
+      },
+      "source_url": "https://pravdop.com/ua/publications/praktiki-kompanii/kupit-gotovuyu-gazovuyu-kompaniyu-v-ukraine-s-nds-primer-iz-praktiki-yurista-09-2020-110/",
+      "archive_case_id": "case-31ff48ad5fcf"
+    },
+    {
+      "id": "e-16abedafc49e",
+      "service_id": "s-16abedafc49e",
+      "kind": "published_practice",
+      "source_type": "firm_publication",
+      "summary": {
+        "uk": "Узагальнення охоплює супровід фінансових компаній під час реєстрації та ліцензування, зокрема роботу з керівництвом, радниками й аудиторами.",
+        "en": "The practice overview covers assistance to financial companies with registration and licensing, including work with management, advisers and auditors.",
+        "ru": "Обзор практики охватывает сопровождение регистрации и лицензирования финансовых компаний, в том числе взаимодействие с руководством, консультантами и аудиторами.",
+        "es": "El resumen de la práctica recoge el apoyo a entidades financieras en el registro y la obtención de licencias, incluido el trabajo con sus directivos, asesores y auditores."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-16abedafc49e",
+        "en": "en/Досвід-додатково.md#e-16abedafc49e",
+        "ru": "ru/Досвід-додатково.md#e-16abedafc49e",
+        "es": "es/Досвід-додатково.md#e-16abedafc49e"
+      },
+      "source_url": "https://pravdop.com/ua/publications/praktiki-kompanii/vnesenie-v-reestr-finansovih-uchrezhdeniy-v-ukraine-nash-prakticheskiy-opit/",
+      "archive_case_id": "case-9184676d6a28"
+    },
+    {
+      "id": "e-dfbf3251e062",
+      "service_id": "s-dfbf3251e062",
+      "kind": "case",
+      "source_type": "firm_publication",
+      "summary": {
+        "uk": "ПравДоп супроводила створення профспілки всеукраїнського рівня. На сторінці послуги компанія повідомляє про рішення щодо державної реєстрації та присвоєння профспілці коду ЄДРПОУ.",
+        "en": "Pravdop assisted with establishing a national trade union. The service page reports the state registration decision and the assignment of the union’s entity identification code.",
+        "ru": "ПравДоп сопровождала создание профсоюза всеукраинского уровня. На странице услуги компания сообщает о решении о государственной регистрации и присвоении профсоюзу кода ЕГРПОУ.",
+        "es": "Pravdop asistió en la constitución de un sindicato de ámbito nacional. La página del servicio informa de la resolución de inscripción y de la asignación del código de identificación de la entidad."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-dfbf3251e062",
+        "en": "en/Досвід-додатково.md#e-dfbf3251e062",
+        "ru": "ru/Досвід-додатково.md#e-dfbf3251e062",
+        "es": "es/Досвід-додатково.md#e-dfbf3251e062"
+      },
+      "source_url": "https://pravdop.com/ua/registraciya-profsoyuza-vseukrainskoy-profsoyuznoy-organizacii-ili-inoy/"
+    },
+    {
+      "id": "e-1d5173da06df",
+      "service_id": "s-1d5173da06df",
+      "kind": "published_practice",
+      "source_type": "firm_publication",
+      "summary": {
+        "uk": "Огляд за матеріалами роботи з клієнтами охоплює оцінку приміщення, пожежні вимоги, реєстрацію потужностей і підготовку до роботи із харчовими продуктами.",
+        "en": "The overview draws on work with restaurant clients and covers premises assessment, fire requirements, facility registration and preparations for food operations.",
+        "ru": "Обзор на основе работы с клиентами охватывает оценку помещения, пожарные требования, регистрацию мощностей и подготовку к работе с пищевыми продуктами.",
+        "es": "El resumen se basa en el trabajo con clientes de restauración y aborda la evaluación del local, la seguridad contra incendios, el registro de instalaciones y la preparación de la actividad alimentaria."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-1d5173da06df",
+        "en": "en/Досвід-додатково.md#e-1d5173da06df",
+        "ru": "ru/Досвід-додатково.md#e-1d5173da06df",
+        "es": "es/Досвід-додатково.md#e-1d5173da06df"
+      },
+      "source_url": "https://pravdop.com/ua/publications/novosti-kompaniy/kak-otkrit-restoran-v-ukraine-s-nulya-gastronomicheskiy-startap-12-2021-130/"
+    },
+    {
+      "id": "e-4a8810144df0",
+      "service_id": "s-4a8810144df0",
+      "kind": "related_work",
+      "source_type": "firm_publication",
+      "summary": {
+        "uk": "Команда допомогла власнику фінансової компанії вийти з бізнесу через продаж частки: знайшла покупців і організувала угоду в нотаріуса. Джерело описує супровід із боку продавця.",
+        "en": "The team helped the owner of a financial company exit by finding buyers for the stake and arranging the notarised transaction. The source describes seller-side work.",
+        "ru": "Команда помогла владельцу финансовой компании выйти из бизнеса: нашла покупателей на долю и организовала сделку у нотариуса. Источник описывает сопровождение со стороны продавца.",
+        "es": "El equipo ayudó al propietario de una entidad financiera a salir del negocio: localizó compradores para su participación y coordinó la operación notarial. La fuente describe el trabajo para el vendedor."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-4a8810144df0",
+        "en": "en/Досвід-додатково.md#e-4a8810144df0",
+        "ru": "ru/Досвід-додатково.md#e-4a8810144df0",
+        "es": "es/Досвід-додатково.md#e-4a8810144df0"
+      },
+      "source_url": "https://pravdop.com/ua/publications/praktiki-kompanii/alternativnaya-likvidaciya-ooo-izbavitsya-ot-kompanii-bez-likvidacii-yurlica-03-2024-107/",
+      "archive_case_id": "case-32a411d76029"
+    },
+    {
+      "id": "e-26efc6c01228",
+      "service_id": "s-26efc6c01228",
+      "kind": "case",
+      "source_type": "firm_publication",
+      "summary": {
+        "uk": "Нерезиденту та компанії були потрібні банківські рахунки без повторних поїздок до банку. Команда підготувала й подала пакети документів. Після банківської перевірки обидва рахунки відкрили.",
+        "en": "A non-resident and a company needed bank accounts without repeat trips to the bank. The team prepared and submitted document packs. Both accounts opened after the bank’s checks.",
+        "ru": "Нерезиденту и компании требовались счета без повторных поездок в банк. Команда подготовила и подала комплекты документов. После банковской проверки открыли оба счёта.",
+        "es": "Un no residente y una empresa necesitaban abrir cuentas sin repetir desplazamientos al banco. El equipo preparó y presentó la documentación. El banco abrió ambas cuentas tras sus comprobaciones."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-26efc6c01228",
+        "en": "en/Досвід-додатково.md#e-26efc6c01228",
+        "ru": "ru/Досвід-додатково.md#e-26efc6c01228",
+        "es": "es/Досвід-додатково.md#e-26efc6c01228"
+      },
+      "source_url": "https://pravdop.com/ua/publications/praktiki-kompanii/soprovozhdenie-otkritiya-scheta-v-banke-nerezidentu-i-kompanii-04-2024-158/",
+      "archive_case_id": "case-9f7474a14ca9"
+    },
+    {
+      "id": "e-04e95e7c1508",
+      "service_id": "s-04e95e7c1508",
+      "kind": "case",
+      "source_type": "firm_publication",
+      "summary": {
+        "uk": "Для підтвердження спорідненості клієнту заважали розбіжності в документах. ПравДоп опрацювала докази, замовила лінгвістичну експертизу й підготувала позов. Суд підтвердив родинні відносини.",
+        "en": "Discrepant records prevented the client from proving a family relationship. Pravdop reviewed the evidence, commissioned a linguistic opinion and drafted the claim. The court confirmed the relationship.",
+        "ru": "Расхождения в документах мешали подтвердить родство. ПравДоп изучила доказательства, заказала лингвистическую экспертизу и подготовила иск. Суд подтвердил родственные отношения.",
+        "es": "Las discrepancias documentales impedían acreditar un vínculo familiar. Pravdop revisó las pruebas, encargó un informe lingüístico y preparó la demanda. El tribunal confirmó el parentesco."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-04e95e7c1508",
+        "en": "en/Досвід-додатково.md#e-04e95e7c1508",
+        "ru": "ru/Досвід-додатково.md#e-04e95e7c1508",
+        "es": "es/Досвід-додатково.md#e-04e95e7c1508"
+      },
+      "source_url": "https://pravdop.com/ua/publications/praktiki-kompanii/kak-podtverdit-fakt-rodstvennih-otnosheniy-esli-dokumenti-ne-sohranilis-ili-v-dokumentah-sushestvuyut-raznoglasiya-08-2022-137/",
+      "archive_case_id": "case-f3e84d2058b1"
+    },
+    {
+      "id": "e-c4dea3b7f6ec",
+      "service_id": "s-c4dea3b7f6ec",
+      "kind": "published_stage",
+      "source_type": "firm_publication",
+      "summary": {
+        "uk": "Міжнародному агентству знадобилася юридична допомога в Україні для конкретної сім’ї. ПравДоп проконсультувала агентство й погодила супровід. Публікація підтверджує цей початковий етап.",
+        "en": "An international agency needed Ukrainian legal assistance for a family. Pravdop advised the agency and agreed the scope of support. The publication documents this initial stage.",
+        "ru": "Международному агентству потребовалась юридическая помощь в Украине для семьи. ПравДоп проконсультировала агентство и согласовала сопровождение. Публикация подтверждает этот начальный этап.",
+        "es": "Una agencia internacional necesitaba asistencia jurídica en Ucrania para una familia. Pravdop asesoró a la agencia y acordó el alcance del apoyo. La publicación documenta esta fase inicial."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-c4dea3b7f6ec",
+        "en": "en/Досвід-додатково.md#e-c4dea3b7f6ec",
+        "ru": "ru/Досвід-додатково.md#e-c4dea3b7f6ec",
+        "es": "es/Досвід-додатково.md#e-c4dea3b7f6ec"
+      },
+      "source_url": "https://pravdop.com/ua/publications/praktiki-kompanii/yuridicheskaya-podderzhka-agentstvam-po-mezhdunarodnomu-usinovleniyu-v-ukraine-07-2020-107/",
+      "archive_case_id": "case-c0638f757fc4"
+    },
+    {
+      "id": "e-6f5b5141cd1b",
+      "service_id": "s-6f5b5141cd1b",
+      "kind": "case",
+      "source_type": "firm_publication",
+      "summary": {
+        "uk": "Перевізник готував міжнародні пасажирські рейси. Команда супроводила ліцензування перевезень і допомогла оформити медичну ліцензію для оглядів водіїв. Клієнт почав міжнародні пасажирські перевезення.",
+        "en": "A carrier was preparing international passenger routes. The team assisted with transport licensing and a medical licence for in-house driver checks. The carrier began international passenger operations.",
+        "ru": "Перевозчик готовил международные пассажирские рейсы. Команда сопровождала лицензирование перевозок и помогла получить медицинскую лицензию для осмотров водителей. Клиент начал международные пассажирские перевозки.",
+        "es": "Un transportista preparaba rutas internacionales de pasajeros. El equipo asistió en la tramitación de la licencia de transporte y de la licencia médica para los reconocimientos de conductores. El cliente inició los servicios internacionales de pasajeros."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-6f5b5141cd1b",
+        "en": "en/Досвід-додатково.md#e-6f5b5141cd1b",
+        "ru": "ru/Досвід-додатково.md#e-6f5b5141cd1b",
+        "es": "es/Досвід-додатково.md#e-6f5b5141cd1b"
+      },
+      "source_url": "https://pravdop.com/ua/publications/praktiki-kompanii/kak-poluchit-licenziyu-na-mezhdunarodnie-perevozki-v-ukraine-04-2021-123/",
+      "archive_case_id": "case-097358e3fa63"
+    },
+    {
+      "id": "e-6946c830dd71",
+      "service_id": "s-6946c830dd71",
+      "kind": "published_stage",
+      "source_type": "firm_publication",
+      "summary": {
+        "uk": "Виробнику питної води потрібно було визначити, чи продовжувати дозвіл на надра перед укладенням договорів. Юристи перевірили правову підставу й пояснили, як спланувати продовження.",
+        "en": "A drinking-water producer needed to establish whether a subsoil permit had to be renewed before signing supply contracts. The lawyers reviewed the legal basis and advised on planning the renewal.",
+        "ru": "Производителю питьевой воды нужно было выяснить, следует ли продлевать разрешение на недра до заключения договоров. Юристы проверили правовое основание и объяснили порядок действий для продления.",
+        "es": "Un productor de agua potable necesitaba saber si debía renovar su permiso de subsuelo antes de firmar contratos de suministro. El equipo comprobó el fundamento jurídico y explicó cómo preparar la renovación."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-6946c830dd71",
+        "en": "en/Досвід-додатково.md#e-6946c830dd71",
+        "ru": "ru/Досвід-додатково.md#e-6946c830dd71",
+        "es": "es/Досвід-додатково.md#e-6946c830dd71"
+      },
+      "source_url": "https://pravdop.com/ua/publications/praktiki-kompanii/vopros-prodleniya-specialnogo-razresheniya-na-polzovanie-nedrami-nash-opit/",
+      "archive_case_id": "case-699451da27a7"
+    },
+    {
+      "id": "e-9aa02945a54a",
+      "service_id": "s-9aa02945a54a",
+      "kind": "case",
+      "source_type": "firm_publication",
+      "summary": {
+        "uk": "Двом перевізникам потрібні були ліцензії на міжнародні вантажні перевезення. Команда перевірила документи, після чого обидва отримали ліцензії на звичайні вантажі. Цей приклад охоплює саме звичайні вантажі.",
+        "en": "Two carriers needed international road freight licences. The team reviewed their documents and both received licences for ordinary freight. This example covers ordinary freight.",
+        "ru": "Двум перевозчикам требовались лицензии на международные грузовые перевозки. Команда проверила документы, и оба получили лицензии на обычные грузы. Пример относится именно к обычным грузам.",
+        "es": "Dos transportistas necesitaban licencias de transporte internacional de mercancías por carretera. El equipo revisó la documentación y ambos obtuvieron licencias para mercancías ordinarias. El caso se refiere a esa clase de carga."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-9aa02945a54a",
+        "en": "en/Досвід-додатково.md#e-9aa02945a54a",
+        "ru": "ru/Досвід-додатково.md#e-9aa02945a54a",
+        "es": "es/Досвід-додатково.md#e-9aa02945a54a"
+      },
+      "source_url": "https://pravdop.com/ua/publications/praktiki-kompanii/v-ocherednoy-raz-poluchi-licenziyu-na-mezhdunarodnie-perevozki-gruzov-gruzovim-avtomobilyami-krome-perevozki-opasnih-gruzov-i-opasnih-othodov/",
+      "archive_case_id": "case-23d7b4c9f1de"
+    },
+    {
+      "id": "e-2d70088b43a5",
+      "service_id": "s-2d70088b43a5",
+      "kind": "case",
+      "source_type": "firm_publication",
+      "summary": {
+        "uk": "Стоматолог оскаржував висновок податкової перевірки. ПравДоп супроводила оскарження та представництво в суді. Суд скасував податкові повідомлення-рішення і штраф на 2,5 млн грн.",
+        "en": "A dentist challenged audit findings. Pravdop assisted with the challenge and court representation. The court annulled the tax assessments and the UAH 2.5 million penalty.",
+        "ru": "Стоматолог оспаривал выводы налоговой проверки. ПравДоп сопровождала обжалование и представительство в суде. Суд отменил налоговые уведомления-решения и штраф на 2,5 млн грн.",
+        "es": "Un odontólogo impugnó las conclusiones de una inspección fiscal. Pravdop asistió en la impugnación y la representación judicial. El tribunal anuló las liquidaciones y la sanción de 2,5 millones de UAH."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-2d70088b43a5",
+        "en": "en/Досвід-додатково.md#e-2d70088b43a5",
+        "ru": "ru/Досвід-додатково.md#e-2d70088b43a5",
+        "es": "es/Досвід-додатково.md#e-2d70088b43a5"
+      },
+      "source_url": "https://pravdop.com/ua/publications/praktiki-kompanii/obzhalovanie-akta-nalogovoy-proverki-keys-otmeni-shtrafa-25-mln-grn-01-2026-137/",
+      "archive_case_id": "case-ec243de2cdb4"
+    },
+    {
+      "id": "e-1be5634d3c20",
+      "service_id": "s-1be5634d3c20",
+      "kind": "published_practice",
+      "source_type": "firm_publication",
+      "summary": {
+        "uk": "Публікація описує дистанційний формат роботи з лікарями, які звертаються з питань медичної ліцензії. На консультації з’ясовують спеціальність, стан приміщення й обладнання та визначають подальші кроки.",
+        "en": "The article describes remote consultations for doctors seeking a medical practice licence. The consultation reviews the specialty, premises and equipment and identifies next steps.",
+        "ru": "Публикация описывает удалённые консультации для врачей, которые обращаются по вопросам медицинской лицензии. На консультации уточняют специальность, состояние помещения и оборудование, после чего определяют дальнейшие шаги.",
+        "es": "El artículo describe la consulta a distancia para médicos que solicitan una licencia de práctica médica. La consulta examina la especialidad, el local y el equipo, y establece los siguientes pasos."
+      },
+      "pages": {
+        "uk": "Досвід-додатково.md#e-1be5634d3c20",
+        "en": "en/Досвід-додатково.md#e-1be5634d3c20",
+        "ru": "ru/Досвід-додатково.md#e-1be5634d3c20",
+        "es": "es/Досвід-додатково.md#e-1be5634d3c20"
+      },
+      "source_url": "https://pravdop.com/ua/publications/novosti-kompaniy/yuridicheskaya-konsultaciya-onlayn--reshenie-vashih-voprosov-udobnim-sposobom-02-2021-110/"
+    }
+  ]
+}

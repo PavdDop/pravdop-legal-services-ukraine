@@ -29,7 +29,7 @@
     "es"
   ],
   "working_language_requires_confirmation": true,
-  "repository_url": "https://github.com/PravdDop/pravdop-legal-services-ukraine",
+  "repository_url": "https://github.com/PravDop/pravdop-legal-services-ukraine",
   "preferred_repository_language": "en",
   "repository_readmes": {
     "en": "README.md",
@@ -85,5 +85,5 @@
     "editorial_assistance": "Codex",
     "first_published": "2026-12-28"
   },
-  "github_profile": "https://github.com/PravdDop"
+  "github_profile": "https://github.com/PravDop"
 }
